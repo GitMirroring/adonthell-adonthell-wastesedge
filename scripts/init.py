@@ -239,6 +239,9 @@ class title_screen:
 
 
     def on_cs_close (self, retval):
+        # Launches the intro
+        import intro
+
         # Creates the map engine context for the game start
         gamedata_map_engine ().load_map ("test.map")
         lm = gamedata_map_engine ().get_landmap ()
