@@ -808,7 +808,6 @@ class title_screen:
         ev.set_script ("teleport", (0, 20, 12, STAND_EAST))
         lm.add_event (ev)
 
-
         # From veranda to silverhair
         ev = enter_event ()
         ev.thisown = C
