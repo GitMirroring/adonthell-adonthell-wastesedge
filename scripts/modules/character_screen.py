@@ -57,7 +57,7 @@ class character_screen (adonthell.win_container):
         self.entry.move (90, 62)
         self.entry.resize (100, 20)
         self.entry.set_font (self.font)
-        self.entry.set_cursor (1)
+        self.entry.set_cursor_visible (1)
         self.entry.set_cursor_moveable (1)
         self.entry.set_text ("Banec")
         self.entry.pack ()

@@ -50,7 +50,7 @@ class console (adonthell.win_container):
         # -- causes a crash:
         # self.entry.set_form (label_AUTO_HEIGHT)
         self.entry.set_font (self.font)
-        self.entry.set_cursor (1)
+        self.entry.set_cursor_visible (1)
         self.entry.set_cursor_moveable (1)
         self.entry.set_text ("")
         self.entry.pack ()
