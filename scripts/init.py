@@ -1227,7 +1227,7 @@ class title_screen:
         ev.y = 5
         ev.dir = STAND_NORTH
         ev.set_script ("character_speak", (player.get_id (), \
-            "The Lady's luggage, but not what I am looking for."))
+            "Lady Silverhair's luggage, but not what I am looking for."))
         lm.add_event (ev)
 
         ev = action_event ()
