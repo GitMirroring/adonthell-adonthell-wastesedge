@@ -55,10 +55,11 @@ class intro:
                 myself.set_schedule ("keyboard_control")
                 self.close_gate ()
                 myself.go_east ()
-                
+                talan = adonthell.gamedata_get_character ("Talan Wendth")
+                talan.time_callback_string ("3t", "walk")
 
 
-    # -- Opens the gate
+    # -- open the gate
     def open_gate (self):
         # Get the mapobjects
         gate_fore = adonthell.gamedata_engine ().get_landmap ().get_mapobject (90)
