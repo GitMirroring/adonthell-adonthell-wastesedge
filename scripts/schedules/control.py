@@ -40,7 +40,9 @@ class control:
                 # -- continue
                 gamedata_player ().set_schedule_active (1)
                 gamedata_engine ().set_control_active (1)
-           
+
+            win_container.__del__ (menu)
+
 
         # -- shortcut to the load screen
         elif input_has_been_pushed (SDLK_l):
