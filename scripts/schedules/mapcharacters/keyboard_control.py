@@ -28,7 +28,8 @@ class keyboard_control:
             self.disable_veranda_hack ()
         
         # -- react to the action key
-        if adonthell.input_has_been_pushed (adonthell.SDLK_SPACE):
+        if adonthell.input_has_been_pushed (adonthell.SDLK_SPACE) or \
+		   adonthell.input_has_been_pushed (adonthell.SDLK_RETURN):
             # -- see whether a character(/object) is next to the player
             p = self.myself.whosnext ()
 
