@@ -37,6 +37,14 @@ class intro:
 
         # -- open the gate
         elif talk == 2:
+        
+            # -- start music
+            adonthell.audio_load_background (0, "audio/at-demo-5.ogg")
+            adonthell.audio_load_background (1, "audio/at-demo-6.ogg")
+            adonthell.audio_set_schedule ("in_game")
+            adonthell.audio_set_schedule_active (1)
+            adonthell.audio_play_background (0)
+                        
             self.open_gate ()
 
             adonthell.gamedata_get_quest ("demo").set_val ("intro_on", 0)
@@ -48,6 +56,7 @@ class intro:
                 myself.set_schedule ("keyboard_control")
                 self.close_gate ()
                 myself.go_east ()
+                
 
 
     # -- Opens the gate

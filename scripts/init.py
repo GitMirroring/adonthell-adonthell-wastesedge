@@ -96,6 +96,7 @@ class title_screen:
         if self.draw_func != None:
             # -- Skip intro sequence
             if input_has_been_pushed (SDLK_ESCAPE):
+                audio_fade_out_background (500)
                 self.bag_t.set_visible (0)
                 self.bag_c.set_visible (0)
                 self.bag_o.set_visible (1)
