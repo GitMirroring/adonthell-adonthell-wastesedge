@@ -91,6 +91,8 @@ class main_menu (win_container):
         self.options.set_text ("Options")
         self.options.move (-self.options.length (), y_pos)
         self.options.pack()
+        self.options.set_can_be_selected (0)
+        self.options.set_brightness (1)
         self.options.thisown = 0
         y_pos = y_pos + 30
 	
