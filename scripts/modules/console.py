@@ -78,6 +78,11 @@ class console (adonthell.win_container):
                 self.history.append (text + '\n')
                 self.hist_idx = len (self.history)
     
+            # -- quit?
+            if text == "quit":
+                self.write_history ()
+                adonthell.gamedata_engine ().main_quit ()
+            
             # -- ... and try to execute it
             try:
                 result = eval (text, self.namespace)
