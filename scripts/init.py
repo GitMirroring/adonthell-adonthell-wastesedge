@@ -181,6 +181,8 @@ class title_screen:
             
         # -- Load game
         elif retval == 2:
+            adonthell.gamedata_player ().set_schedule_active (1)
+
             self.window.set_visible (0)
             self.cleanup ()
             adonthell.gamedata_engine ().mapview_start ()
@@ -226,5 +228,6 @@ if adonthell.gamedata_load_newest () == 0:
     title = title_screen ()
 else:
     # -- Quick-load
+    adonthell.gamedata_player ().set_schedule_active (1)
     adonthell.gametime_start_action ()
     adonthell.gamedata_engine ().main ()
