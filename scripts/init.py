@@ -916,6 +916,7 @@ class title_screen:
         jelom.jump_to (9, 2, 6)
         jelom.set_action ("talk")
         jelom.stand_north ()
+        jelom.set_color (5)
         jelom.set_schedule ("jelom")
         jelom.set_portrait ("jelom.pnm")
 
