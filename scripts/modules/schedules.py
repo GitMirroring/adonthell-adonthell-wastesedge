@@ -99,9 +99,9 @@ def speak (mychar, text):
 
         b = bubble (mychar, text)
         b.thisown = 0
-
+        
         # -- add the bubble to the win_manager, but don't give it the focus
-        win_manager_add (b)
+        win_manager_add_after (b, gamedata_map_engine ().get_mapview ())
 
 
 # -- the "bubble"-window
