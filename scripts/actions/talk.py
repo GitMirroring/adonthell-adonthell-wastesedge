@@ -29,7 +29,8 @@ class talk:
         if not args[0]: args[2].resume ()
         if not args[1]: args[3].resume ()
 
-        adonthell.gamedata_engine ().set_control_active (1)
+        if adonthell.gamedata_get_quest ("demo").get_val ("the_end") != 1:
+            adonthell.gamedata_engine ().set_control_active (1)
 
     def run (self, requester):
         if requester.get_name() == adonthell.gamedata_player ().get_name():
