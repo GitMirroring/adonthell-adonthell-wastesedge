@@ -209,7 +209,7 @@ class title_screen:
         del self.bag_c
         del self.bag_t
 
-        audio_pause_music ()
+        audio_fade_out_background (500)
         audio_unload_background (0)
 
 
