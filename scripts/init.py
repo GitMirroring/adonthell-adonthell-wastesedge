@@ -1215,6 +1215,27 @@ class title_screen:
         ev.x = 1
         ev.y = 6
         ev.dir = STAND_WEST
+        ev.set_script ("character_speak", (player.get_id (), \
+            "An old, dusty chest."))
+        lm.add_event (ev)
+        
+        # -- pantry
+        ev = action_event ()
+        ev.thisown = C
+        ev.submap = 8
+        ev.x = 3
+        ev.y = 5
+        ev.dir = STAND_NORTH
+        ev.set_script ("character_speak", (player.get_id (), \
+            "The Lady's luggage, but not what I am looking for."))
+        lm.add_event (ev)
+
+        ev = action_event ()
+        ev.thisown = C
+        ev.submap = 8
+        ev.x = 4
+        ev.y = 5
+        ev.dir = STAND_NORTH
         ev.set_script ("search_chest", (player.get_id (),))
         lm.add_event (ev)
 
