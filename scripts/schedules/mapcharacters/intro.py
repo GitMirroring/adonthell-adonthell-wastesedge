@@ -85,7 +85,7 @@ class intro:
 
             # Update squares walkability
             sm = adonthell.gamedata_engine ().get_landmap ().get_submap (0)
-            sm.get_square (6, 17).set_walkable_south (1)
+            sm.get_square (6, 17).set_walkable (0)
             sm.get_square (7, 17).set_walkable_south (1)
             sm.get_square (6, 18).set_walkable_west (0)
             sm.get_square (6, 19).set_walkable_west (0)
