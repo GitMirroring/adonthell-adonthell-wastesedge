@@ -894,10 +894,9 @@ class title_screen:
                 fellnir.stand_south ()
                 fellnir.set_schedule ("fellnir")
 
-                # -- A clone for now
                 tristan = gamedata_get_character ("Tristan Illig")
                 tristan.set_dialogue ("dialogues/tristan_start")
-                tristan.load ("servant2.mchar")
+                tristan.load ("illig.mchar")
                 tristan.set_map (map_engine.get_landmap ())
                 tristan.jump_to (1, 4, 6)
                 tristan.set_action ("talk")
