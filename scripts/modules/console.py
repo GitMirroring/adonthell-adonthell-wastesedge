@@ -79,7 +79,7 @@ class console (adonthell.win_container):
                 self.hist_idx = len (self.history)
     
             # -- quit?
-            if text == "quit":
+            if text == "quit" or text == "exit":
                 self.write_history ()
                 adonthell.gamedata_engine ().main_quit ()
             
