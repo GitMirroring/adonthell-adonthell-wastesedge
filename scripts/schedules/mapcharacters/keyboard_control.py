@@ -70,7 +70,8 @@ class keyboard_control:
         self.wnd = None
     
     def on_draw (self, mychar):
-        if mychar.posx () >= 17 and mychar.posx () <= 19:
+        if mychar.submap () == 0 and mychar.posx () >= 17 and mychar.posx () <= 19 \
+        and mychar.posy () == 12:
             view = adonthell.gamedata_engine ().get_mapview ()
             
             x = (mychar.posx () - view.posx () - mychar.base_x ()) * 20 \
