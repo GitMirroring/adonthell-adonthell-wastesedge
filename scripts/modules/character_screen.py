@@ -21,11 +21,6 @@ class character_screen (adonthell.win_container):
     def __init__(self):	
         adonthell.win_container.__init__(self)
 
-        self.thisown = 0
-        self.quit = 1
-
-        self.py_signal_connect (self.on_destroy, adonthell.win_event_DESTROY)
-
         # -- get font and theme
         self.font = adonthell.win_manager_get_font ("original")
         self.theme = adonthell.win_manager_get_theme ("original")
@@ -82,10 +77,5 @@ class character_screen (adonthell.win_container):
 
     # -- callback for accepting name
     def on_enter (self):
-        name = self.entry.text_char ()
-        adonthell.gamedata_player ().rename (name)
-        self.quit = 0
-
-    # -- callback to close the window
-    def on_destroy (self):
-        return self.quit
+        self.name = self.entry.text_char ()
+        adonthell.gamedata_engine ().main_quit ()
