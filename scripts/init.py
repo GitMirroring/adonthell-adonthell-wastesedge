@@ -179,7 +179,7 @@ class title_screen:
             # -- load the initial game
             gamedata_load (0)
             adonthell.gamedata_player ().set_name (cs.name)
-                
+            
             # -- on to the intro
             self.play_intro ()
             
