@@ -177,6 +177,8 @@ class main_menu (win_container):
 
     # -- Callback to close the window
     def on_destroy (self):
+        if self.quit == 0:
+            print "Closing Main Menu ..."
         return self.quit
 
     # -- pressing ESC will close the menu if it's open
