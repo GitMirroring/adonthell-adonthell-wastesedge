@@ -67,9 +67,9 @@ class character_screen (adonthell.win_container):
         self.add (self.entry)
         self.set_focus_object (self.entry)
         
-        self.set_visible_background (1);
-        self.set_visible_border (1);
-        self.set_visible_all (1);
+        self.set_visible_background (1)
+        self.set_visible_border (1)
+        self.set_visible_all (1)
         self.set_activate (1)
 
         self.entry.set_focus (1)
