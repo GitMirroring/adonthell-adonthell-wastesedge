@@ -177,13 +177,15 @@ class bubble (win_container):
 
     # -- draws the bubble above the character's head
     def on_update (self, mychar):
-        # -- but only if on the same submap as the player
-        if mychar.submap () == gamedata_player ().submap ():
-            x, y = self.get_window_pos (mychar)
-            self.move (x, y)
-            self.remain = self.remain - 1
-        else:
-            self.remain = 0
+        # -- but only if the map should be updated
+        if gamedata_map_engine ().should_update_map ():
+            # -- and if on the same submap as the player
+            if mychar.submap () == gamedata_player ().submap ():
+                x, y = self.get_window_pos (mychar)
+                self.move (x, y)
+                self.remain = self.remain - 1
+            else:
+                self.remain = 0
 
     # -- center the window above the characters head
     def get_window_pos (self, mychar):
