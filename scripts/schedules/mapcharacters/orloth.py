@@ -16,7 +16,7 @@
 #    From time to time he'll complain about the grandfather clock
 
 import adonthell
-import schedule
+from schedules.mapcharacters import schedule
 import random
 
 def _(message): return message

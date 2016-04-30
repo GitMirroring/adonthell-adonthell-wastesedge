@@ -16,7 +16,7 @@ import adonthell
 import main_menu
 import time
 
-class title_screen:
+class title_screen(object):
     def __init__ (self):
         # -- load our music
         adonthell.audio_load_background (0, "audio/at-demo-1.ogg")
@@ -40,11 +40,11 @@ class title_screen:
         self.bag_o.set_alpha (0)
         self.bag_o.move (0, 0)
         self.bag_o.pack ()
-        self.bag_o.set_visible (0)
+        self.bag_o.set_visible (False)
 
         self.bag_c = adonthell.win_image ()
         self.bag_c.load_raw ("gfx/cutscene/jewelbag_closed.img")
-        self.bag_c.set_visible (1)
+        self.bag_c.set_visible (True)
         self.bag_c.set_alpha (0)
         self.bag_c.move (0, 0)
         self.bag_c.pack ()
@@ -53,21 +53,21 @@ class title_screen:
         self.bag_t.load_raw ("gfx/cutscene/adonthell_03.img")
         self.bag_t.move (33, 86)
         self.bag_t.pack ()
-        self.bag_t.set_visible (0)
+        self.bag_t.set_visible (False)
 
         # -- create the window
         self.window = adonthell.win_container ()
         self.window.move (0, 0)
         self.window.resize (320, 240)
-        self.window.set_visible_border (0)
+        self.window.set_visible_border (False)
 
         # -- the order here is essential
         self.window.add (self.bag_c)
         self.window.add (self.bag_t)
         self.window.add (self.bag_o)
 
-        self.window.set_activate (1)
-        self.window.set_visible (1)
+        self.window.set_activate (True)
+        self.window.set_visible (True)
 
         self.window.py_signal_connect (self.on_update, adonthell.win_event_UPDATE)
         self.window.py_signal_connect (self.on_draw, adonthell.win_event_DRAW)
@@ -82,9 +82,8 @@ class title_screen:
         adonthell.gametime_start_action ()
         adonthell.gamedata_engine ().main (self.window, "title_sequence")
 
-
     def __del__ (self):
-        print "init: destructor called"
+        print ("init: destructor called")
 
     # -- catch ESC key
     def on_update (self):
@@ -92,12 +91,12 @@ class title_screen:
             # -- Skip intro sequence
             if adonthell.input_has_been_pushed (adonthell.SDLK_ESCAPE):
                 adonthell.audio_fade_out_background (500)
-                self.bag_t.set_visible (0)
-                self.bag_c.set_visible (0)
-                self.bag_o.set_visible (1)
+                self.bag_t.set_visible (False)
+                self.bag_c.set_visible (False)
+                self.bag_o.set_visible (True)
                 self.bag_o.set_alpha (255)
                 self.draw_func = None
-                self.show_menu (1, 0)
+                self.show_menu (True, False)
 
         # return self.retval
         return 1
@@ -111,7 +110,7 @@ class title_screen:
     def initial_fade_in (self):
         if self.alpha == 255:
             # -- display "Adonthell v0.3"
-            self.bag_t.set_visible (1)
+            self.bag_t.set_visible (True)
             self.wait_time = 35
             self.draw_func = self.wait
 
@@ -126,7 +125,7 @@ class title_screen:
         if self.wait_time == 0:
             # -- fade in open bag
             self.alpha = 0
-            self.bag_o.set_visible (1)
+            self.bag_o.set_visible (True)
             self.draw_func = self.fade_to_open
 
         else:
@@ -138,12 +137,12 @@ class title_screen:
     def fade_to_open (self):
         if self.alpha == 255:
             # -- Those pics are no longer needed
-            self.bag_t.set_visible (0)
-            self.bag_c.set_visible (0)
+            self.bag_t.set_visible (False)
+            self.bag_c.set_visible (False)
 
             # -- Add the menu
             self.draw_func = None
-            self.show_menu (0, 0)
+            self.show_menu (False, False)
 
         else:
             # -- fade in
@@ -180,12 +179,12 @@ class title_screen:
             
         # -- Load game
         elif retval == 2:
-            adonthell.gamedata_player ().set_schedule_active (1)
+            adonthell.gamedata_player ().set_schedule_active (True)
 
-            self.window.set_visible (0)
+            self.window.set_visible (False)
             self.cleanup ()
             adonthell.gamedata_engine ().mapview_start ()
-            adonthell.gamedata_engine ().set_control_active (1)
+            adonthell.gamedata_engine ().set_control_active (True)
             adonthell.gamedata_engine ().fade_in ()
 
         # -- quit the game
@@ -229,6 +228,6 @@ if adonthell.gamedata_load_newest () == 0:
     title = title_screen ()
 else:
     # -- Quick-load
-    adonthell.gamedata_player ().set_schedule_active (1)
+    adonthell.gamedata_player ().set_schedule_active (True)
     adonthell.gametime_start_action ()
     adonthell.gamedata_engine ().main ()

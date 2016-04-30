@@ -16,7 +16,7 @@
 #    When summoned by Orloth, he'll show the player to his room
 
 import adonthell
-import schedule
+from schedules.mapcharacters import schedule
 import random
 
 def _(message): return message

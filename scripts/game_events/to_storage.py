@@ -18,7 +18,7 @@ import events
 
 def _(message): return message
 
-class to_storage:
+class to_storage(object):
 
     # Parameters:
     # smdest: destination submap

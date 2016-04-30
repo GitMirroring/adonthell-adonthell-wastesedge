@@ -15,7 +15,7 @@
 import adonthell
 import random
 
-class to_cellar:
+class to_cellar(object):
 
     def __init__ (self, mapcharacterinstance):
         self.myself = mapcharacterinstance

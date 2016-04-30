@@ -26,19 +26,19 @@ import types
 #
 #    The derived schedule needs to call speak.__init__ (self) after
 #    setting the above values.
-class speak:
+class speak(object):
     def __init__ (self):
         # -- sanity checks
         if not hasattr (self, "myself"):
-            print "*** speak::__init__: character 'myself' not found!"
+            print ("*** speak::__init__: character 'myself' not found!")
         if not hasattr (self, "speech") and \
-            type (self.speech) != types.ListType:
-            print "*** speak::__init__: 'speech' list not found!"
+            not isinstance (self.speech, list):
+            print ("*** speak::__init__: 'speech' list not found!")
         if not hasattr (self, "speech_delay") and \
-            type (self.speech_delay) != types.TupleType:
-            print "*** speak::__init__: 'speech_delay' tuple not found!"
+            not isinstance (self.speech_delay, tuple):
+            print ("*** speak::__init__: 'speech_delay' tuple not found!")
         elif len (self.speech_delay) != 2:
-            print "*** speak::__init__: 'speech_delay' has wrong size!"
+            print ("*** speak::__init__: 'speech_delay' has wrong size!")
             
         # -- member initialization
         self.speech_length = len (self.speech)

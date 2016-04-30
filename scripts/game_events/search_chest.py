@@ -17,7 +17,7 @@ import adonthell
 # -- pygettext support
 def _(message): return message
 
-class search_chest:
+class search_chest(object):
 
     # Parameters:
     # name: name of the character that should speak when the event is triggered
@@ -29,11 +29,11 @@ class search_chest:
         if adonthell.gamedata_get_quest ("demo").get_val ("get_item") == 1:
             fgs = find_gem_screen ()
             
-            adonthell.gamedata_engine ().set_control_active (0)
-            adonthell.gamedata_player ().set_schedule_active (0)
+            adonthell.gamedata_engine ().set_control_active (False)
+            adonthell.gamedata_player ().set_schedule_active (False)
             adonthell.gamedata_engine ().main (fgs, "find_gem_screen")
-            adonthell.gamedata_player ().set_schedule_active (1)
-            adonthell.gamedata_engine ().set_control_active (1)
+            adonthell.gamedata_player ().set_schedule_active (True)
+            adonthell.gamedata_engine ().set_control_active (True)
             
             adonthell.gamedata_get_quest ("demo").set_val ("get_item", 2)
             adonthell.gamedata_get_quest ("demo").set_val ("have_gem", 1)
@@ -56,7 +56,7 @@ class find_gem_screen (adonthell.win_container):
         self.resize (205, 70)
         self.set_border (self.theme, adonthell.win_border_MINI)
         self.set_background (self.theme)
-        self.set_trans_background (1)
+        self.set_trans_background (True)
 
         # -- The window text
         self.text = adonthell.win_label ()
@@ -66,7 +66,7 @@ class find_gem_screen (adonthell.win_container):
         self.text.set_form (adonthell.label_AUTO_HEIGHT)
         self.text.set_text (_("Upon opening the chest, a small green something catches your attention ..."))
         self.text.pack ()
-        self.text.move (80, (self.height () - self.text.height ())/2)
+        self.text.move (80, (self.height () - self.text.height ())//2)
 
         # -- The character image
         self.image = adonthell.win_image ()
@@ -74,15 +74,15 @@ class find_gem_screen (adonthell.win_container):
         self.image.move (10, 3)
         self.image.resize (64, 64)
         self.image.load_pnm ("gfx/cutscene/gem.pnm")
-        self.image.set_mask (1)
+        self.image.set_mask (True)
         self.image.pack ()
         
         self.add (self.text)
         self.add (self.image)
         
-        self.set_visible_background (1)
-        self.set_visible_border (1)
-        self.set_visible_all (1)
+        self.set_visible_background (True)
+        self.set_visible_border (True)
+        self.set_visible_all (True)
 
     # -- catch relevant keypresses
     def on_update (self):
@@ -95,7 +95,7 @@ class find_gem_screen (adonthell.win_container):
             if self.state == 1:
                 self.text.set_text (_("There, inmidst your mistress' luggage, lies one of Master Fingolson's gems."))
                 self.text.pack ()
-                self.text.move (80, (self.height () - self.text.height ())/2)
+                self.text.move (80, (self.height () - self.text.height ())//2)
                 self.state = 2
                 
             # -- end

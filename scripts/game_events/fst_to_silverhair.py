@@ -18,7 +18,7 @@
 import adonthell
 import events
 
-class fst_to_silverhair:
+class fst_to_silverhair(object):
 
     # Parameters:
     # smdest: destination submap

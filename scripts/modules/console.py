@@ -39,14 +39,14 @@ class console (adonthell.win_container):
         self.resize (300, 80)
         self.set_border (self.theme)
         self.set_background (self.theme)
-        self.set_trans_background (1)
+        self.set_trans_background (True)
         
         self.info = adonthell.win_label ()
         self.info.thisown = 0
         self.info.move (5, 5)
         self.info.resize (290, 15)
-        self.info.set_cursor_visible (0)
-        self.info.set_cursor_moveable (0)
+        self.info.set_cursor_visible (False)
+        self.info.set_cursor_moveable (False)
         self.info.set_font (adonthell.win_manager_get_font ("blue"))
         self.info.set_text ("Python console (type 'quit' to exit)")
         self.info.pack ()
@@ -60,8 +60,8 @@ class console (adonthell.win_container):
         # -- causes a crash:
         # self.entry.set_form (label_AUTO_HEIGHT)
         self.entry.set_font (self.font)
-        self.entry.set_cursor_visible (1)
-        self.entry.set_cursor_moveable (1)
+        self.entry.set_cursor_visible (True)
+        self.entry.set_cursor_moveable (True)
         self.entry.set_text ("")
         self.entry.pack ()
         
@@ -69,13 +69,13 @@ class console (adonthell.win_container):
         self.add (self.entry)
         self.set_focus_object (self.entry)
         
-        self.set_visible_background (1);
-        self.set_visible_border (1);
-        self.set_visible_all (1);
-        self.set_activate (1)
+        self.set_visible_background (True);
+        self.set_visible_border (True);
+        self.set_visible_all (True);
+        self.set_activate (True)
 
-        self.entry.set_focus (1)
-        self.entry.set_activate (1)
+        self.entry.set_focus (True)
+        self.entry.set_activate (True)
 
     # -- callback for command execution
     def on_execute (self):

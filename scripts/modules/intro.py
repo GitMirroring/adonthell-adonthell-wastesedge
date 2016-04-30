@@ -44,17 +44,17 @@ player = image ()
 
 im1.load_raw ("gfx/cutscene/forest3.img")
 im2.load_raw ("gfx/cutscene/forest2.img")
-im2.set_mask (1)
+im2.set_mask (True)
 im3.load_raw ("gfx/cutscene/forest1.img")
-im3.set_mask (1)
+im3.set_mask (True)
 bg.load_raw ("gfx/cutscene/intro_bg.img")
 bg.set_alpha (0)
 inn_close.load_raw ("gfx/cutscene/intro_inn.img")
-inn_close.set_mask (1)
+inn_close.set_mask (True)
 talan.load_raw ("gfx/cutscene/intro_talan.img")
-talan.set_mask (1)
+talan.set_mask (True)
 player.load_raw ("gfx/cutscene/player.img")
-player.set_mask (1)
+player.set_mask (True)
 
 imblack = image ()
 imblack.resize (screen_length (), screen_height ())
@@ -75,12 +75,12 @@ theme = win_manager_get_theme ("original")
 font = win_manager_get_font ("white")
 cont = win_container ()
 cont.resize (250, 100)
-cont.move ((screen_length () - cont.length ())/2,
-           (screen_height () - cont.height ())/4)
+cont.move ((screen_length () - cont.length ())//2,
+           (screen_height () - cont.height ())//4)
 
 cont.set_border (theme)
 cont.set_background (theme)
-cont.set_trans_background (1)
+cont.set_trans_background (True)
 
 lab = win_label ()
 lab.move (5, 5)
@@ -107,10 +107,10 @@ the harshness of the road."),
 to let you in. As you\napproach the gate, you suddenly hear a voice from within."),
            _("                      \nSuddenly, it looked like the day would\nbe harder than I thought ..."))
 
-cont.set_visible_background (0);
-cont.set_visible_border (0);
-cont.set_visible_all (1);
-cont.set_activate (1)
+cont.set_visible_background (False);
+cont.set_visible_border (False);
+cont.set_visible_all (True);
+cont.set_activate (True)
 
 # Images for the speech
 bubbg = (0, image(), image())

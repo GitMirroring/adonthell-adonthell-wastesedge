@@ -15,7 +15,7 @@
 #    He guards the door to Lady Silverhair's room
 
 import adonthell
-import schedule
+from schedules.mapcharacters import schedule
 import random
 
 # -- pygettext support

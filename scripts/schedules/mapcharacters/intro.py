@@ -16,7 +16,7 @@
 
 import adonthell
 
-class intro:
+class intro(object):
 
     def __init__ (self, mapcharacterinstance):
         self.myself = mapcharacterinstance
@@ -34,7 +34,7 @@ class intro:
         adonthell.audio_load_background (0, "audio/at-demo-5.ogg")
         adonthell.audio_play_background (0)
         adonthell.audio_set_schedule ("in_game")
-        adonthell.audio_set_schedule_active (1)
+        adonthell.audio_set_schedule_active (True)
                         
         self.open_gate ()
 
@@ -48,7 +48,7 @@ class intro:
         
         self.myself.set_callback (None)
         self.myself.set_schedule ("keyboard_control")
-        self.myself.set_schedule_active (1)
+        self.myself.set_schedule_active (True)
         self.close_gate ()
         self.myself.go_east ()
 
@@ -68,10 +68,10 @@ class intro:
 
             # Update squares walkability
             sm = adonthell.gamedata_engine ().get_landmap ().get_submap (0)
-            sm.get_square (6, 17).set_walkable_south (0)
-            sm.get_square (7, 17).set_walkable_south (0)
-            sm.get_square (6, 18).set_walkable_west (1)
-            sm.get_square (6, 19).set_walkable_west (1)
+            sm.get_square (6, 17).set_walkable_south (False)
+            sm.get_square (7, 17).set_walkable_south (False)
+            sm.get_square (6, 18).set_walkable_west (True)
+            sm.get_square (6, 19).set_walkable_west (True)
 
     # Close the gate
     def close_gate (self):
@@ -88,8 +88,8 @@ class intro:
 
             # Update squares walkability
             sm = adonthell.gamedata_engine ().get_landmap ().get_submap (0)
-            sm.get_square (6, 17).set_walkable (0)
-            sm.get_square (7, 17).set_walkable_south (1)
-            sm.get_square (6, 18).set_walkable_west (0)
-            sm.get_square (6, 19).set_walkable_west (0)
-            sm.get_square (6, 20).set_walkable_west (0)
+            sm.get_square (6, 17).set_walkable (False)
+            sm.get_square (7, 17).set_walkable_south (True)
+            sm.get_square (6, 18).set_walkable_west (False)
+            sm.get_square (6, 19).set_walkable_west (False)
+            sm.get_square (6, 20).set_walkable_west (False)

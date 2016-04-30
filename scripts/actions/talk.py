@@ -17,7 +17,7 @@
 
 import adonthell
 
-class talk:
+class talk(object):
 
     def __init__ (self, mapcharacterinstance):
         self.myself = mapcharacterinstance
@@ -25,12 +25,12 @@ class talk:
     def restore_schedule (self, retval, args):
         # -- activate the characters' schedules
         # player isn't event-driven yet
-        args[2].set_schedule_active (1)
+        args[2].set_schedule_active (True)
         if not args[0]: args[2].resume ()
         if not args[1]: args[3].resume ()
 
         if adonthell.gamedata_get_quest ("demo").get_val ("the_end") != 1:
-            adonthell.gamedata_engine ().set_control_active (1)
+            adonthell.gamedata_engine ().set_control_active (True)
 
     def run (self, requester):
         if requester.get_name() == adonthell.gamedata_player ().get_name():
@@ -42,10 +42,10 @@ class talk:
             self.myself.pause ()
             requester.pause ()
             # player isn't event-driven yet
-            requester.set_schedule_active (0)
+            requester.set_schedule_active (False)
 
             # -- don't allow access to main menu and stuff
-            adonthell.gamedata_engine ().set_control_active (0)
+            adonthell.gamedata_engine ().set_control_active (False)
 
             # -- look into the player's face
             self.myself.look_invert (requester.currentmove ())

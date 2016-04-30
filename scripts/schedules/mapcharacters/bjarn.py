@@ -15,7 +15,7 @@
 #    He'll busy himself in his room
 
 import adonthell
-import schedule
+from schedules.mapcharacters import schedule
 import random
 
 def _(message): return message

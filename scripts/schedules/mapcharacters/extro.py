@@ -19,10 +19,10 @@ import events
 def N_(message): return message
 def _(message): return adonthell.nls_translate (message)
 
-class extro:
+class extro(object):
     def __init__(self, mapchar):
         # -- audio
-        adonthell.audio_set_schedule_active (0)
+        adonthell.audio_set_schedule_active (False)
         adonthell.audio_fade_out_background (1000)
         
         # -- grab the character's we need
@@ -193,7 +193,7 @@ class extro:
         
         self.chest = adonthell.win_image ()
         self.chest.load_raw ('gfx/cutscene/extro_chest.img')
-        self.chest.set_mask (1)
+        self.chest.set_mask (True)
         self.chest.move (75, 0)
         self.chest.pack ()
         self.chest.thisown = 0
@@ -220,7 +220,7 @@ class extro:
     def run (self):
         # -- deactivate game controls
         if self.index == 0:
-            adonthell.gamedata_engine ().set_control_active (0)
+            adonthell.gamedata_engine ().set_control_active (False)
 
         # -- Bjarn walks up to chest
         elif self.index == 20:
@@ -232,7 +232,7 @@ class extro:
             if (bjarn.follow_path () == 0):
                 return 
             else:
-                adonthell.gamedata_player ().set_schedule_active (0)
+                adonthell.gamedata_player ().set_schedule_active (False)
                 self.index = self.index + 1
                 self.zoom_to_chest ()
                 return
@@ -259,7 +259,7 @@ class extro:
         
         elif self.index == 36 and self.bubble == None:
             # -- shutdown the mapview, it's no longer needed
-            adonthell.gamedata_player ().set_schedule_active (0)
+            adonthell.gamedata_player ().set_schedule_active (False)
             adonthell.gamedata_engine ().fade_out ()
             adonthell.gamedata_engine ().mapview_stop ()
             self.fade_to_forest ()
@@ -287,11 +287,11 @@ class extro:
             offy = 0
             
             if area.area_length () * 20 < view.length ():
-                offx = (view.length () - area.area_length () * 20) / 2
+                offx = (view.length () - area.area_length () * 20) // 2
             if ((area.area_height() * 20) < view.height()):
-                offy = (view.height () - area.area_height() * 20) / 2
+                offy = (view.height () - area.area_height() * 20) // 2
             
-            x = (npc.posx () - view.posx ()) * 20 + offx + 10 - length / 2
+            x = (npc.posx () - view.posx ()) * 20 + offx + 10 - length // 2
             y = (npc.posy () - view.posy ()) * 20 + offy - 15
         else:
             color = 'red'
@@ -304,10 +304,10 @@ class extro:
         if npc != None:
             bubble.move (x, y - bubble.height ())
         else:
-            bubble.move (160 - bubble.length () / 2, 20)
+            bubble.move (160 - bubble.length () // 2, 20)
         
         # -- display
-        bubble.set_visible (1)
+        bubble.set_visible (True)
         adonthell.win_manager_get_active ().add (bubble)
         
         bubble.py_signal_connect (self.on_close_bubble, adonthell.win_event_CLOSE)
@@ -322,11 +322,11 @@ class extro:
         self.window = adonthell.win_container ()
         self.window.move (0, 0)
         self.window.resize (320, 240)
-        self.window.set_visible_border (0)
+        self.window.set_visible_border (False)
         self.window.add (self.wall)
         self.window.add (self.chest)
-        self.window.set_activate (1)
-        self.window.set_visible_all (1)
+        self.window.set_activate (True)
+        self.window.set_visible_all (True)
         self.window.py_signal_connect (self.on_draw, adonthell.win_event_UPDATE)
         
         self.draw_func = self.move_chest
@@ -410,7 +410,7 @@ class extro:
         # -- fade closed bag in
         elif self.step == 1:
             self.c_bag.set_alpha (1)
-            self.c_bag.set_visible (1)
+            self.c_bag.set_visible (True)
             self.window.add (self.c_bag)
             self.step = self.step + 1            
 
@@ -440,7 +440,7 @@ class extro:
         # -- fade in open bag 
         elif self.step == 308:
             self.o_bag.set_alpha (3)
-            self.o_bag.set_visible (1)
+            self.o_bag.set_visible (True)
             self.window.add (self.o_bag)
             self.step = self.step + 1
 
@@ -458,7 +458,7 @@ class extro:
             adonthell.audio_load_background (1, "audio/at-demo-a.ogg")
             adonthell.audio_play_background (1)
             
-            self.bjarn.set_visible (1)
+            self.bjarn.set_visible (True)
             self.window.add (self.bjarn)
             self.window.remove (self.c_bag)
             self.window.remove (self.o_bag)
@@ -485,7 +485,7 @@ class extro:
                 adonthell.win_manager_get_active ().remove (self.bubble)
                 self.bubble = None
             adonthell.gamedata_engine ().main_quit ()
-            adonthell.gamedata_player ().set_schedule_active (1)
+            adonthell.gamedata_player ().set_schedule_active (True)
             self.done = 0
             self.index = 25
         
@@ -503,11 +503,11 @@ class extro:
         
         self.wood2 = adonthell.image ()
         self.wood2.load_raw ("gfx/cutscene/forest2.img")
-        self.wood2.set_mask (1)
+        self.wood2.set_mask (True)
         
         self.wood3 = adonthell.image ()
         self.wood3.load_raw ("gfx/cutscene/forest1.img")
-        self.wood3.set_mask (1)
+        self.wood3.set_mask (True)
 
         self.alek_run = adonthell.animation ()
         self.alek_run.load ("gfx/cutscene/running_alek.anim")
@@ -531,14 +531,14 @@ class extro:
         self.window = adonthell.win_container ()
         self.window.move (0, 0)
         self.window.resize (320, 240)
-        self.window.set_visible_border (0)
-        self.window.set_trans_background (1)
+        self.window.set_visible_border (False)
+        self.window.set_trans_background (True)
         
         self.window.add (self.black)
         self.window.add (self.label)
         
-        self.window.set_activate (1)
-        self.window.set_visible_all (1)
+        self.window.set_activate (True)
+        self.window.set_visible_all (True)
         
         # -- audio
         adonthell.audio_fade_out_background (500)
@@ -553,7 +553,7 @@ class extro:
         self.cursor = 0     # -- cursor in the typeover text
         self.x = [0, 0, 0]  # -- offsets of the 3 forest pics and Alek
 
-        adonthell.gamedata_engine ().set_update_map (0)
+        adonthell.gamedata_engine ().set_update_map (False)
         self.letsexit = 0
         
         adonthell.gametime_update ()
@@ -680,10 +680,10 @@ class extro:
         self.window = adonthell.win_container ()
         self.window.move (0, 30)
         self.window.resize (320, 180)
-        self.window.set_visible_border (0)
-        self.window.set_trans_background (1)
-        self.window.set_activate (1)
-        self.window.set_visible (1)
+        self.window.set_visible_border (False)
+        self.window.set_trans_background (True)
+        self.window.set_activate (True)
+        self.window.set_visible (True)
 
         # -- list of visible credit lines        
         self.labels = []
@@ -710,7 +710,7 @@ class extro:
         label.set_form (adonthell.label_AUTO_SIZE)
         label.set_text (self.credits[self.index][0])
         label.move (label.x (), ypos)
-        label.set_visible (1)
+        label.set_visible (True)
         label.thisown = 0
         label.pack ()
 
@@ -743,7 +743,7 @@ class extro:
             
             # -- stop 'The END' in the middle of the screen 
             if self.credits[self.index][1] == -1:
-                if label.y () + label.height ()/2 == 90:
+                if label.y () + label.height ()//2 == 90:
                     self.labels.remove (label)
                     self.delay = 0
                     self.step = 1

@@ -17,7 +17,7 @@ import events
 
 def _(message): return message
 
-class silverhair_to_fst:
+class silverhair_to_fst(object):
 
     # Parameters:
     # smdest: destination submap

@@ -308,7 +308,7 @@ class erek_start (dialogue.base):
 		    jelom.time_callback_string ("1t", "start_talking")
 		
 		    erek = adonthell.gamedata_get_character ("Erek Stonebreaker")
-		    erek.set_schedule_active (0)
+		    erek.set_schedule_active (False)
 		    import events
 		    events.switch_submap (self.the_player, 9, 1, 3, 3)
 		    events.switch_submap (erek, 9, 2, 4, 0)

@@ -16,7 +16,7 @@
 import adonthell
 import events
 
-class brn_to_silverhair:
+class brn_to_silverhair(object):
 
     # Parameters:
     # smdest: destination submap

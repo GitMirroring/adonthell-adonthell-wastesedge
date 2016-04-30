@@ -60,7 +60,7 @@ class keyboard_control:
     # -- BEGIN veranda hack
     def enable_veranda_hack (self):
         self.wnd = adonthell.win_container ()
-        self.wnd.set_visible (0)
+        self.wnd.set_visible (False)
         self.wnd.thisown = 0
         self.wnd.py_signal_connect (self.on_draw, adonthell.win_event_DRAW, self.myself)
         adonthell.win_manager_get_active ().add (self.wnd)

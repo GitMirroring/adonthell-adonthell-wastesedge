@@ -18,7 +18,7 @@
 import adonthell
 import events
 
-class cellar_to_bjarn:
+class cellar_to_bjarn(object):
 
     # Parameters:
     # smdest: destination submap

@@ -21,14 +21,14 @@ def _(message): return nls_translate (message)
 class main_menu (win_container):
 
     # Displays Waste's Edge's Main menu
-    #   startup defines whether the options scroll into view (0) or simply appear (1)
-    #   enable_s defines whether we have a "save" option (1) or not (0)
-    #   enable_b turns background/border on (1) or off (0)
-    def __init__ (self, startup, enable_s, enable_b = 0):	
+    #   startup defines whether the options scroll into view (False) or simply appear (True)
+    #   enable_s defines whether we have a "save" option (True) or not (False)
+    #   enable_b turns background/border on (True) or off (False)
+    def __init__ (self, startup, enable_s, enable_b = False):	
         win_container.__init__(self)
         
         # -- Init Position
-        self.move (0, 0)	
+        self.move (0, 0)
         self.resize (320, 240)
         
         # -- load font and theme
@@ -45,8 +45,8 @@ class main_menu (win_container):
         
         self.a_title = win_image()
         self.a_title.load_raw ("gfx/cutscene/adonthell_green.img")
-        self.a_title.set_mask (1)
-        self.a_title.move ((self.length() - self.a_title.length())/2, y_pos)
+        self.a_title.set_mask (True)
+        self.a_title.move ((self.length() - self.a_title.length())//2, y_pos)
         self.a_title.thisown = 0
         self.a_title.pack()
         y_pos = y_pos + 30
@@ -55,7 +55,7 @@ class main_menu (win_container):
         self.title.set_font(self.font)
         self.title.set_form (label_AUTO_SIZE)
         self.title.set_text ("-- Waste's Edge --")
-        self.title.move ((self.length()-self.title.length())/2, y_pos)
+        self.title.move ((self.length()-self.title.length())//2, y_pos)
         self.title.thisown = 0
         self.title.pack()
         y_pos = y_pos + 40
@@ -94,8 +94,8 @@ class main_menu (win_container):
         self.options.set_text (_("Options"))
         self.options.move (-self.options.length (), y_pos)
         self.options.pack()
-        self.options.set_can_be_selected (0)
-        self.options.set_brightness (1)
+        self.options.set_can_be_selected (False)
+        self.options.set_brightness (True)
         self.options.thisown = 0
         y_pos = y_pos + 30
 	
@@ -117,8 +117,8 @@ class main_menu (win_container):
         for label in self.labels:
             self.add (label)    
 	   	
-        self.set_activate (1)
-        self.set_visible_all (1)	
+        self.set_activate (True)
+        self.set_visible_all (True)	
 
         if startup == 0:
             self.startup = 1
@@ -127,14 +127,14 @@ class main_menu (win_container):
             self.moves = ()
 
             for label in self.labels:
-                self.goals = self.goals + ((self.length () - label.length ())/2,)
+                self.goals = self.goals + ((self.length () - label.length ())//2,)
                 self.moves = self.moves + (3*sign,)
                 sign = sign * -1
 
         else:
             self.startup = 0
             for label in self.labels:
-                label.move ((self.length()-label.length())/2, label.y ())
+                label.move ((self.length()-label.length())//2, label.y ())
             self.add_to_select ()
 
 
@@ -149,16 +149,16 @@ class main_menu (win_container):
 
         self.select.set_background (self.theme)
         self.select.set_visible_background (self.enable_b)
-        self.select.set_trans_background (1)
+        self.select.set_trans_background (True)
 
         self.select.set_border(self.theme, win_border_MINI)
         self.select.set_visible_border (self.enable_b)
 
-        self.select.set_circle (1)
-        self.select.set_visible_all (1)
+        self.select.set_circle (True)
+        self.select.set_visible_all (True)
         self.select.thisown = 0
 
-        self.select.set_activate (1)
+        self.select.set_activate (True)
         self.set_focus_object (self.select)
 
         self.add (self.select)
@@ -175,7 +175,7 @@ class main_menu (win_container):
         self.set_align (win_base_ALIGN_CENTER)
         self.add (self.a_title)
         self.add (self.title)
-        self.set_visible_all (1)
+        self.set_visible_all (True)
 
 
     # -- after closing the menu, this returns the selected option
@@ -212,11 +212,11 @@ class main_menu (win_container):
         # -- Load Game
         if self.retval == 2:
             lg = data_screen (LOAD_SCREEN)
-            lg.set_activate (1)
+            lg.set_activate (True)
             
             # -- hide the game menu if we are not on the title screen
             if self.enable_save == 1:
-                self.set_visible (0)
+                self.set_visible (False)
             
             # -- open the Load screen
             gamedata_engine ().main (lg, "load_screen")
@@ -229,10 +229,10 @@ class main_menu (win_container):
         # -- Save Game
         elif self.retval == 3:
             lg = data_screen (SAVE_SCREEN)
-            lg.set_activate (1)
+            lg.set_activate (True)
             
             # -- hide the game menu
-            self.set_visible (0)
+            self.set_visible (False)
             
             # -- open the Load screen
             gamedata_engine ().main (lg, "save_screen")

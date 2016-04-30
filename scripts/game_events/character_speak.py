@@ -14,7 +14,7 @@
 
 import adonthell
 
-class character_speak:
+class character_speak(object):
 
     # Parameters:
     # name: name of the character that should speak when the event is triggered

@@ -32,7 +32,7 @@ class character_screen (adonthell.win_container):
         self.resize (200, 110)
         self.set_border (self.theme)
         self.set_background (self.theme)
-        self.set_trans_background (1)
+        self.set_trans_background (True)
 
         # -- The window title
         self.title = adonthell.win_label ()
@@ -42,7 +42,7 @@ class character_screen (adonthell.win_container):
         self.title.set_form (adonthell.label_AUTO_SIZE)
         self.title.set_text (_("Enter your character's name"))
         self.title.pack ()
-        self.title.move ((self.length () - self.title.length ())/2, 10)
+        self.title.move ((self.length () - self.title.length ())//2, 10)
 
         # -- The character image
         self.image = adonthell.win_image ()
@@ -50,7 +50,7 @@ class character_screen (adonthell.win_container):
         self.image.move (10, 35)
         self.image.resize (64, 64)
         self.image.load_pnm ("gfx/portraits/player.pnm")
-        self.image.set_mask (1)
+        self.image.set_mask (True)
         self.image.pack ()
 
         # -- The text entry
@@ -60,8 +60,8 @@ class character_screen (adonthell.win_container):
         self.entry.move (90, 62)
         self.entry.resize (100, 20)
         self.entry.set_font (self.font)
-        self.entry.set_cursor_visible (1)
-        self.entry.set_cursor_moveable (1)
+        self.entry.set_cursor_visible (True)
+        self.entry.set_cursor_moveable (True)
         self.entry.set_text ("Banec")
         self.entry.pack ()
         
@@ -70,13 +70,13 @@ class character_screen (adonthell.win_container):
         self.add (self.entry)
         self.set_focus_object (self.entry)
         
-        self.set_visible_background (1)
-        self.set_visible_border (1)
-        self.set_visible_all (1)
-        self.set_activate (1)
+        self.set_visible_background (True)
+        self.set_visible_border (True)
+        self.set_visible_all (True)
+        self.set_activate (True)
 
-        self.entry.set_focus (1)
-        self.entry.set_activate (1)
+        self.entry.set_focus (True)
+        self.entry.set_activate (True)
 
     # -- callback for accepting name
     def on_enter (self):

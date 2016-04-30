@@ -7,10 +7,11 @@ msgid ""
 msgstr ""
 "Project-Id-Version: wastesedge 0.3.4\n"
 "Report-Msgid-Bugs-To: adonthell-project@linuxgames.com\n"
-"POT-Creation-Date: 2008-06-29 11:56+0200\n"
+"POT-Creation-Date: 2016-04-25 23:16+0200\n"
 "PO-Revision-Date: 2004-12-08 16:01+0100\n"
 "Last-Translator: Paolo Gatti <paolo dot gatti at vodafone dot it>\n"
 "Language-Team: Italian\n"
+"Language: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -1068,6 +1069,7 @@ msgstr ""
 "Fingolson, se si tratta di affari."
 
 #: scripts/dialogues/erek_start.py:15
+#, python-brace-format
 msgid ""
 "Forgive me, but I couldn't help but hear you telling {get_right_npc} of your "
 "connection with that Silverhair woman."
@@ -1336,8 +1338,8 @@ msgstr "Posso parlarti, er... come ti chiami?"
 
 #: scripts/dialogues/erek_start.py:53
 msgid ""
-"I am Erek Stonebreaker, aspirant to the trading business, at your service $fm"
-"{madam/sir}."
+"I am Erek Stonebreaker, aspirant to the trading business, at your service "
+"$fm{madam/sir}."
 msgstr ""
 "Sono Erek Stonebreaker, aspirante mercante, al tuo servizio $fm{signora/"
 "signore}."
@@ -1383,6 +1385,7 @@ msgid "I did not know that this was of any importance to you, Erek."
 msgstr "Non credevo che per te la cosa fosse importante, Erek."
 
 #: scripts/dialogues/erek_start.py:62
+#, python-brace-format
 msgid ""
 "But only by chance: I heard you talking to {get_right_npc}! It's simply not "
 "right, $name! You are familiar with the prime suspect, but you make me "
@@ -2764,9 +2767,10 @@ msgstr ""
 "liberarla?"
 
 #: scripts/dialogues/janesta_start.py:8
+#, fuzzy
 msgid ""
 "I will try, Janesta.  But you must be brave.  This is a difficult time for "
-"Lady Silverhair, and she needs us all to help her though."
+"Lady Silverhair, and she needs us all to help her through."
 msgstr ""
 "Ci proverò, Janesta. Ma devi avere coraggio. Sono tempi difficili per Lady "
 "Silverhair, e le serve tutto il nostro aiuto."
@@ -3988,6 +3992,7 @@ msgstr ""
 "gli succeda niente di male."
 
 #: scripts/dialogues/lucia_start.py:93
+#, python-brace-format
 msgid ""
 "I know that {who_heard_noise} heard a noise outside the inn during that "
 "night."
@@ -4075,6 +4080,7 @@ msgstr ""
 "furto."
 
 #: scripts/dialogues/lucia_start.py:107
+#, python-brace-format
 msgid "But {who_heard_noise} heard something outside the inn as well."
 msgstr "Ma anche {who_heard_noise} sentito qualcosa fuori dalla locanda."
 

@@ -16,7 +16,7 @@
 
 import adonthell
 
-class in_game:
+class in_game(object):
     def __init__ (self):
         pass
 

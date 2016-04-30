@@ -141,7 +141,7 @@ class jelom_2nd (dialogue.base):
 		    illig.time_callback_string ("7t", "walk")
 		
 		    player = adonthell.gamedata_player ()
-		    player.set_schedule_active (1)
+		    player.set_schedule_active (True)
 		    player.set_schedule ("to_cellar")
 		    player.time_callback_string ("2t", "walk")
 		

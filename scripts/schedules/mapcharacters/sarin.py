@@ -16,7 +16,7 @@
 #    to time he'll stop and chose another direction
 
 import adonthell
-import schedule 
+from schedules.mapcharacters import schedule 
 import random
 
 def _(message): return message

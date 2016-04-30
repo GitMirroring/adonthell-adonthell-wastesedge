@@ -16,7 +16,7 @@
 #    window and make a remark about the weather.
 
 import adonthell
-import schedule
+from schedules.mapcharacters import schedule
 import random
 
 # -- pygettext support

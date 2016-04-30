@@ -14,7 +14,7 @@
 
 import adonthell
 
-class open_inn_door:
+class open_inn_door(object):
 
     def __init__ (self, eventinstance):
         pass

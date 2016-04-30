@@ -14,7 +14,7 @@
 
 from adonthell import *
 
-class control:
+class control(object):
 
     def run (self):
         # -- bring up the main menu
@@ -23,11 +23,11 @@ class control:
 
             # -- create main menu without animation, 
             #    with saving and background enabled
-            menu = main_menu.main_menu (1, 1, 1)
+            menu = main_menu.main_menu (True, True, True)
 
             # -- Stop updating the player
-            gamedata_player ().set_schedule_active (0)
-            gamedata_engine ().set_control_active (0)
+            gamedata_player ().set_schedule_active (False)
+            gamedata_engine ().set_control_active (False)
 
             # -- open the main menu
             gamedata_engine ().main (menu, "game_menu")
@@ -38,8 +38,8 @@ class control:
                 gamedata_engine ().main_quit ()
             else:
                 # -- continue
-                gamedata_player ().set_schedule_active (1)
-                gamedata_engine ().set_control_active (1)
+                gamedata_player ().set_schedule_active (True)
+                gamedata_engine ().set_control_active (True)
 
             win_container.__del__ (menu)
 
@@ -47,35 +47,35 @@ class control:
         # -- shortcut to the load screen
         elif input_has_been_pushed (SDLK_l):
             s = data_screen (LOAD_SCREEN)
-            s.set_activate (1)	
+            s.set_activate (True)	
 
             # -- Stop updating the player
-            gamedata_player ().set_schedule_active (0)
-            gamedata_engine ().set_control_active (0)
+            gamedata_player ().set_schedule_active (False)
+            gamedata_engine ().set_control_active (False)
             
             # -- open the load screen
             gamedata_engine ().main (s, "load_screen")
             
             # -- continue
-            gamedata_player ().set_schedule_active (1)
-            gamedata_engine ().set_control_active (1)
+            gamedata_player ().set_schedule_active (True)
+            gamedata_engine ().set_control_active (True)
             
 
         # -- and to the save screen
         elif input_has_been_pushed (SDLK_s):
             s = data_screen (SAVE_SCREEN)
-            s.set_activate (1)	
+            s.set_activate (True)	
 
             # -- Stop updating the player
-            gamedata_player ().set_schedule_active (0)
-            gamedata_engine ().set_control_active (0)
+            gamedata_player ().set_schedule_active (False)
+            gamedata_engine ().set_control_active (False)
             
             # -- open the save screen
             gamedata_engine ().main (s, "save_screen")
 
             # -- continue
-            gamedata_player ().set_schedule_active (1)
-            gamedata_engine ().set_control_active (1)
+            gamedata_player ().set_schedule_active (True)
+            gamedata_engine ().set_control_active (True)
 
 
         # -- python console
@@ -83,15 +83,15 @@ class control:
             import console
 
             c = console.console (globals ())
-            c.set_activate (1)
+            c.set_activate (True)
 
             # -- Stop updating the player
-            gamedata_player ().set_schedule_active (0)
-            gamedata_engine ().set_control_active (0)
+            gamedata_player ().set_schedule_active (False)
+            gamedata_engine ().set_control_active (False)
 
             # -- open the console
             gamedata_engine ().main (c, "console")
 
             # -- continue
-            gamedata_player ().set_schedule_active (1)
-            gamedata_engine ().set_control_active (1)
+            gamedata_player ().set_schedule_active (True)
+            gamedata_engine ().set_control_active (True)
