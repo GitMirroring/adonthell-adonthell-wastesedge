@@ -85,6 +85,8 @@ class to_cellar(object):
             bjarn = adonthell.gamedata_get_character ("Bjarn Fingolson")
             bjarn.set_dialogue ("dialogues.extro")
             bjarn.pause ()
+            bjarn.stop_moving ()
+            bjarn.set_offset (0, 0)
             bjarn.launch_action (self.myself)
                         
         else:
