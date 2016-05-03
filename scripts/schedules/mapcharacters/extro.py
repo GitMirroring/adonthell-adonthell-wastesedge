@@ -153,7 +153,7 @@ class extro(object):
             ("John Havard", 1), \
             ("James Nash", 2), \
             (_("soundtrack available on:"), 1), \
-            ("http://zhaymusic.com/wastesedge/", 5), \
+            ("http://bandcamp.zhaytee.net", 5), \
             (_("the Adonthell team wishes to thank:"), 2), \
             ("Al Koskelin", 1), \
             ("Andrew Henderson", 1), \
@@ -168,7 +168,7 @@ class extro(object):
             (_("Software developers whose work"), 1), \
             (_("made Adonthell possible"), 3), \
             (_("career portal:"), 1), \
-            ("http://adonthell.linuxgames.com/development/", 5), \
+            ("http://adonthell.nongnu.org", 5), \
             (_("No Yetis were harmed during\n the production of this game"), 5), \
             (_("presented in"), 2), \
             (_("Ogg Vorbis Stereo"), 1), \
