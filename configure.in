@@ -2,9 +2,12 @@ dnl **************************************************************
 dnl Process this file with autoconf to produce a configure script.
 dnl **************************************************************
 
-AC_PREREQ(2.50)
-AC_INIT(wastesedge, 0.3.5, adonthell-devel@nongnu.org, wastesedge)
-AM_INIT_AUTOMAKE(wastesedge, 0.3.5)
+AC_PREREQ(2.60)
+AC_INIT([wastesedge], [0.3.6])
+AC_CONFIG_SRCDIR([README])
+AC_CONFIG_AUX_DIR(.)
+
+AM_INIT_AUTOMAKE
 
 dnl ***************
 dnl gettext support
@@ -25,9 +28,10 @@ AC_ARG_WITH(adonthell-binary,
             adonthell_binary="$withval", adonthell_binary=none)
 
 dnl Checking for Adonthell
+
 if test x$adonthelldatadir = xnone; then
-   AC_PATH_PROG(adonthell_binary, adonthell-0.3)
-   if test x$adonthell_binary = x ; then
+   AC_PATH_PROG(adonthell_binary, adonthell-0.3, no)
+   if test "$adonthell_binary" = "no" ; then
        echo "*** Waste's Edge requires the Adonthell game engine. Exiting ..."
        exit 1
    fi
@@ -51,17 +55,18 @@ adonthellver="$adonthell_major_ver.$adonthell_minor_ver.$adonthell_micro_ver"
 
 AC_MSG_RESULT($adonthellver)
 
-if test $adonthell_major_ver -eq 0 -a $adonthell_minor_ver -eq 3 -a $adonthell_micro_ver -gt 4 ;
+if test $adonthell_major_ver -eq 0 -a $adonthell_minor_ver -eq 3 -a $adonthell_micro_ver -gt 5 ;
 then
     haveadonthell=yes
 fi
 
 if test x$haveadonthell != xyes ; then
-   echo "*** This version of Waste's Edge requires Adonthell v0.3.5 or greater!"
+   echo "*** This version of Waste's Edge requires Adonthell v0.3.6 or greater!"
    exit 1
 fi
 
 dnl Checking for the Adonthell data directory
+
 if test x$adonthelldatadir = xnone; then
    AC_MSG_CHECKING(for Adonthell data directory)
    adonthelldatadir=`$adonthell_binary -d`

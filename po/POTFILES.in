@@ -40,6 +40,7 @@ scripts/modules/player_text.py
 
 # --misc stuff
 scripts/modules/character_screen.py
+scripts/modules/option_screen.py
 scripts/modules/intro.py
 scripts/modules/main_menu.py
 scripts/game_events/search_chest.py

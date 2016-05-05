@@ -13,6 +13,7 @@
 #
 
 from adonthell import *
+from modules import option_screen
 
 # -- pygettext support
 def _(message): return nls_translate (message)
@@ -94,8 +95,6 @@ class main_menu (win_container):
         self.options.set_text (_("Options"))
         self.options.move (-self.options.length (), y_pos)
         self.options.pack()
-        self.options.set_can_be_selected (False)
-        self.options.set_brightness (True)
         self.options.thisown = 0
         y_pos = y_pos + 30
 	
@@ -168,9 +167,6 @@ class main_menu (win_container):
             label.move (label.x () - 70, label.y () - 10)
             self.select.add (label)
 
-        # -- cleanup
-        del self.labels
-        
         # -- add the title
         self.set_align (win_base_ALIGN_CENTER)
         self.add (self.a_title)
@@ -214,9 +210,8 @@ class main_menu (win_container):
             lg = data_screen (LOAD_SCREEN)
             lg.set_activate (True)
             
-            # -- hide the game menu if we are not on the title screen
-            if self.enable_save == 1:
-                self.set_visible (False)
+            # -- hide the game menu
+            self.set_visible (False)
             
             # -- open the Load screen
             gamedata_engine ().main (lg, "load_screen")
@@ -224,6 +219,7 @@ class main_menu (win_container):
             # -- if we are on the title screen, only close the 
             #    game menu if a game has been loaded
             if self.enable_save == 0 and lg.get_result () == 0:
+                self.set_visible (True)
                 return
             
         # -- Save Game
@@ -234,8 +230,25 @@ class main_menu (win_container):
             # -- hide the game menu
             self.set_visible (False)
             
-            # -- open the Load screen
+            # -- open the save screen
             gamedata_engine ().main (lg, "save_screen")
+            
+        # -- Settings
+        elif self.retval == 4:
+            lg = option_screen.option_screen()
+            lg.set_activate (True)
+            
+            # -- hide the game menu
+            self.set_visible (False)
+            
+            # -- open the settings screen
+            gamedata_engine ().main (lg, "option_screen")
+
+            if lg.language_changed():
+                self.update_labels()
+
+            self.set_visible (True)
+            return
 
         # -- close the main menu        
         gamedata_engine ().main_quit ()
@@ -264,5 +277,23 @@ class main_menu (win_container):
 
         return done
 
+    def update_labels(self):
+        # -- change label text
+        if self.enable_save == 0:
+            self.new_game.set_text (_("New Game"))
+        else: 
+            self.new_game.set_text (_("Continue"))
+            self.save_game.set_text (_("Save Game"))
+        
+        self.load_game.set_text (_("Load Game"))
+        self.options.set_text (_("Options"))
+        self.labquit.set_text (_("Quit"))
+        
+        # -- center labels again
+        for label in self.labels:
+            label.pack()
+            label.move ((self.select.length()-label.length())//2, label.y ())
+
     def __del__ (self):
-        pass
+        # -- cleanup
+        del self.labels
