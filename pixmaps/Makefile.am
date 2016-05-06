@@ -1,5 +1,5 @@
-pixmapdir = $(datadir)/pixmaps
+iconsdir = $(datadir)/icons/hicolor
 
-pixmap_DATA = wastesedge_16x16.xpm wastesedge_32x32.xpm
-
-EXTRA_DIST = $(pixmap_DATA)
+nobase_dist_icons_DATA = \
+    48x48/apps/wastesedge.png \
+    128x128/apps/wastesedge.png
