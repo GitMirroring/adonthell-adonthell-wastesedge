@@ -81,7 +81,7 @@ gamedatadir="${adonthelldatadir}/games/wastesedge"
 AC_SUBST(gamedatadir)
 AC_SUBST(adonthell_binary)
 
-AC_OUTPUT([ 
+AC_CONFIG_FILES([ 
 wastesedge.desktop
 wastesedge.spec
 Makefile
@@ -144,3 +144,4 @@ scripts/schedules/mapviews/Makefile
 scripts/Makefile
 scripts/actions/Makefile
 ])
+AC_OUTPUT
