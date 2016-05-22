@@ -33,7 +33,7 @@ class control(object):
             gamedata_engine ().main (menu, "game_menu")
             
             # -- main menu closed -> see what to do
-            if menu.get_result () == 5:
+            if menu.get_result () == 6:
                 # -- quit the game
                 gamedata_engine ().main_quit ()
             else:

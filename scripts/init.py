@@ -33,6 +33,11 @@ class title_screen(object):
         adonthell.win_manager_add_font ("white")
         adonthell.win_manager_add_font ("original")
         adonthell.win_manager_add_font ("silverleaf")
+        
+        # -- register callback to display popup on achievement unlock
+        #    doing it this way so that the achievement titles need not be known
+        #    by game engine
+        adonthell.achievements.py_signal_connect (self.on_achievement_unlocked)
 
         # -- load our images
         self.bag_o = adonthell.win_image ()
@@ -218,6 +223,12 @@ class title_screen(object):
         adonthell.gamedata_engine ().mapview_start ()
         adonthell.gametime_update ()
         adonthell.gamedata_engine ().fade_in ()
+        
+    def on_achievement_unlocked(self, achievement):
+        # -- shows a popup everytime an achievement is unlocked
+        import achievement_screen
+        popup = achievement_screen.achievement_popup(achievement)
+        adonthell.win_manager.get_active().add(popup)
 
 # -- Main --
 adonthell.audio_load_wave (0, "audio/select.wav")

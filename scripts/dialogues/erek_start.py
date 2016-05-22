@@ -144,14 +144,18 @@ class erek_start (dialogue.base):
 		"adonthell.gamedata_get_quest(\"demo\").get_val (\"convince_jelom\") == 1 and adonthell.gamedata_get_quest(\"demo\").get_val (\"gem_worthless\") >= 2\n"]
 
 	code = [\
-		"self.the_npc.set_val (\"talked_to\", 1)\n",\
+		"self.the_npc.set_val (\"talked_to\", 1)\nadonthell.achievements.update(2, 1)\n",\
+		"adonthell.achievements.update(9, 4)\n",\
 		"self.the_npc.set_val (\"insulted\", 1)\n",\
 		"self.the_npc.set_val (\"work_4_shair\", 1)\n",\
 		"adonthell.gamedata_get_quest(\"demo\").set_val (\"know_alek_eavesdrop\" , 1)\n",\
 		"adonthell.gamedata_get_quest(\"demo\").set_val (\"know_low_quality\" , 1)\nadonthell.gamedata_get_quest(\"demo\").set_val (\"know_argument\" , 1)\n",\
+		"adonthell.achievements.update(8, 20)\n",\
 		"self.the_npc.set_val (\"work_4_shair\" , 1)\n",\
 		"adonthell.gamedata_get_quest(\"demo\").set_val (\"bjarn_door_open\" , 2)\n",\
 		"adonthell.gamedata_get_quest(\"demo\").set_val (\"ask_packed_gems\" , 2)\n",\
+		"adonthell.achievements.update(8, 17)\n",\
+		"adonthell.achievements.update(9, 6)\n",\
 		"if adonthell.gamedata_get_quest(\"demo\").get_val (\"gem_worthless\") < 2:\n    adonthell.gamedata_get_quest(\"demo\").set_val (\"gem_worthless\" , adonthell.gamedata_get_quest(\"demo\").get_val (\"gem_worthless\") + 2)\n",\
 		"adonthell.gamedata_get_quest(\"demo\").set_val (\"convince_jelom\" , 2)\n",\
 		"self.the_npc.set_val (\"apologise\" , 1)\n",\
@@ -163,30 +167,30 @@ class erek_start (dialogue.base):
 		("Narrator", 0, ((2, 0, 1), (44, 1, -1), )),\
 		(None, -1, ((3, 0, -1), )),\
 		("Default", -1, ((4, 0, -1), (5, 0, -1), )),\
-		(None, -1, ((6, 0, 2), (7, 1, -1), )),\
+		(None, 1, ((6, 0, 2), (7, 1, -1), )),\
 		(None, -1, ((10, 0, -1), )),\
 		("Default", -1, ((8, 0, -1), )),\
-		("Default", 1, ((9, 0, -1), )),\
+		("Default", 2, ((9, 0, -1), )),\
 		(None, -1, ((11, 0, -1), )),\
 		(None, -1, ((10, 0, -1), )),\
 		("Default", -1, ((14, 0, -1), (17, 0, -1), )),\
 		("Default", -1, ((13, 0, -1), (12, 0, -1), )),\
 		(None, -1, ((16, 0, -1), )),\
-		(None, 1, ((15, 0, -1), )),\
+		(None, 2, ((15, 0, -1), )),\
 		(None, -1, ((19, 0, -1), )),\
 		("Narrator", -1, ((24, 0, -1), )),\
 		("Default", -1, ((14, 0, -1), (17, 0, -1), )),\
 		(None, -1, ((18, 0, -1), )),\
-		("Default", 2, ((39, 0, 4), (20, 0, -1), (21, 0, -1), )),\
-		("Default", 2, ((39, 0, 4), (20, 0, -1), )),\
+		("Default", 3, ((39, 0, 4), (20, 0, -1), (21, 0, -1), )),\
+		("Default", 3, ((39, 0, 4), (20, 0, -1), )),\
 		(None, -1, ((24, 0, -1), )),\
 		(None, -1, ((97, 0, -1), )),\
-		("Default", 3, ((23, 0, 3), (43, 1, -1), )),\
+		("Default", 4, ((23, 0, 3), (43, 1, -1), )),\
 		(None, -1, ((33, 0, -1), )),\
 		("Default", -1, ((119, 0, -1), )),\
 		("Imoen Silverhair", -1, ((26, 0, -1), )),\
 		("Bjarn Fingolson", -1, ((27, 0, -1), )),\
-		("Imoen Silverhair", 4, ((28, 0, -1), )),\
+		("Imoen Silverhair", 5, ((28, 0, -1), )),\
 		("Bjarn Fingolson", -1, ((29, 0, -1), )),\
 		("Imoen Silverhair", -1, ((30, 0, -1), )),\
 		("Bjarn Fingolson", -1, ((31, 0, -1), )),\
@@ -205,11 +209,11 @@ class erek_start (dialogue.base):
 		(None, -1, ((33, 0, -1), )),\
 		(None, -1, ((45, 0, -1), )),\
 		("Default", -1, ((4, 0, -1), (5, 0, -1), )),\
-		("Narrator", -1, ((47, 0, -1), )),\
+		("Narrator", 6, ((47, 0, -1), )),\
 		("Default", -1, ((72, 0, -1), (117, 0, 12), (49, 0, 5), (92, 0, 8), (82, 0, 7), (48, 0, -1), (112, 0, 9), )),\
 		(None, -1, ((42, 0, -1), )),\
 		(None, -1, ((73, 0, -1), )),\
-		("Narrator", 5, ((51, 0, -1), )),\
+		("Narrator", 7, ((51, 0, -1), )),\
 		("Default", -1, ((52, 0, -1), (53, 0, -1), )),\
 		(None, -1, ((54, 0, -1), )),\
 		(None, -1, ((55, 0, -1), )),\
@@ -249,37 +253,37 @@ class erek_start (dialogue.base):
 		(None, -1, ((89, 0, -1), )),\
 		(None, -1, ((91, 0, -1), )),\
 		("Default", -1, ((90, 0, -1), )),\
-		("Narrator", 6, ()),\
+		("Narrator", 8, ()),\
 		("Default", -1, ((85, 0, -1), (87, 0, -1), )),\
 		(None, -1, ((93, 0, -1), )),\
 		("Default", -1, ((94, 0, -1), )),\
 		(None, -1, ((95, 0, -1), )),\
-		("Default", 7, ((96, 0, -1), )),\
+		("Default", 9, ((96, 0, -1), )),\
 		(None, -1, ()),\
 		("Default", -1, ((22, 0, -1), )),\
-		(None, -1, ((99, 0, -1), )),\
+		(None, 10, ((99, 0, -1), )),\
 		("Default", -1, ((100, 0, -1), (101, 0, -1), )),\
-		(None, -1, ((108, 0, -1), )),\
+		(None, 11, ((108, 0, -1), )),\
 		(None, -1, ((102, 0, -1), )),\
 		("Default", -1, ((103, 0, -1), )),\
 		("Narrator", -1, ((104, 0, -1), )),\
 		("Narrator", -1, ((105, 0, -1), )),\
-		("Default", 8, ((107, 0, -1), (106, 0, 10), )),\
-		(None, 9, ((118, 0, -1), )),\
+		("Default", 12, ((107, 0, -1), (106, 0, 10), )),\
+		(None, 13, ((118, 0, -1), )),\
 		(None, -1, ()),\
 		("Default", -1, ((110, 0, -1), (109, 0, -1), )),\
 		(None, -1, ((102, 0, -1), )),\
 		(None, -1, ((111, 0, -1), )),\
-		("Default", 10, ()),\
+		("Default", 14, ()),\
 		(None, -1, ((99, 0, -1), )),\
-		("Narrator", 11, ((114, 0, -1), )),\
+		("Narrator", 15, ((114, 0, -1), )),\
 		("Default", -1, ((116, 0, -1), )),\
 		("Default", -1, ((103, 0, -1), )),\
 		(None, -1, ((115, 0, -1), )),\
 		(None, -1, ((120, 0, -1), )),\
 		("Default", -1, ()),\
 		("Default", -1, ((25, 0, -1), )),\
-		("Default", 9, ()),\
+		("Default", 13, ()),\
 		("Default", -1, ((66, 0, -1), ))]
 
 

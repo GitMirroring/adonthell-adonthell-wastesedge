@@ -2,7 +2,7 @@ SUBDIRS = . audio gfx m4 maps pixmaps po scripts
 
 pkgdatadir = $(gamedatadir)
 
-pkgdata_DATA = gamename.txt character.data mapengine.data quest.data audio.data
+pkgdata_DATA = gamename.txt achievements.data character.data mapengine.data quest.data audio.data
 
 desktopdir = $(datadir)/applications
 dist_desktop_DATA = wastesedge.desktop

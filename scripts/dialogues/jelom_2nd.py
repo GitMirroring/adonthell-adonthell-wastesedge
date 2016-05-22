@@ -60,6 +60,7 @@ class jelom_2nd (dialogue.base):
 
 	code = [\
 		"adonthell.gamedata_get_quest(\"demo\").set_val (\"convince_jelom\" , 1)\n",\
+		"adonthell.achievements.update(9, 16)\n",\
 		"adonthell.gamedata_get_quest(\"demo\").set_val (\"convince_jelom\" , 3)\n",\
 		"# make all dudes go down to Bjarn\nadonthell.gamedata_get_quest(\"demo\").set_val (\"the_end\" , 1)\n"]
 
@@ -85,11 +86,11 @@ class jelom_2nd (dialogue.base):
 		(None, -1, ((8, 0, -1), )),\
 		(None, -1, ((19, 0, -1), )),\
 		("Default", 0, ()),\
-		(None, -1, ((21, 0, -1), )),\
+		(None, 1, ((21, 0, -1), )),\
 		("Default", -1, ((10, 0, -1), )),\
 		("Default", -1, ((13, 0, 4), (5, 0, 2), (23, 0, -1), )),\
 		(None, -1, ()),\
-		("Default", 1, ((25, 0, -1), )),\
+		("Default", 2, ((25, 0, -1), )),\
 		("Erek Stonebreaker", -1, ((26, 0, -1), )),\
 		("Default", -1, ((27, 0, -1), (30, 0, -1), )),\
 		(None, -1, ((28, 0, -1), )),\
@@ -102,7 +103,7 @@ class jelom_2nd (dialogue.base):
 		(None, -1, ((35, 0, -1), )),\
 		("Default", -1, ((36, 0, -1), )),\
 		("Erek Stonebreaker", -1, ((37, 0, -1), )),\
-		("Default", 2, ()),\
+		("Default", 3, ()),\
 		("Default", -1, ((39, 0, 8), (34, 0, 7), )),\
 		(None, -1, ((40, 0, -1), )),\
 		("Default", -1, ())]

@@ -40,7 +40,7 @@ class tristan_start (dialogue.base):
 		"self.the_npc.get_val (\"talked_to\") == 1\n"]
 
 	code = [\
-		"self.the_npc.set_val (\"talked_to\" , 1)\n"]
+		"self.the_npc.set_val (\"talked_to\" , 1)\nadonthell.achievements.update(2, 31)\n"]
 
 	# -- (speaker, code, ((text, operation, condition), ...))
 	dlg = [\

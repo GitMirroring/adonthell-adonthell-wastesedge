@@ -78,8 +78,14 @@ class extro (dialogue.base):
 		"self.guess_deceit == 1\n"]
 
 	code = [\
+		"adonthell.achievements.update(7, 24)\n",\
 		"self.guess_deceit = 1\n",\
-		"self.guess_deceit = 1\n\n",\
+		"self.guess_deceit = 1\nadonthell.achievements.update(7, 26)\n\n",\
+		"adonthell.achievements.update(7, 3)\n",\
+		"adonthell.achievements.update(7, 6)\n",\
+		"adonthell.achievements.update(7, 12)\nadonthell.achievements.update(5, 7)\nadonthell.achievements.update(9, 5)\n",\
+		"adonthell.achievements.update(7, 9)\n",\
+		"adonthell.achievements.update(7, 22)\n",\
 		"self.not_guilty = 1\n"]
 
 	# -- (speaker, code, ((text, operation, condition), ...))
@@ -94,7 +100,7 @@ class extro (dialogue.base):
 		(None, -1, ((56, 0, -1), )),\
 		(None, -1, ((36, 0, -1), )),\
 		(None, -1, ((10, 0, -1), )),\
-		("Bjarn Fingolson", -1, ((11, 0, -1), (12, 0, -1), )),\
+		("Bjarn Fingolson", 0, ((11, 0, -1), (12, 0, -1), )),\
 		(None, -1, ((24, 0, -1), )),\
 		(None, -1, ((13, 0, -1), )),\
 		("Bjarn Fingolson", -1, ((14, 0, -1), )),\
@@ -105,8 +111,8 @@ class extro (dialogue.base):
 		("Bjarn Fingolson", -1, ((20, 0, -1), )),\
 		("Bjarn Fingolson", -1, ((21, 0, 0), (47, 0, 3), (22, 0, -1), )),\
 		("Erek Stonebreaker", -1, ((19, 0, -1), )),\
-		(None, 0, ((34, 0, -1), )),\
-		(None, 1, ((23, 0, -1), )),\
+		(None, 1, ((34, 0, -1), )),\
+		(None, 2, ((23, 0, -1), )),\
 		("Bjarn Fingolson", -1, ((47, 0, 3), )),\
 		("Bjarn Fingolson", -1, ((25, 0, 1), (26, 0, -1), )),\
 		(None, -1, ((50, 0, -1), )),\
@@ -120,34 +126,34 @@ class extro (dialogue.base):
 		("Bjarn Fingolson", -1, ((14, 0, -1), )),\
 		("Bjarn Fingolson", -1, ((35, 0, -1), )),\
 		("Bjarn Fingolson", -1, ((47, 0, 3), )),\
-		("Jelom Rasgar", -1, ((38, 0, -1), (37, 0, -1), )),\
+		("Jelom Rasgar", 3, ((38, 0, -1), (37, 0, -1), )),\
 		(None, -1, ((54, 0, -1), )),\
 		(None, -1, ((39, 0, -1), )),\
-		("Jelom Rasgar", -1, ((40, 0, -1), )),\
+		("Jelom Rasgar", 4, ((40, 0, -1), )),\
 		("Bjarn Fingolson", -1, ((41, 0, -1), )),\
 		(None, -1, ((42, 0, -1), )),\
-		("Bjarn Fingolson", 0, ((43, 0, -1), )),\
+		("Bjarn Fingolson", 1, ((43, 0, -1), )),\
 		("Bjarn Fingolson", -1, ((44, 0, 2), (45, 0, -1), )),\
 		(None, -1, ((52, 0, -1), )),\
 		(None, -1, ((46, 0, -1), )),\
 		("Bjarn Fingolson", -1, ((14, 0, -1), )),\
-		(None, -1, ()),\
+		(None, 5, ()),\
 		("Bjarn Fingolson", -1, ((49, 0, -1), )),\
 		(None, -1, ((42, 0, -1), )),\
 		("Bjarn Fingolson", -1, ((51, 0, -1), (26, 0, -1), (12, 0, -1), )),\
 		(None, -1, ((33, 0, -1), )),\
-		("Bjarn Fingolson", -1, ((53, 0, -1), )),\
+		("Bjarn Fingolson", 6, ((53, 0, -1), )),\
 		(None, -1, ((46, 0, -1), )),\
 		("Bjarn Fingolson", -1, ((55, 0, -1), (11, 0, -1), )),\
 		(None, -1, ((50, 0, -1), )),\
-		("Bjarn Fingolson", -1, ((59, 0, -1), (57, 0, -1), )),\
+		("Bjarn Fingolson", 7, ((59, 0, -1), (57, 0, -1), )),\
 		(None, -1, ((58, 0, -1), )),\
 		("Jelom Rasgar", -1, ((60, 0, -1), )),\
 		(None, -1, ((61, 0, -1), )),\
 		(None, -1, ((63, 0, -1), )),\
 		("Bjarn Fingolson", -1, ((62, 0, -1), )),\
 		(None, -1, ((33, 0, -1), )),\
-		("Bjarn Fingolson", 2, ((64, 0, -1), (11, 0, -1), )),\
+		("Bjarn Fingolson", 8, ((64, 0, -1), (11, 0, -1), )),\
 		(None, -1, ((33, 0, -1), ))]
 
 

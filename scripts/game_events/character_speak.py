@@ -26,3 +26,10 @@ class character_speak(object):
 
     def run (self, submap, x, y, dir, name):
         self.mapchar.speak (self.sentence)
+        if submap == 4:
+            if x == 7 and y == 3:
+                adonthell.achievements.update(1, 11)
+            if x == 7 and y == 5:
+                adonthell.achievements.update(1, 21)
+            if x == 8 and y == 4:
+                adonthell.achievements.update(1, 31)

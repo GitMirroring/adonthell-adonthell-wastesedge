@@ -1,24 +1,28 @@
-# Dlgedit File Format 1
+# Dlgedit File Format 2
 #
-# Produced by Adonthell Dlgedit v0.8pre1
-# (C) 2000/2001/2002 Kai Sterker
+# Produced by Adonthell Dlgedit v0.3.6
+# (C) 2000/2001/2002/2003 The Adonthell Team & Kai Sterker
 #
 # $Id$
 
 Note §New Dialogue§
 
+Id 18
 Proj §wastesedge§
 Inc  §import adonthell§
 
 Circle
   Type 2
+  Id 0
   Pos 440 20
   Text §What do you want from me?  I don't know anything.§
   NPC §Fellnir Kezular§
+  Vars §adonthell.achievements.update(2, 7)§
 End
 
 Circle
   Type 1
+  Id 1
   Pos 0 100
   Note §First time player has spoken to him.§
   Text §I am with Lady Silverhair, and I am trying to prove her innocence.  Do you know what happened here?§
@@ -28,24 +32,28 @@ End
 
 Circle
   Type 5
+  Id 2
   Pos 60 180
   Text §Fellnir looks suspiciously at you.  He absently jots something down in a notebook and shifts one of his beakers slightly.§
 End
 
 Circle
   Type 2
+  Id 3
   Pos 60 280
   Text §Ask somebody else.  Anybody.  I just keep to myself and I don't know anything.§
 End
 
 Circle
   Type 5
+  Id 4
   Pos 440 360
   Text §He turns his attention back to his work, poring over the array of steaming liquids and decanters of unknown origin.  You cannot seem to get his attention again.§
 End
 
 Circle
   Type 1
+  Id 5
   Pos 580 100
   Note §If player told Jelom about Talan's singing first and now cannot get key to pantry§
   Text §You've been such a great help sir, I hate to bother you again.  But I seem to have angered the innkeeper's wife, and I need her help.  Have you any advice?§
@@ -54,6 +62,7 @@ End
 
 Circle
   Type 1
+  Id 6
   Pos 220 100
   Note §If player has not seen Silverhair yet, but has tried to get in her door.
 §
@@ -63,6 +72,7 @@ End
 
 Circle
   Type 1
+  Id 7
   Pos 360 80
   Note §If player has tried Fingolson's door, but not gotten Erek to talk to him.§
   Text §Pardon me, good sir?  I hate to trouble you, but do you know this Fingolson well?  I need to enter his room but he will not allow me.§
@@ -71,6 +81,7 @@ End
 
 Circle
   Type 1
+  Id 8
   Pos 640 60
   Note §If no other puzzles are active.§
   Text §I'm still trying to find information that may help my employer.  Are you certain you cannot help?§
@@ -79,6 +90,7 @@ End
 
 Circle
   Type 1
+  Id 9
   Pos 480 80
   Note §First time player speaks to Fellnir after hearing about the singing from Frostbloom.§
   Text §Do you know anything about strange noises the night of the theft?§
@@ -87,180 +99,166 @@ End
 
 Circle
   Type 2
+  Id 10
   Pos 480 260
   Text §I have better things to do than pay attention to what idle people do with their time.§
 End
 
 Circle
   Type 5
+  Id 11
   Pos 580 180
   Text §Fellnir doesn't even look up at you as you speak.  He mutters a little, \"Take equal parts of vitriol, nitre and sal ammoniac ...\"  Then he speaks more clearly to you.§
 End
 
 Circle
   Type 2
+  Id 12
   Pos 220 260
   Text §I would have thought elves and their sort would be more creative.  There's more than one way into a room, you know.  Now leave me be.§
 End
 
 Circle
   Type 5
+  Id 13
   Pos 360 160
   Text §Fellnir picks up a decanter and puts it down, then peers through a length of piping.  He blows into it, then inserts the end into the bottle.  After a while, he turns to you.§
 End
 
 Circle
   Type 2
+  Id 14
   Pos 360 260
   Text §I wouldn't open my door either to someone as nosy as you.  Try asking someone he likes.  Erek, maybe.  So long as you're not talking to me.  I don't know anything, so I wish you'd stop bothering me.§
 End
 
 Circle
   Type 5
+  Id 15
   Pos 220 180
   Text §Fellnir pours a blueish liquid into one primarily red, and the resulting mixture turns inexplicably green. He swirls it before his eyes for a moment, then takes a sip. By the look on his face, it doesn't taste very good.§
 End
 
 Circle
   Type 2
+  Id 16
   Pos 580 260
   Text §Well, of course she's upset.  You got a friend of hers in trouble.  I don't want anything to do with it, you straighten it out with the young guard yourself.  I'm just keeping to myself here.§
 End
 
 Circle
   Type 5
+  Id 17
   Pos 480 160
   Text §As you finish your question, bubbles begin appearing in a bottle that has no visible flame under it.  It boils for a few moments, until suddenly there is a puff of steam and half the liquid vanishes.  Fellnir is not impressed at this.§
 End
 
 Arrow
-  Type 3
   Prev 1
   Next 2
 End
 
 Arrow
-  Type 3
   Prev 2
   Next 3
 End
 
 Arrow
-  Type 3
   Prev 3
   Next 4
 End
 
 Arrow
-  Type 3
   Prev 0
   Next 6
 End
 
 Arrow
-  Type 3
   Prev 0
   Next 5
 End
 
 Arrow
-  Type 3
   Prev 0
   Next 1
 End
 
 Arrow
-  Type 3
   Prev 0
   Next 8
 End
 
 Arrow
-  Type 3
   Prev 8
   Next 2
 End
 
 Arrow
-  Type 3
   Prev 0
   Next 9
 End
 
 Arrow
-  Type 3
   Prev 12
   Next 4
 End
 
 Arrow
-  Type 3
   Prev 0
   Next 7
 End
 
 Arrow
-  Type 3
   Prev 7
   Next 13
 End
 
 Arrow
-  Type 3
   Prev 13
   Next 14
 End
 
 Arrow
-  Type 3
   Prev 14
   Next 4
 End
 
 Arrow
-  Type 3
   Prev 10
   Next 4
 End
 
 Arrow
-  Type 3
   Prev 16
   Next 4
 End
 
 Arrow
-  Type 3
   Prev 9
   Next 17
 End
 
 Arrow
-  Type 3
   Prev 17
   Next 10
 End
 
 Arrow
-  Type 3
   Prev 6
   Next 15
 End
 
 Arrow
-  Type 3
   Prev 15
   Next 12
 End
 
 Arrow
-  Type 3
   Prev 5
   Next 11
 End
 
 Arrow
-  Type 3
   Prev 11
   Next 16
 End

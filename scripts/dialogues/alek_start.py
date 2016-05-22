@@ -86,9 +86,10 @@ class alek_start (dialogue.base):
 
 	code = [\
 		"work = adonthell.gamedata_get_quest(\"demo\").get_val (\"work_4_shair\")\nwork = work | 2\nadonthell.gamedata_get_quest(\"demo\").set_val (\"work_4_shair\" , work)\n",\
+		"adonthell.achievements.update(9, 8)\n",\
 		"self.eavesdrop = 1\n",\
 		"adonthell.gamedata_get_quest(\"demo\").set_val (\"ask_packed_gems\" , 1)\n",\
-		"self.the_npc.set_val (\"talked_to\" , 1)\n"]
+		"self.the_npc.set_val (\"talked_to\" , 1)\nadonthell.achievements.update(2, 3)\n"]
 
 	# -- (speaker, code, ((text, operation, condition), ...))
 	dlg = [\
@@ -99,7 +100,7 @@ class alek_start (dialogue.base):
 		("Default", -1, ((5, 0, -1), )),\
 		(None, -1, ((6, 0, -1), )),\
 		("Default", -1, ((70, 0, -1), (24, 0, -1), (41, 0, 1), (55, 0, 2), )),\
-		(None, -1, ((8, 0, -1), )),\
+		(None, 1, ((8, 0, -1), )),\
 		("Default", -1, ((9, 0, -1), (10, 0, -1), )),\
 		(None, -1, ((18, 0, -1), )),\
 		(None, -1, ((11, 0, -1), )),\
@@ -107,7 +108,7 @@ class alek_start (dialogue.base):
 		(None, -1, ((13, 0, -1), )),\
 		("Default", -1, ((14, 0, -1), (15, 0, 0), )),\
 		(None, -1, ((21, 0, -1), )),\
-		(None, 1, ((16, 0, -1), )),\
+		(None, 2, ((16, 0, -1), )),\
 		("Default", -1, ((17, 0, -1), )),\
 		("Default", -1, ((22, 0, -1), )),\
 		("Default", -1, ((20, 0, -1), (19, 0, -1), )),\
@@ -142,14 +143,14 @@ class alek_start (dialogue.base):
 		(None, -1, ((48, 0, -1), )),\
 		("Default", -1, ((49, 0, -1), )),\
 		(None, -1, ((50, 0, -1), )),\
-		("Default", 2, ((45, 0, -1), (46, 0, -1), )),\
+		("Default", 3, ((45, 0, -1), (46, 0, -1), )),\
 		("Default", -1, ((67, 0, -1), )),\
 		("Default", -1, ((60, 0, -1), )),\
 		("Default", -1, ((67, 0, -1), )),\
 		(None, -1, ((63, 0, -1), )),\
 		(None, -1, ((62, 0, -1), )),\
 		("Default", -1, ((58, 0, -1), (30, 0, -1), )),\
-		("Narrator", 3, ((1, 0, -1), )),\
+		("Narrator", 4, ((1, 0, -1), )),\
 		(None, -1, ((59, 0, -1), )),\
 		("Default", -1, ((60, 0, -1), (61, 0, -1), )),\
 		(None, -1, ()),\

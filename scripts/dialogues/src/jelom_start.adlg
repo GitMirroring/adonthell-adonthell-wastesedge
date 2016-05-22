@@ -17,6 +17,7 @@ Circle
   Pos 80 40
   Text §Halt there! No-one is allowed into the prisoner's room!§
   Cond §if the_player.at_silverhairs_door == 1 and demo.know_jelom != 2:§
+  Vars §adonthell.achievements.update(2, 13)§
 End
 
 Circle
@@ -33,6 +34,7 @@ Circle
   Pos 160 40
   Text §No-one is allowed into the prisoner's room, so please leave this hallway!§
   Cond §elif the_player.at_silverhairs_door != 1 and demo.know_jelom != 2:§
+  Vars §adonthell.achievements.update(2, 13)§
 End
 
 Circle
@@ -138,6 +140,8 @@ Circle
   Id 16
   Pos 440 460
   Text §He sneaked away to take a nap.§
+  Vars §adonthell.achievements.update(3, 11)
+adonthell.achievements.update(9, 14)§
 End
 
 Circle
@@ -145,7 +149,8 @@ Circle
   Id 17
   Pos 500 460
   Text §He wandered off to practise singing, of all things!§
-  Vars §demo.told_on_talan = 1§
+  Vars §demo.told_on_talan = 1
+adonthell.achievements.update(4, 22)§
 End
 
 Circle

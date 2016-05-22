@@ -6,8 +6,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: wastesedge 0.3.5\n"
-"Report-Msgid-Bugs-To: adonthell-project@linuxgames.com\n"
-"POT-Creation-Date: 2016-04-25 23:16+0200\n"
+"Report-Msgid-Bugs-To: kai.sterker@gmail.com\n"
+"POT-Creation-Date: 2016-05-16 16:26+0200\n"
 "PO-Revision-Date: 2008-09-15 06:56+0100\n"
 "Last-Translator: Erwin Poeze <erwin.poeze@gmail.com>\n"
 "Language-Team: Dutch <vertaling@vrijschrift.org>\n"
@@ -7540,9 +7540,124 @@ msgstr "De bagage van juffrouw Silverhair, maar niet wat ik zoek."
 msgid "An old, empty crate!"
 msgstr "Een oude, lege kist!"
 
+#: scripts/modules/achievement_screen.py:36
+msgid "Sommelier"
+msgstr ""
+
+#: scripts/modules/achievement_screen.py:36
+msgid "You know a good drop when you taste it"
+msgstr ""
+
+#: scripts/modules/achievement_screen.py:37
+msgid "Conversationalist"
+msgstr ""
+
+#: scripts/modules/achievement_screen.py:37
+msgid "None will escape your silver tongue"
+msgstr ""
+
+#: scripts/modules/achievement_screen.py:38
+msgid "Keeper of secrets"
+msgstr ""
+
+#: scripts/modules/achievement_screen.py:38
+msgid "Embarrassing confessions are safe with you"
+msgstr ""
+
+#: scripts/modules/achievement_screen.py:39
+msgid "Revealer of truth"
+msgstr ""
+
+#: scripts/modules/achievement_screen.py:39
+msgid "Under your vigilant eye, no wrongdoing stays hidden"
+msgstr ""
+
+#: scripts/modules/achievement_screen.py:40
+msgid "Trusty servant"
+msgstr ""
+
+#: scripts/modules/achievement_screen.py:40
+msgid "As always, you keep your mistress out of harm's way"
+msgstr ""
+
+#: scripts/modules/achievement_screen.py:41
+msgid "Yetin acolyte"
+msgstr ""
+
+#: scripts/modules/achievement_screen.py:41
+msgid "You walk the path of the yetin spirit"
+msgstr ""
+
+#: scripts/modules/achievement_screen.py:42
+msgid "Master detective"
+msgstr ""
+
+#: scripts/modules/achievement_screen.py:42
+msgid "Your inquisitive powers lead you to the right conclusions"
+msgstr ""
+
+#: scripts/modules/achievement_screen.py:43
+msgid "Gem-bearer"
+msgstr ""
+
+#: scripts/modules/achievement_screen.py:43
+msgid "What is thought to be lost, you already discovered"
+msgstr ""
+
+#: scripts/modules/achievement_screen.py:44
+msgid "Paragon of virtue"
+msgstr ""
+
+#: scripts/modules/achievement_screen.py:44
+msgid "Neither lie nor deceit parts your lips"
+msgstr ""
+
+#: scripts/modules/achievement_screen.py:45
+msgid "Leet haxor"
+msgstr ""
+
+#: scripts/modules/achievement_screen.py:45
+msgid "Your hex editing skillz are unparalleled ... or your disk broken"
+msgstr ""
+
+#: scripts/modules/achievement_screen.py:94 scripts/modules/main_menu.py:96
+#: scripts/modules/main_menu.py:313
+msgid "Achievements"
+msgstr ""
+
 #: scripts/modules/character_screen.py:43
 msgid "Enter your character's name"
 msgstr "Geef de naam van uw personage in"
+
+#: scripts/modules/option_screen.py:32 scripts/modules/option_screen.py:76
+msgid "Default"
+msgstr ""
+
+#: scripts/modules/option_screen.py:72 scripts/modules/option_screen.py:176
+msgid "Windowed"
+msgstr ""
+
+#: scripts/modules/option_screen.py:74 scripts/modules/option_screen.py:180
+msgid "Fullscreen"
+msgstr ""
+
+#: scripts/modules/option_screen.py:83
+msgid "Screen Mode"
+msgstr ""
+
+#: scripts/modules/option_screen.py:84
+msgid "Music Volume"
+msgstr ""
+
+#: scripts/modules/option_screen.py:85
+msgid "Language"
+msgstr ""
+
+#: scripts/modules/option_screen.py:86
+#, fuzzy
+#| msgid "Save Game"
+msgid "Save"
+msgstr "Spel opslaan"
 
 #: scripts/modules/intro.py:93
 msgid ""
@@ -7695,27 +7810,27 @@ msgid ""
 msgstr ""
 "Problemen?  Dan moet ik binnengeraken. Mijn werkgever zal mij nodig hebben!"
 
-#: scripts/modules/main_menu.py:66
+#: scripts/modules/main_menu.py:68 scripts/modules/main_menu.py:307
 msgid "New Game"
 msgstr "Nieuw spel"
 
-#: scripts/modules/main_menu.py:67
+#: scripts/modules/main_menu.py:69 scripts/modules/main_menu.py:309
 msgid "Continue"
 msgstr "Verdergaan"
 
-#: scripts/modules/main_menu.py:76
+#: scripts/modules/main_menu.py:78 scripts/modules/main_menu.py:312
 msgid "Load Game"
 msgstr "Spel laden"
 
-#: scripts/modules/main_menu.py:85
+#: scripts/modules/main_menu.py:87 scripts/modules/main_menu.py:310
 msgid "Save Game"
 msgstr "Spel opslaan"
 
-#: scripts/modules/main_menu.py:94
+#: scripts/modules/main_menu.py:105 scripts/modules/main_menu.py:314
 msgid "Options"
 msgstr "Opties"
 
-#: scripts/modules/main_menu.py:105
+#: scripts/modules/main_menu.py:114 scripts/modules/main_menu.py:315
 msgid "Quit"
 msgstr "Afsluiten"
 

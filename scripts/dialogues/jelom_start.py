@@ -77,7 +77,9 @@ class jelom_start (dialogue.base):
 		"adonthell.gamedata_get_quest(\"demo\").get_val (\"know_talan_singing\") == 2 and adonthell.gamedata_get_quest(\"demo\").get_val (\"know_olivers_noise\") == 1\n"]
 
 	code = [\
-		"adonthell.gamedata_get_quest(\"demo\").set_val (\"told_on_talan\" , 1)\n",\
+		"adonthell.achievements.update(2, 13)\n",\
+		"adonthell.achievements.update(3, 11)\nadonthell.achievements.update(9, 14)\n",\
+		"adonthell.gamedata_get_quest(\"demo\").set_val (\"told_on_talan\" , 1)\nadonthell.achievements.update(4, 22)\n",\
 		"adonthell.gamedata_get_quest(\"demo\").set_val (\"know_jelom\" , 2)\n",\
 		"self.the_npc.set_val (\"not_convinced\" , 1     )\n",\
 		"adonthell.gamedata_get_quest(\"demo\").set_val (\"silverhair_free\" , 1)\nself.the_npc.set_dialogue (\"dialogues.jelom_2nd\")\n",\
@@ -86,9 +88,9 @@ class jelom_start (dialogue.base):
 	# -- (speaker, code, ((text, operation, condition), ...))
 	dlg = [\
 		(None, -1, ((1, 0, 0), (3, 1, 2), (2, 1, 1), (4, 1, -1), )),\
-		("Default", -1, ((6, 0, 3), (5, 1, -1), )),\
+		("Default", 0, ((6, 0, 3), (5, 1, -1), )),\
 		("Default", -1, ((32, 0, -1), (8, 0, 4), (44, 1, 9), (7, 1, -1), )),\
-		("Default", -1, ((6, 0, 3), (5, 1, -1), )),\
+		("Default", 0, ((6, 0, 3), (5, 1, -1), )),\
 		("Default", -1, ((8, 0, 4), (44, 1, 9), (7, 1, -1), )),\
 		(None, -1, ((10, 0, -1), )),\
 		(None, -1, ((9, 0, -1), )),\
@@ -102,8 +104,8 @@ class jelom_start (dialogue.base):
 		("Default", -1, ((15, 0, 5), (42, 0, -1), )),\
 		(None, -1, ((16, 0, -1), )),\
 		("Default", -1, ((17, 0, -1), (18, 0, -1), )),\
-		(None, -1, ((19, 0, -1), )),\
-		(None, 0, ((20, 0, -1), )),\
+		(None, 1, ((19, 0, -1), )),\
+		(None, 2, ((20, 0, -1), )),\
 		("Default", -1, ((21, 0, -1), )),\
 		("Default", -1, ((21, 0, -1), )),\
 		("Default", -1, ((45, 0, -1), (47, 0, -1), )),\
@@ -124,21 +126,21 @@ class jelom_start (dialogue.base):
 		("Default", -1, ((37, 0, -1), (35, 0, -1), )),\
 		(None, -1, ((38, 0, -1), )),\
 		("Default", -1, ((39, 0, -1), )),\
-		("Default", 1, ()),\
+		("Default", 3, ()),\
 		("Default", -1, ((39, 0, -1), )),\
 		(None, -1, ((14, 0, -1), )),\
 		(None, -1, ((43, 0, -1), )),\
-		("Default", 2, ()),\
+		("Default", 4, ()),\
 		(None, -1, ((50, 0, -1), )),\
 		(None, -1, ((46, 0, -1), )),\
 		("Default", -1, ((47, 0, -1), )),\
 		(None, -1, ((48, 0, -1), )),\
 		("Default", -1, ((49, 0, -1), )),\
-		("Default", 3, ()),\
+		("Default", 5, ()),\
 		("Default", -1, ((17, 0, -1), (18, 0, -1), )),\
 		("Default", -1, ((52, 0, -1), )),\
 		(None, -1, ((53, 0, 10), )),\
-		("Default", 4, ((54, 0, -1), )),\
+		("Default", 6, ((54, 0, -1), )),\
 		("Default", -1, ((55, 0, 11), (23, 0, 7), (22, 0, 6), (29, 0, 8), )),\
 		(None, -1, ((13, 0, -1), ))]
 

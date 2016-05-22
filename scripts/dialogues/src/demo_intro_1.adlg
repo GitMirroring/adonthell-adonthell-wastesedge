@@ -80,6 +80,7 @@ Circle
   Id 9
   Pos 260 -280
   Text §That is none of your concern. All you need know is that she is within your walls and will need me close if there is trouble at hand.§
+  Vars §adonthell.achievements.update(9, 2)§
 End
 
 Circle
@@ -186,7 +187,8 @@ Circle
   Pos 240 620
   Note §Guard then proceeds to open the gate.§
   Text §But finally he seems to reach a conclusion, and after carefully scanning the surroundings, he beckons you in.§
-  Vars §the_npc.set_dialogue ("dialogues.talan_start")§
+  Vars §the_npc.set_dialogue ("dialogues.talan_start")
+adonthell.achievements.update(2, 27)§
 End
 
 Circle

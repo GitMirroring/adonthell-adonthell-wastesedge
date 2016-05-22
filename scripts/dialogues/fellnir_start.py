@@ -33,13 +33,14 @@ class fellnir_start (dialogue.base):
 		"adonthell.gamedata_get_quest(\"demo\").get_val (\"know_noise\") != 0 and adonthell.gamedata_get_quest(\"demo\").get_val (\"know_talan_singing\") == 0\n"]
 
 	code = [\
+		"adonthell.achievements.update(2, 7)\n",\
 		"self.the_npc.set_val (\"talked_to\" , 1)\n"]
 
 	# -- (speaker, code, ((text, operation, condition), ...))
 	dlg = [\
 		(None, -1, ((1, 0, -1), )),\
-		("Fellnir Kezular", -1, ((2, 0, 0), (7, 1, 2), (8, 1, 3), (10, 1, 4), (6, 1, 1), (9, 1, -1), )),\
-		(None, 0, ((3, 0, -1), )),\
+		("Fellnir Kezular", 0, ((2, 0, 0), (7, 1, 2), (8, 1, 3), (10, 1, 4), (6, 1, 1), (9, 1, -1), )),\
+		(None, 1, ((3, 0, -1), )),\
 		("Narrator", -1, ((4, 0, -1), )),\
 		("Default", -1, ((5, 0, -1), )),\
 		("Narrator", -1, ()),\

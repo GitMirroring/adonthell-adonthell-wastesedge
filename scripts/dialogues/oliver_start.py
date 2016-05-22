@@ -48,9 +48,9 @@ class oliver_start (dialogue.base):
 		"adonthell.gamedata_get_character (\"Oliver Redwyne\").submap () == 12\n"]
 
 	code = [\
-		"self.the_npc.set_val (\"talked_to\" , 1)\n",\
+		"self.the_npc.set_val (\"talked_to\" , 1)\nadonthell.achievements.update(2, 17)\n",\
 		"adonthell.gamedata_get_quest(\"demo\").set_val (\"know_olivers_noise\" , 1)\n",\
-		"self.the_npc.set_val (\"talked_to\" , 1)\nself.the_npc.set_val (\"goto_barn\" , 1)\n"]
+		"self.the_npc.set_val (\"talked_to\" , 1)\nself.the_npc.set_val (\"goto_barn\" , 1)\nadonthell.achievements.update(2, 17)\n"]
 
 	# -- (speaker, code, ((text, operation, condition), ...))
 	dlg = [\

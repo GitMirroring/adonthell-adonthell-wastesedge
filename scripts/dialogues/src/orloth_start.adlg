@@ -38,7 +38,8 @@ Circle
   Text §This appears to be the Innkeeper and owner of the place. He seems lost in thought and it looks as if he hasn't slept much lately. His worried face brightens up as you approach though, and his voice is warm and friendly:§
   Cond §if the_npc.talked_to == 0:§
   Vars §the_npc.talked_to = 1
-self.first_run = 1§
+self.first_run = 1
+adonthell.achievements.update(2, 19)§
 End
 
 Circle
@@ -92,6 +93,7 @@ Circle
   Id 7
   Pos -20 160
   Text §Do not worry, Master Redwyne. I believe things would turn out quite different if only someone would commence a proper investigation.§
+  Vars §adonthell.achievements.update(9, 22)§
 End
 
 Circle

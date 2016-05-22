@@ -25,10 +25,13 @@ class sarin_start (dialogue.base):
 		"adonthell.gamedata_get_quest(\"demo\").get_val (\"talked_about_yeti\") == 1\n",\
 		"adonthell.gamedata_get_quest(\"demo\").get_val (\"bjarn_door_open\") >= 3\n"]
 
+	code = [\
+		"adonthell.achievements.update(2, 21)\n"]
+
 	# -- (speaker, code, ((text, operation, condition), ...))
 	dlg = [\
 		(None, -1, ((1, 0, -1), )),\
-		("Sarin Trailfollower", -1, ((2, 0, -1), )),\
+		("Sarin Trailfollower", 0, ((2, 0, -1), )),\
 		(None, -1, ((3, 0, -1), )),\
 		("Sarin Trailfollower", -1, ((4, 0, -1), (12, 0, 1), )),\
 		(None, -1, ((5, 0, -1), )),\

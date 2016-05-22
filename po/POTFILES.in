@@ -39,6 +39,7 @@ scripts/schedules/mapcharacters/tristan.py
 scripts/modules/player_text.py
 
 # --misc stuff
+scripts/modules/achievement_screen.py
 scripts/modules/character_screen.py
 scripts/modules/option_screen.py
 scripts/modules/intro.py

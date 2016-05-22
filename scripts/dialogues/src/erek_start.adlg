@@ -50,7 +50,8 @@ Circle
   Pos 20 -20
   Text §Before you stands a young Dwarf, with an open face and no sign of the traditional beard. His expression shows his intelligence and a trace of humour as he watches you expectantly.§
   Cond §if the_npc.get_val ("talked_to") == 0:§
-  Vars §the_npc.set_val ("talked_to", 1)§
+  Vars §the_npc.set_val ("talked_to", 1)
+adonthell.achievements.update(2, 1)§
 End
 
 Circle
@@ -74,6 +75,7 @@ Circle
   Id 3
   Pos -20 140
   Text §I am $name.§
+  Vars §adonthell.achievements.update(9, 4)§
 End
 
 Circle
@@ -410,6 +412,7 @@ Circle
   Note §This gets displayed if the player already talked to Erek once.§
   Text §Erek gives you a welcoming nod as you approach.§
   Cond §else:§
+  Vars §adonthell.achievements.update(8, 20)§
 End
 
 Circle
@@ -783,6 +786,7 @@ Circle
   Pos 40 980
   Text §Unlikely perhaps, but not impossible. What do you make of this one, Erek?§
   Cond §if demo.have_gem == 1:§
+  Vars §adonthell.achievements.update(8, 17)§
 End
 
 Circle
@@ -797,6 +801,7 @@ Circle
   Id 99
   Pos -80 1020
   Text §I found it in the pantry.§
+  Vars §adonthell.achievements.update(9, 6)§
 End
 
 Circle

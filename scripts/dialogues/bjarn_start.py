@@ -73,8 +73,10 @@ class bjarn_start (dialogue.base):
 	code = [\
 		"adonthell.gamedata_get_quest(\"demo\").set_val (\"bjarn_door_open\" , 1)\n",\
 		"adonthell.gamedata_get_quest(\"demo\").set_val (\"bjarn_door_open\" , 3)\n",\
+		"adonthell.achievements.update(2, 5)\n",\
 		"adonthell.gamedata_get_character(\"Erek Stonebreaker\").do_stuff (\"leave_bjarn\")\nadonthell.gamedata_get_character(\"Erek Stonebreaker\").resume ()\n",\
 		"adonthell.gamedata_get_quest(\"demo\").set_val (\"ask_packed_gems\" , 3)\n",\
+		"adonthell.achievements.update(9, 10)\n",\
 		"adonthell.gamedata_get_quest(\"demo\").set_val (\"bjarn_lies\" , 1)\n"]
 
 	# -- (speaker, code, ((text, operation, condition), ...))
@@ -87,9 +89,9 @@ class bjarn_start (dialogue.base):
 		("Default", -1, ((6, 0, -1), )),\
 		("Erek Stonebreaker", -1, ((7, 0, -1), )),\
 		(None, -1, ((8, 0, -1), )),\
-		("Default", -1, ((9, 0, -1), )),\
+		("Default", 2, ((9, 0, -1), )),\
 		(None, -1, ((10, 0, -1), )),\
-		("Default", 2, ((11, 0, -1), )),\
+		("Default", 3, ((11, 0, -1), )),\
 		(None, -1, ((12, 0, -1), )),\
 		("Default", -1, ((28, 0, -1), )),\
 		("Narrator", -1, ((14, 0, -1), )),\
@@ -116,10 +118,10 @@ class bjarn_start (dialogue.base):
 		(None, -1, ((35, 0, -1), )),\
 		("Default", -1, ((36, 0, -1), )),\
 		("Default", -1, ((37, 0, -1), )),\
-		("Default", 3, ()),\
+		("Default", 4, ()),\
 		(None, -1, ((39, 0, -1), )),\
 		("Default", -1, ((40, 0, -1), (41, 0, -1), )),\
-		(None, -1, ((50, 0, -1), )),\
+		(None, 5, ((50, 0, -1), )),\
 		(None, -1, ((42, 0, -1), )),\
 		("Default", -1, ((43, 0, 8), (44, 0, 9), )),\
 		(None, -1, ((45, 0, -1), )),\
@@ -128,7 +130,7 @@ class bjarn_start (dialogue.base):
 		("Default", -1, ((48, 0, -1), (47, 0, -1), )),\
 		(None, -1, ((49, 0, -1), )),\
 		(None, -1, ((49, 0, -1), )),\
-		("Default", 4, ()),\
+		("Default", 6, ()),\
 		("Default", -1, ((51, 0, -1), )),\
 		(None, -1, ((42, 0, -1), ))]
 

@@ -39,7 +39,8 @@ class demo_intro_1 (dialogue.base):
 		_("I tell you I can't allow you in.")]
 
 	code = [\
-		"self.the_npc.set_dialogue (\"dialogues.talan_start\")\n"]
+		"adonthell.achievements.update(9, 2)\n",\
+		"self.the_npc.set_dialogue (\"dialogues.talan_start\")\nadonthell.achievements.update(2, 27)\n"]
 
 	# -- (speaker, code, ((text, operation, condition), ...))
 	dlg = [\
@@ -53,7 +54,7 @@ class demo_intro_1 (dialogue.base):
 		(None, -1, ((17, 0, -1), )),\
 		(None, -1, ((19, 0, -1), )),\
 		(None, -1, ((26, 0, -1), )),\
-		(None, -1, ((11, 0, -1), )),\
+		(None, 0, ((11, 0, -1), )),\
 		("Default", -1, ((12, 0, -1), (13, 0, -1), )),\
 		(None, -1, ((3, 0, -1), )),\
 		(None, -1, ((14, 0, -1), )),\
@@ -68,7 +69,7 @@ class demo_intro_1 (dialogue.base):
 		(None, -1, ((23, 0, -1), )),\
 		("Narrator", -1, ((25, 0, -1), )),\
 		(None, -1, ((23, 0, -1), )),\
-		("Narrator", 0, ()),\
+		("Narrator", 1, ()),\
 		("Default", -1, ((27, 0, -1), (28, 0, -1), (5, 0, -1), )),\
 		(None, -1, ((29, 0, -1), )),\
 		(None, -1, ((29, 0, -1), )),\

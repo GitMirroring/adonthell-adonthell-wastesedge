@@ -62,9 +62,13 @@ class frostbloom_start (dialogue.base):
 		"adonthell.gamedata_get_quest(\"demo\").get_val (\"know_noise\") != 0\n"]
 
 	code = [\
-		"self.the_npc.set_val (\"talked_to\" , 1)\nadonthell.gamedata_get_quest(\"demo\").set_val (\"know_frostbloom\" , 1)\n",\
-		"self.the_npc.set_val (\"flattered\" , 1)\n",\
-		"self.the_npc.set_val (\"flattered\" , 2)\n",\
+		"self.the_npc.set_val (\"talked_to\" , 1)\nadonthell.gamedata_get_quest(\"demo\").set_val (\"know_frostbloom\" , 1)\nadonthell.achievements.update(2, 9)\n",\
+		"adonthell.achievements.update(6, 8)\n",\
+		"adonthell.achievements.update(6, 5)\n",\
+		"adonthell.achievements.update(6, 15)\n",\
+		"self.the_npc.set_val (\"flattered\" , 1)\nadonthell.achievements.update(6, 28)\nadonthell.achievements.update(9, 12)\n",\
+		"self.the_npc.set_val (\"flattered\" , 2)\nadonthell.achievements.update(6, 25)\n",\
+		"adonthell.achievements.update(6, 18)\n",\
 		"adonthell.gamedata_get_quest(\"demo\").set_val (\"know_noise\" , adonthell.gamedata_get_quest(\"demo\").get_val (\"know_noise\") | 2)\n"]
 
 	# -- (speaker, code, ((text, operation, condition), ...))
@@ -85,9 +89,9 @@ class frostbloom_start (dialogue.base):
 		(None, -1, ((14, 0, -1), )),\
 		("Rhayne Frostbloom", -1, ((15, 0, -1), (17, 0, -1), )),\
 		(None, -1, ((16, 0, -1), )),\
-		("Rhayne Frostbloom", -1, ((20, 0, -1), )),\
+		("Rhayne Frostbloom", 1, ((20, 0, -1), )),\
 		(None, -1, ((18, 0, -1), )),\
-		("Rhayne Frostbloom", -1, ((19, 0, -1), (24, 0, -1), )),\
+		("Rhayne Frostbloom", 2, ((19, 0, -1), (24, 0, -1), )),\
 		(None, -1, ((31, 0, -1), )),\
 		(None, -1, ((21, 0, -1), )),\
 		("Default", -1, ((22, 0, -1), )),\
@@ -95,18 +99,18 @@ class frostbloom_start (dialogue.base):
 		("Narrator", -1, ()),\
 		(None, -1, ((25, 0, -1), )),\
 		("Narrator", -1, ((26, 0, -1), )),\
-		("Default", -1, ((27, 0, -1), (45, 0, -1), (28, 0, -1), )),\
+		("Default", 3, ((27, 0, -1), (45, 0, -1), (28, 0, -1), )),\
 		(None, -1, ((29, 0, -1), )),\
 		(None, -1, ((30, 0, -1), )),\
-		("Default", 1, ((46, 0, -1), )),\
-		("Default", 2, ((33, 0, -1), (34, 0, -1), (35, 0, -1), )),\
-		("Default", -1, ()),\
+		("Default", 4, ((46, 0, -1), )),\
+		("Default", 5, ((33, 0, -1), (34, 0, -1), (35, 0, -1), )),\
+		("Default", 6, ()),\
 		("Rhayne Frostbloom", -1, ((33, 0, -1), (34, 0, -1), (35, 0, -1), )),\
 		(None, -1, ((40, 0, 5), (37, 1, -1), )),\
 		(None, -1, ((41, 0, -1), )),\
 		(None, -1, ((42, 0, -1), )),\
 		("Rhayne Frostbloom", -1, ((27, 0, -1), (45, 0, -1), (28, 0, -1), )),\
-		("Default", 3, ((38, 0, -1), )),\
+		("Default", 7, ((38, 0, -1), )),\
 		(None, -1, ((39, 0, -1), )),\
 		("Default", -1, ((44, 0, -1), )),\
 		("Default", -1, ()),\

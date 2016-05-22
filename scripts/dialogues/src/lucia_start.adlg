@@ -25,6 +25,7 @@ Circle
   Pos 200 20
   Text §There is little doubt that this busy-looking woman is the unchallenged mistress of the Redwyne household. As she spots you, a look of resignation flashes across her face.§
   Cond §if the_npc.get_val ("talked_to") == 0:§
+  Vars §adonthell.achievements.update(2, 15)§
 End
 
 Circle
@@ -203,6 +204,7 @@ Circle
   Id 24
   Pos 200 160
   Text §My name is $name. I am investigating the theft.§
+  Vars §adonthell.achievements.update(9, 18)§
 End
 
 Circle
@@ -556,6 +558,7 @@ Circle
   Id 73
   Pos -240 600
   Text §You have my word, Lucia. Now what is it?§
+  Vars §adonthell.achievements.update(9, 20)§
 End
 
 Circle

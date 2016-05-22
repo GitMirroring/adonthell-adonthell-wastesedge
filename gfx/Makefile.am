@@ -1,4 +1,4 @@
-SUBDIRS = cutscene mapcharacters mapobjects portraits window 
+SUBDIRS = achievements cutscene mapcharacters mapobjects portraits window 
 
 pkgdatadir = $(gamedatadir)/gfx
 

@@ -81,6 +81,7 @@ class silverhair_start (dialogue.base):
 
 	code = [\
 		"self.the_npc.set_val (\"talked_to\" , 1)\n",\
+		"adonthell.achievements.update(2, 25)\n",\
 		"adonthell.gamedata_get_quest(\"demo\").set_val (\"talked_about_yeti\" , 1)\n",\
 		"adonthell.gamedata_get_quest(\"demo\").set_val (\"get_item\" , 1)\n",\
 		"adonthell.gamedata_get_quest(\"demo\").set_val (\"know_noise\" , adonthell.gamedata_get_quest(\"demo\").get_val (\"know_noise\") | 1 )\n",\
@@ -92,7 +93,7 @@ class silverhair_start (dialogue.base):
 		("Janesta Skywind", 0, ((3, 0, -1), )),\
 		("Imoen Silverhair", -1, ((15, 0, -1), )),\
 		("Janesta Skywind", -1, ((4, 0, -1), )),\
-		("Imoen Silverhair", -1, ((5, 0, -1), )),\
+		("Imoen Silverhair", 1, ((5, 0, -1), )),\
 		(None, -1, ((6, 0, -1), )),\
 		("Imoen Silverhair", -1, ((10, 0, -1), (7, 0, -1), )),\
 		(None, -1, ((8, 0, -1), )),\
@@ -107,12 +108,12 @@ class silverhair_start (dialogue.base):
 		("Imoen Silverhair", -1, ((17, 0, -1), (19, 0, 2), (24, 0, 4), (25, 0, 5), )),\
 		(None, -1, ((26, 0, -1), )),\
 		("Imoen Silverhair", -1, ()),\
-		(None, 1, ((20, 0, -1), )),\
+		(None, 2, ((20, 0, -1), )),\
 		("Imoen Silverhair", -1, ((21, 0, -1), )),\
 		(None, -1, ((22, 0, -1), )),\
 		("Default", -1, ((30, 0, -1), )),\
-		("Imoen Silverhair", 2, ((47, 0, -1), )),\
-		(None, 3, ((31, 0, -1), )),\
+		("Imoen Silverhair", 3, ((47, 0, -1), )),\
+		(None, 4, ((31, 0, -1), )),\
 		(None, -1, ((40, 0, -1), )),\
 		("Imoen Silverhair", -1, ((27, 0, -1), )),\
 		(None, -1, ((28, 0, -1), )),\
@@ -142,7 +143,7 @@ class silverhair_start (dialogue.base):
 		(None, -1, ((52, 0, -1), )),\
 		("Default", -1, ((53, 0, -1), )),\
 		(None, -1, ()),\
-		("Default", 4, ((55, 0, -1), )),\
+		("Default", 5, ((55, 0, -1), )),\
 		(None, -1, ((56, 0, -1), )),\
 		("Narrator", -1, ((57, 0, -1), )),\
 		("Default", -1, ((58, 0, -1), )),\

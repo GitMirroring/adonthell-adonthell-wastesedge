@@ -14,6 +14,7 @@
 
 from adonthell import *
 from modules import option_screen
+from modules import achievement_screen
 
 # -- pygettext support
 def _(message): return nls_translate (message)
@@ -59,8 +60,10 @@ class main_menu (win_container):
         self.title.move ((self.length()-self.title.length())//2, y_pos)
         self.title.thisown = 0
         self.title.pack()
-        y_pos = y_pos + 40
-
+        
+        y_pos = y_pos + 35
+        if not enable_s: y_pos = y_pos + 5
+        
         self.new_game = win_label()
         self.new_game.set_font(self.font)
        	self.new_game.set_form (label_AUTO_SIZE)
@@ -69,7 +72,7 @@ class main_menu (win_container):
         self.new_game.move (-self.new_game.length (), y_pos)
         self.new_game.pack()
         self.new_game.thisown = 0
-        y_pos = y_pos + 30
+        y_pos = y_pos + 25
 
         self.load_game = win_label ()
         self.load_game.set_font(self.font)
@@ -78,7 +81,7 @@ class main_menu (win_container):
         self.load_game.move (self.length (), y_pos)
         self.load_game.pack()
         self.load_game.thisown = 0
-        y_pos = y_pos + 30
+        y_pos = y_pos + 25
 	
         self.save_game = win_label ()
         self.save_game.set_font(self.font)
@@ -87,27 +90,35 @@ class main_menu (win_container):
         self.save_game.move (-self.save_game.length (), y_pos)  
        	self.save_game.pack()
         self.save_game.thisown = 0
-        if enable_s: y_pos = y_pos + 30
+        if enable_s: y_pos = y_pos + 25
+        
+        self.achievements = win_label()
+        self.achievements.set_font(self.font)
+        self.achievements.set_form (label_AUTO_SIZE)
+        self.achievements.set_text (_("Achievements"))
+        self.achievements.move (-self.achievements.length (), y_pos)
+        self.achievements.pack()
+        self.achievements.thisown = 0
+        y_pos = y_pos + 25
 	
         self.options = win_label ()
         self.options.set_font (self.font)
         self.options.set_form (label_AUTO_SIZE)
         self.options.set_text (_("Options"))
-        self.options.move (-self.options.length (), y_pos)
+        self.options.move (self.length (), y_pos)
         self.options.pack()
         self.options.thisown = 0
-        y_pos = y_pos + 30
+        y_pos = y_pos + 25
 	
         self.labquit = win_label ()
         self.labquit.set_font(self.font)
         self.labquit.set_form (label_AUTO_SIZE)
         self.labquit.set_text (_("Quit"))
-        self.labquit.move (self.length (), y_pos)
+        self.labquit.move (-self.labquit.length (), y_pos)
         self.labquit.pack()
         self.labquit.thisown = 0
-        y_pos = y_pos + 30
 
-        self.labels = [self.new_game, self.load_game, self.options, self.labquit]
+        self.labels = [self.new_game, self.load_game, self.achievements, self.options, self.labquit]
         if enable_s: self.labels.insert (2, self.save_game)
         else:
             self.save_game.thisown = Python
@@ -232,9 +243,23 @@ class main_menu (win_container):
             
             # -- open the save screen
             gamedata_engine ().main (lg, "save_screen")
-            
-        # -- Settings
+        
+        # -- Achievements
         elif self.retval == 4:
+            ac = achievement_screen.achievement_screen()
+            ac.set_activate (True)
+
+            # -- hide the game menu
+            self.set_visible (False)
+            
+            # -- open the achievements screen
+            gamedata_engine ().main (ac, "achievement_screen")
+            
+            self.set_visible (True)
+            return
+        
+        # -- Settings
+        elif self.retval == 5:
             lg = option_screen.option_screen()
             lg.set_activate (True)
             
@@ -273,6 +298,7 @@ class main_menu (win_container):
                 if goal == label.x () + j*mod:
                     done = done - 1
                     break
+                
             label.move (label.x () + j*mod, label.y ())
 
         return done
@@ -286,6 +312,7 @@ class main_menu (win_container):
             self.save_game.set_text (_("Save Game"))
         
         self.load_game.set_text (_("Load Game"))
+        self.achievements.set_text (_("Achievements"))
         self.options.set_text (_("Options"))
         self.labquit.set_text (_("Quit"))
         

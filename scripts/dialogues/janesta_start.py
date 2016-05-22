@@ -1,4 +1,6 @@
 import dialogue
+import adonthell
+
 # -- pygettext support
 def _(message): return message
 
@@ -12,10 +14,13 @@ class janesta_start (dialogue.base):
 		_("I see.  Thank you, Janesta.  I'm glad you are here to care for our Lady."),\
 		_("Oh, $name.  I pray that this will turn out right.")]
 
+	code = [\
+		"adonthell.achievements.update(2, 11)\n"]
+
 	# -- (speaker, code, ((text, operation, condition), ...))
 	dlg = [\
 		(None, -1, ((1, 0, -1), )),\
-		("Janesta Skywind", -1, ((2, 0, -1), (4, 0, -1), )),\
+		("Janesta Skywind", 0, ((2, 0, -1), (4, 0, -1), )),\
 		(None, -1, ((3, 0, -1), )),\
 		("Janesta Skywind", -1, ()),\
 		(None, -1, ((5, 0, -1), )),\

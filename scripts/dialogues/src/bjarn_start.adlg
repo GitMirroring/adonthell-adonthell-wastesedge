@@ -71,6 +71,7 @@ Circle
   Id 7
   Pos 120 220
   Text §I think that \"theft\" is a better word for it than disappearance.§
+  Vars §adonthell.achievements.update(2, 5)§
 End
 
 Circle
@@ -304,6 +305,7 @@ Circle
   Id 39
   Pos 660 220
   Text §In the pantry.§
+  Vars §adonthell.achievements.update(9, 10)§
 End
 
 Circle

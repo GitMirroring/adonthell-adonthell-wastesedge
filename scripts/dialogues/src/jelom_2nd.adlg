@@ -187,6 +187,7 @@ Circle
   Id 19
   Pos 480 260
   Text §That's not important. The important thing is that this gem is of poor quality. See?§
+  Vars §adonthell.achievements.update(9, 16)§
 End
 
 Circle
