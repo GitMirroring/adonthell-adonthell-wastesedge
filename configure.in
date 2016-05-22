@@ -78,6 +78,10 @@ fi
 dnl Sets where the game will install itself
 gamedatadir="${adonthelldatadir}/games/wastesedge"
 
+dnl Override where the translations are installed
+localedir='${gamedatadir}/locale'
+
+AC_SUBST(localedir)
 AC_SUBST(gamedatadir)
 AC_SUBST(adonthell_binary)
 
@@ -86,6 +90,7 @@ wastesedge.desktop
 wastesedge.spec
 Makefile
 audio/Makefile
+gfx/achievements/Makefile
 gfx/cutscene/Makefile
 gfx/mapcharacters/Makefile
 gfx/mapobjects/exteriors/Makefile
