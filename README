@@ -22,30 +22,26 @@ See the INSTALL file for details.
 Note that this package is designed to run along with the adonthell
 game engine version 0.3.x. Therefore, you need it installed or you'll
 be stuck at configure time. If you don't have it, download it from
-http://adonthell.linuxgames.com/download/.
+http://adonthell.nongnu.org/download/.
 
 
 Running Adonthell - Waste's Edge:
 =================================
 
 If the installation process is successfull, you're ready to play.
-You can play by invoking 'adonthell wastesedge' but there is a little
-shell script named 'adonthell-wastesedge' that will do the work for 
-you. See the PLAYING file for more detailed instructions.
+You can play by invoking 'adonthell-0.3 wastesedge' but there is a 
+little shell script named 'adonthell-wastesedge' that will do the work 
+for  you. See the PLAYING file for more detailed instructions.
 
 
 Release Notes:
 ==============
 
-The main purpose of this release is to attract new programmers, 
-artists and writers in order to shorten the time until the next 
-version.  So if you have experience in C++ (and optionally Python), 
-or if you are good at computer graphics or writing we would like to
-hear from you.  Please have a look at our development site 
-  
-  http://adonthell.linuxgames.com/development/join.shtml
-
-for further details.
+The main purpose of this release is to ensure that Adonthell -
+Waste's Edge can still be enjoyed on modern operating systems.
+We also have taken the opportunity to make some small additions
+to the game, such as an option screen and unlockable achievements,
+but the core of the game remains unchanged.
 
 Adonthell - Waste's Edge -, or v0.3 for short is no complete RPG.
 As the v0.3 implies, the engine is far from being finished, although
@@ -63,10 +59,8 @@ Contact:
 
 You can reach us in various ways:
 
-Email:         adonthell-project@linuxgames.com
-Message Board: http://www.3dforums.com/?action=forumpage&loc=49&forum_id=158
 Mailing list:  adonthell-general@nongnu.org
-Web site:      http://adonthell.linuxgames.com
+Web site:      http://adonthell.nongnu.org
 
 
 Reporting Bugs:
@@ -77,7 +71,7 @@ would like to hear about it. Please use the Development mailing list
 (adonthell-devel@nongnu.org) for that. 
 
 You can subscribe to the mailing lists at
-    http://adonthell.linuxgames.com/contact/mailinglist.shtml
+    http://adonthell.nongnu.org/contact/mailinglist.html
 
 
 Thank you for trying this software.
