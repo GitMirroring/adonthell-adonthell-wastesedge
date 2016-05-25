@@ -52,7 +52,6 @@ class erek (schedule.speak):
             (12, 1, adonthell.STAND_NORTH), \
             (2, 4, adonthell.STAND_SOUTH)]
 
-        self.index = 0
         self.walk_delay = "45t"
         
         if self.myself.get_val ("goto") != 0:
@@ -89,11 +88,12 @@ class erek (schedule.speak):
         # -- set alternative schedule
         self.myself.set_callback (self.leave_cellar)
 
-        x, y, dir = self.to_common[self.index]
+        x, y, dir = self.to_common[0]
         self.myself.set_goal (x, y, dir)
+        self.myself.set_val ("index", 0)
     
     def leave_cellar (self):
-        self.index = self.index + 1
+        index = self.myself.get_val ("index") + 1
         goto = self.myself.get_val ("goto")
         
         # -- goto first floor
@@ -101,9 +101,10 @@ class erek (schedule.speak):
         # -- goto common room
         else: coords = self.to_common
     
-        if self.index < len (coords):
-            x, y, dir = coords[self.index]
+        if index < len (coords):
+            x, y, dir = coords[index]
             self.myself.set_goal (x, y, dir)
+            self.myself.set_val ("index", index)
 
         # -- arrived
         else:
