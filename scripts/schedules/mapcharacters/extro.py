@@ -212,6 +212,8 @@ class extro(object):
         self.bjarn.load_raw ('gfx/cutscene/extro_bjarn.img')
         self.bjarn.pack ()
         self.bjarn.thisown = 0
+        
+        self.skipping = False
 
         # -- set new audio schedule and play extro music
         adonthell.audio_load_background (0, "audio/at-demo-9.ogg")
@@ -558,6 +560,8 @@ class extro(object):
         
         adonthell.gametime_update ()
         while self.letsexit != 1:
+            adonthell.input_update ()
+            
             for i in range (0, adonthell.gametime_frames_to_skip ()):
                  self.forest_animation ()
                  if self.a3 == 1:
@@ -576,6 +580,24 @@ class extro(object):
         adonthell.gamedata_engine ().main_quit ()
         
     def forest_animation (self):
+        # -- allow skipping forest animation
+        if adonthell.input_has_been_pushed (adonthell.SDLK_ESCAPE) or \
+           adonthell.input_has_been_pushed (adonthell.SDLK_SPACE) and \
+           self.skipping == False:
+            self.skipping = True
+            adonthell.audio_fade_out_background (2000)
+            self.window.add (self.black)
+        
+        # -- gently fade out forest if skipping
+        if self.skipping:
+            alpha = self.black.alpha () + 2
+            if alpha <= 255:
+                self.black.set_alpha (alpha)
+                return
+            else:
+                self.step = 3
+                self.skipping = False
+        
         # -- animate
         if self.a1 >= 4:
             self.x[0] = self.update_wood (self.wood1, self.x[0])
@@ -726,6 +748,18 @@ class extro(object):
         self.anim = self.anim + 1
         if self.anim % 3 != 0: return
 
+        # -- allow skipping credits
+        if (adonthell.input_has_been_pushed (adonthell.SDLK_ESCAPE) or \
+            adonthell.input_has_been_pushed (adonthell.SDLK_SPACE)) and \
+            self.skipping == False:
+                adonthell.audio_fade_out_background (2000)
+                self.skipping = True
+
+        # -- gently fade out music when skipping, then quit
+        if self.skipping and adonthell.audio_is_background_finished():
+             adonthell.gamedata_engine ().main_quit ()
+             return
+                   
         if self.step == 0:
             idx = 0
         
