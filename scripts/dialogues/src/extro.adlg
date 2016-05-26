@@ -10,7 +10,8 @@ Note §New Dialogue§
 Id 64
 Proj §wastesedge§
 Inc  §import adonthell§
-Dtor §the_player.set_schedule ("extro")§
+Dtor §the_player.set_schedule ("extro")
+adonthell.gamedata_engine ().set_control_active (False)§
 
 Circle
   Type 2

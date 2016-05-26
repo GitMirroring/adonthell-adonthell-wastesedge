@@ -164,4 +164,5 @@ class extro (dialogue.base):
 
 	def __del__(self):
 		self.the_player.set_schedule ("extro")
+		adonthell.gamedata_engine ().set_control_active (False)
 
