@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: wastesedge 0.3.4\n"
 "Report-Msgid-Bugs-To: kai.sterker@gmail.com\n"
-"POT-Creation-Date: 2016-05-16 16:26+0200\n"
+"POT-Creation-Date: 2016-06-04 23:13+0200\n"
 "PO-Revision-Date: 2004-12-08 16:01+0100\n"
 "Last-Translator: Paolo Gatti <paolo dot gatti at vodafone dot it>\n"
 "Language-Team: Italian\n"
@@ -1854,15 +1854,15 @@ msgstr ""
 "E quelle illusioni che chiami magia; sono una perversione di tutto quanto è "
 "legittimo e buono!"
 
-#: scripts/dialogues/erek_start.py:321
+#: scripts/dialogues/erek_start.py:325
 msgid "Master Orloth"
 msgstr "Mastro Orloth"
 
-#: scripts/dialogues/erek_start.py:323
+#: scripts/dialogues/erek_start.py:327
 msgid "the mercenary"
 msgstr "il mercenario"
 
-#: scripts/dialogues/erek_start.py:325
+#: scripts/dialogues/erek_start.py:329
 msgid "Tristan the merchant"
 msgstr "Tristan il mercante"
 
@@ -2758,7 +2758,7 @@ msgstr ""
 "Devo seguire la mia ispirazione, anche in questo posto desolato. Da sola, "
 "per favore."
 
-#: scripts/dialogues/janesta_start.py:7
+#: scripts/dialogues/janesta_start.py:9
 msgid ""
 "Oh, $name, we've been so worried for the Mistress.  Can't you do something "
 "to set her free?"
@@ -2766,7 +2766,7 @@ msgstr ""
 "Oh, $name, siamo così in pensiero per la signora. Non puoi fare qualcosa per "
 "liberarla?"
 
-#: scripts/dialogues/janesta_start.py:8
+#: scripts/dialogues/janesta_start.py:10
 #, fuzzy
 msgid ""
 "I will try, Janesta.  But you must be brave.  This is a difficult time for "
@@ -2775,15 +2775,15 @@ msgstr ""
 "Ci proverò, Janesta. Ma devi avere coraggio. Sono tempi difficili per Lady "
 "Silverhair, e le serve tutto il nostro aiuto."
 
-#: scripts/dialogues/janesta_start.py:9
+#: scripts/dialogues/janesta_start.py:11
 msgid "I will try.  Thank you, $name."
 msgstr "Ci proverò. Grazie, $name."
 
-#: scripts/dialogues/janesta_start.py:10
+#: scripts/dialogues/janesta_start.py:12
 msgid "Perhaps.  Do you know anything about this dwarf, Fingolson?"
 msgstr "Forse. Sai nulla del Nano, Fingolson?"
 
-#: scripts/dialogues/janesta_start.py:11
+#: scripts/dialogues/janesta_start.py:13
 msgid ""
 "Nothing, I'm afraid.  This is my first time here, and I was brought straight "
 "to the Mistress' room to make it ready.  This room is so awful, I cannot see "
@@ -2793,14 +2793,14 @@ msgstr ""
 "stanza della signora per prepararla. Questa stana è orrenda. Non capisco "
 "come si aspettino che una nobildonna la possa sopportare."
 
-#: scripts/dialogues/janesta_start.py:12
+#: scripts/dialogues/janesta_start.py:14
 msgid ""
 "I see.  Thank you, Janesta.  I'm glad you are here to care for our Lady."
 msgstr ""
 "Capisco. Grazie, Janesta. Sono contento che ci sia tu a prenderti cura della "
 "nostra signora."
 
-#: scripts/dialogues/janesta_start.py:13
+#: scripts/dialogues/janesta_start.py:15
 msgid "Oh, $name.  I pray that this will turn out right."
 msgstr "Oh, $name. Prego che vada tutto bene."
 
@@ -4221,15 +4221,15 @@ msgstr ""
 "Senza altre parole, Lucia fruga nel suo grembiule e ti porge la chiave della "
 "dispensa."
 
-#: scripts/dialogues/lucia_start.py:293
+#: scripts/dialogues/lucia_start.py:296
 msgid "Lady Silverhair has"
 msgstr "Lady Silverhair ha"
 
-#: scripts/dialogues/lucia_start.py:295
+#: scripts/dialogues/lucia_start.py:298
 msgid "Lady Frostbloom has"
 msgstr "Lady Frostbloom ha"
 
-#: scripts/dialogues/lucia_start.py:297
+#: scripts/dialogues/lucia_start.py:300
 msgid "both Lady Silverhair and Lady Frostbloom have"
 msgstr "Lady Silverhair e Lady Frostbloom hanno"
 
@@ -5392,15 +5392,15 @@ msgstr ""
 msgid "No, the only way to calm her is to set things right."
 msgstr "No, l'unico modo per calmarla è rimediare al guaio."
 
-#: scripts/dialogues/orloth_start.py:330
+#: scripts/dialogues/orloth_start.py:331
 msgid "responsible to their"
 msgstr "i responsabili al loro"
 
-#: scripts/dialogues/orloth_start.py:332
+#: scripts/dialogues/orloth_start.py:333
 msgid "thief to her"
 msgstr "il ladro al suo"
 
-#: scripts/dialogues/orloth_start.py:336
+#: scripts/dialogues/orloth_start.py:337
 msgid "your "
 msgstr "tuo "
 
@@ -7341,88 +7341,88 @@ msgstr "Il bagaglio di Lady Silverhair, ma non quello che sto cercando."
 msgid "An old, empty crate!"
 msgstr "Una vecchia cassa vuota!"
 
-#: scripts/modules/achievement_screen.py:36
+#: scripts/modules/achievement_screen.py:33
 msgid "Sommelier"
 msgstr ""
 
-#: scripts/modules/achievement_screen.py:36
+#: scripts/modules/achievement_screen.py:33
 msgid "You know a good drop when you taste it"
 msgstr ""
 
-#: scripts/modules/achievement_screen.py:37
+#: scripts/modules/achievement_screen.py:34
 msgid "Conversationalist"
 msgstr ""
 
-#: scripts/modules/achievement_screen.py:37
+#: scripts/modules/achievement_screen.py:34
 msgid "None will escape your silver tongue"
 msgstr ""
 
-#: scripts/modules/achievement_screen.py:38
+#: scripts/modules/achievement_screen.py:35
 msgid "Keeper of secrets"
 msgstr ""
 
-#: scripts/modules/achievement_screen.py:38
+#: scripts/modules/achievement_screen.py:35
 msgid "Embarrassing confessions are safe with you"
 msgstr ""
 
-#: scripts/modules/achievement_screen.py:39
+#: scripts/modules/achievement_screen.py:36
 msgid "Revealer of truth"
 msgstr ""
 
-#: scripts/modules/achievement_screen.py:39
+#: scripts/modules/achievement_screen.py:36
 msgid "Under your vigilant eye, no wrongdoing stays hidden"
 msgstr ""
 
-#: scripts/modules/achievement_screen.py:40
+#: scripts/modules/achievement_screen.py:37
 msgid "Trusty servant"
 msgstr ""
 
-#: scripts/modules/achievement_screen.py:40
+#: scripts/modules/achievement_screen.py:37
 msgid "As always, you keep your mistress out of harm's way"
 msgstr ""
 
-#: scripts/modules/achievement_screen.py:41
+#: scripts/modules/achievement_screen.py:38
 msgid "Yetin acolyte"
 msgstr ""
 
-#: scripts/modules/achievement_screen.py:41
+#: scripts/modules/achievement_screen.py:38
 msgid "You walk the path of the yetin spirit"
 msgstr ""
 
-#: scripts/modules/achievement_screen.py:42
+#: scripts/modules/achievement_screen.py:39
 msgid "Master detective"
 msgstr ""
 
-#: scripts/modules/achievement_screen.py:42
+#: scripts/modules/achievement_screen.py:39
 msgid "Your inquisitive powers lead you to the right conclusions"
 msgstr ""
 
-#: scripts/modules/achievement_screen.py:43
+#: scripts/modules/achievement_screen.py:40
 msgid "Gem-bearer"
 msgstr ""
 
-#: scripts/modules/achievement_screen.py:43
+#: scripts/modules/achievement_screen.py:40
 msgid "What is thought to be lost, you already discovered"
 msgstr ""
 
-#: scripts/modules/achievement_screen.py:44
+#: scripts/modules/achievement_screen.py:41
 msgid "Paragon of virtue"
 msgstr ""
 
-#: scripts/modules/achievement_screen.py:44
+#: scripts/modules/achievement_screen.py:41
 msgid "Neither lie nor deceit parts your lips"
 msgstr ""
 
-#: scripts/modules/achievement_screen.py:45
+#: scripts/modules/achievement_screen.py:42
 msgid "Leet haxor"
 msgstr ""
 
-#: scripts/modules/achievement_screen.py:45
+#: scripts/modules/achievement_screen.py:42
 msgid "Your hex editing skillz are unparalleled ... or your disk broken"
 msgstr ""
 
-#: scripts/modules/achievement_screen.py:94 scripts/modules/main_menu.py:96
-#: scripts/modules/main_menu.py:313
+#: scripts/modules/achievement_screen.py:95 scripts/modules/main_menu.py:98
+#: scripts/modules/main_menu.py:315
 msgid "Achievements"
 msgstr ""
 
@@ -7430,31 +7430,35 @@ msgstr ""
 msgid "Enter your character's name"
 msgstr "Come si chiama il tuo personaggio?"
 
-#: scripts/modules/option_screen.py:32 scripts/modules/option_screen.py:76
+#: scripts/modules/option_screen.py:32 scripts/modules/option_screen.py:82
 msgid "Default"
 msgstr ""
 
-#: scripts/modules/option_screen.py:72 scripts/modules/option_screen.py:176
+#: scripts/modules/option_screen.py:76 scripts/modules/option_screen.py:186
 msgid "Windowed"
 msgstr ""
 
-#: scripts/modules/option_screen.py:74 scripts/modules/option_screen.py:180
+#: scripts/modules/option_screen.py:78 scripts/modules/option_screen.py:187
+msgid "Letterbox"
+msgstr ""
+
+#: scripts/modules/option_screen.py:80 scripts/modules/option_screen.py:188
 msgid "Fullscreen"
 msgstr ""
 
-#: scripts/modules/option_screen.py:83
+#: scripts/modules/option_screen.py:89
 msgid "Screen Mode"
 msgstr ""
 
-#: scripts/modules/option_screen.py:84
+#: scripts/modules/option_screen.py:90
 msgid "Music Volume"
 msgstr ""
 
-#: scripts/modules/option_screen.py:85
+#: scripts/modules/option_screen.py:91
 msgid "Language"
 msgstr ""
 
-#: scripts/modules/option_screen.py:86
+#: scripts/modules/option_screen.py:92
 #, fuzzy
 #| msgid "Save Game"
 msgid "Save"
@@ -7611,27 +7615,27 @@ msgid ""
 "hand!"
 msgstr "Guai? Ma allora devo entrare. La mia signora avrà bisogno di me!"
 
-#: scripts/modules/main_menu.py:68 scripts/modules/main_menu.py:307
+#: scripts/modules/main_menu.py:70 scripts/modules/main_menu.py:309
 msgid "New Game"
 msgstr "Nuova Partita"
 
-#: scripts/modules/main_menu.py:69 scripts/modules/main_menu.py:309
+#: scripts/modules/main_menu.py:71 scripts/modules/main_menu.py:311
 msgid "Continue"
 msgstr "Continua"
 
-#: scripts/modules/main_menu.py:78 scripts/modules/main_menu.py:312
+#: scripts/modules/main_menu.py:80 scripts/modules/main_menu.py:314
 msgid "Load Game"
 msgstr "Carica Partita"
 
-#: scripts/modules/main_menu.py:87 scripts/modules/main_menu.py:310
+#: scripts/modules/main_menu.py:89 scripts/modules/main_menu.py:312
 msgid "Save Game"
 msgstr "Salva Partita"
 
-#: scripts/modules/main_menu.py:105 scripts/modules/main_menu.py:314
+#: scripts/modules/main_menu.py:107 scripts/modules/main_menu.py:316
 msgid "Options"
 msgstr "Opzioni"
 
-#: scripts/modules/main_menu.py:114 scripts/modules/main_menu.py:315
+#: scripts/modules/main_menu.py:116 scripts/modules/main_menu.py:317
 msgid "Quit"
 msgstr "Esci"
 

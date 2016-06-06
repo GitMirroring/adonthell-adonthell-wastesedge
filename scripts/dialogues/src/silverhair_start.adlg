@@ -288,14 +288,14 @@ End
 Circle
   Type 5
   Id 35
-  Pos 280 420
+  Pos 300 420
   Text §She thinks for a moment, her eyes distant.§
 End
 
 Circle
   Type 2
   Id 36
-  Pos 280 440
+  Pos 300 460
   Text §No, I am sorry.  The nature of the voice is a mystery to me still.§
 End
 
@@ -487,7 +487,7 @@ End
 Circle
   Type 2
   Id 62
-  Pos 460 240
+  Pos 480 240
   Text §You will find them below, in the pantry.§
   NPC §Imoen Silverhair§
 End

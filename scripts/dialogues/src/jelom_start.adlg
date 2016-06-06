@@ -64,7 +64,7 @@ End
 Circle
   Type 1
   Id 6
-  Pos 380 120
+  Pos 400 140
   Text §Nice to see you again, Jelom. Look, I have some more questions regarding the theft.§
   Cond §else:§
 End
@@ -72,7 +72,7 @@ End
 Circle
   Type 1
   Id 7
-  Pos 280 120
+  Pos 240 80
   Text §Look, Jelom, I found out something that will cast some serious doubt on Lady Silverhair having committed the theft!§
   Cond §if demo.know_olivers_noise == 1 and the_npc.not_convinced == 0 and the_npc.allows_meddling == 1:§
 End

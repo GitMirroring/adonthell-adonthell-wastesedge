@@ -14,7 +14,7 @@ Inc  §import adonthell§
 Circle
   Type 2
   Id 0
-  Pos 140 0
+  Pos 160 -40
   Text §Oh, hullo again, $name.§
   Cond §elif demo.silverhair_free != 1:§
 End
@@ -91,7 +91,7 @@ End
 Circle
   Type 1
   Id 10
-  Pos 180 180
+  Pos 200 180
   Text §I hear that Alek Endhelm was very interested in Fingolsons business. Have you noticed him doing anything suspicious?§
   Cond §if demo.know_alek_eavesdrop == 1:§
 End
@@ -99,14 +99,14 @@ End
 Circle
   Type 2
   Id 11
-  Pos 180 260
+  Pos 200 260
   Text §Oh, he's a nasty sort, he is, sir. But other than being a busybody, I haven't noticed him doing anything that would lead me to believe that he is the thief.§
 End
 
 Circle
   Type 2
   Id 12
-  Pos 180 360
+  Pos 140 360
   Text §Now, if you don't have any more questions...§
 End
 
@@ -231,7 +231,7 @@ End
 Circle
   Type 2
   Id 29
-  Pos 0 460
+  Pos -60 480
   Text §He is the other guard here. He is not exactly my superiour, but he is older than me and has been here much longer, so he is kind of in charge.§
   Vars §demo.know_jelom = 1§
 End
@@ -414,7 +414,7 @@ End
 Circle
   Type 1
   Id 54
-  Pos 180 120
+  Pos 200 120
   Text §Couldn't it be that you missed what there was to see or hear?§
   Cond §if demo.know_talan_singing == 1 and demo.know_olivers_noise != 1:§
 End
@@ -457,7 +457,7 @@ End
 Circle
   Type 1
   Id 60
-  Pos -20 420
+  Pos 0 420
   Text §I'm anxious to hear his reasoning, then.§
   Cond §else:§
 End
@@ -566,14 +566,14 @@ End
 Circle
   Type 1
   Id 75
-  Pos 80 180
+  Pos 100 180
   Text §Why was the Lady Silverhair accused?§
 End
 
 Circle
   Type 1
   Id 76
-  Pos 140 160
+  Pos 140 180
   Text §Are you sure you haven't noticed anything out of place that night?§
   Cond §if demo.know_talan_singing != 2:§
 End

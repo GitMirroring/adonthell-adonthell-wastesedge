@@ -32,6 +32,10 @@ class option_screen (adonthell.win_container):
             ("", _("Default")), \
             ("C", "English"), \
             ("da_DA", "Dansk"), \
+        #    ("es_ES", "Espa\xf1ol"), \
+        #    ("fr_FR", "Fran\xe7ais"), \
+            ("es_ES", "Espanol"), \
+            ("fr_FR", "Francais"), \
             ("it_IT", "Italiano"), \
             ("nl_NL", "Nederlands")]
         
@@ -70,6 +74,8 @@ class option_screen (adonthell.win_container):
 
         if self.config.screen_mode == 0:
             screen_mode = _("Windowed")
+        elif self.config.screen_mode == 1:
+            screen_mode = _("Letterbox")
         else:
             screen_mode = _("Fullscreen")
             
@@ -171,14 +177,15 @@ class option_screen (adonthell.win_container):
         if option == 1:
             label = self.current_values[option-1]
             # -- Screen Mode
-            if adonthell.screen.is_fullscreen():
-                if adonthell.screen.set_fullscreen(False):
-                    label.set_text(_("Windowed"))
-                    self.config.screen_mode = 0
-            else:
-                if adonthell.screen.set_fullscreen(True):
-                    label.set_text(_("Fullscreen"))
-                    self.config.screen_mode = 1
+            mode = adonthell.screen.mode() + increment
+            if mode < 0: mode = 2
+            if mode > 2: mode = 0
+            self.config.screen_mode = mode
+
+            if adonthell.screen.set_fullscreen(mode):
+                if mode == 0: label.set_text(_("Windowed"))
+                elif mode == 1: label.set_text(_("Letterbox"))
+                else: label.set_text(_("Fullscreen"))
         
         elif option == 2:
             # -- Volume
@@ -223,6 +230,5 @@ class option_screen (adonthell.win_container):
             label.set_text(new_language[1])
 
         if label != None:
-            label.pack ()
             label.move (100 + (80 - label.length())//2, 0)
         
