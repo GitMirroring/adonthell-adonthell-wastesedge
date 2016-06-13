@@ -14,7 +14,7 @@ EXTRA_DIST = config.rpath mkinstalldirs  config.rpath  $(pkgdata_DATA) PLAYING a
 	win32/COPYING win32/PLAYING.txt win32/prepare.bat win32/README.txt \
 	win32/wastesedge.ico win32/wastesedge.nsi \
 	osx/Copying.html osx/Install.html osx/Playing.html osx/ReadMe.html \
-	osx/adonthell.icns
+	osx/adonthell.icns make_bundle.sh
 
 bin_SCRIPTS = adonthell-wastesedge
 
@@ -25,7 +25,7 @@ install-exec-local:
 	rm -Rf $(DESTDIR)$(gamedatadir)
 
 adonthell-wastesedge: Makefile
-	echo -e "#!/bin/sh\n\$(adonthell_binary) wastesedge" > adonthell-wastesedge
+	echo "#!/bin/sh\n\$(adonthell_binary) wastesedge" > adonthell-wastesedge
 
 # -- make sure the data directory gets deleted
 uninstall-local:

@@ -19,17 +19,22 @@ dnl ********************
 dnl Additional arguments
 dnl ********************
 
-AC_ARG_WITH(data-dir,
-[  --with-data-dir=DIR     Directory where data files will be installed],
-            adonthelldatadir="$withval", adonthelldatadir=none)
+AC_ARG_WITH([data-dir],
+    [AS_HELP_STRING([--with-data-dir=DIR], [Directory where data files will be installed])],
+            [adonthelldatadir="$withval"], [adonthelldatadir=none])
 
-AC_ARG_WITH(adonthell-binary,
-[  --with-adonthell-binary=PATH  to the 'adonthell' binary],
-            adonthell_binary="$withval", adonthell_binary=none)
+AC_ARG_WITH([adonthell-binary],
+    [AS_HELP_STRING([--with-adonthell-binary=PATH], [to the 'adonthell' binary])],
+            [adonthell_binary="$withval"], [adonthell_binary=none])
+
+AC_ARG_ENABLE([pyc],
+    [AS_HELP_STRING([--disable-pyc], [Do not compile Python scripts])])
+
+AM_CONDITIONAL([COMPILE_SCRIPTS], [test "x$enable_pyc" != "xno"])
 
 dnl Checking for Adonthell
 
-if test x$adonthelldatadir = xnone; then
+if test x$adonthell_binary = xnone; then
    AC_PATH_PROG(adonthell_binary, adonthell-0.3, no)
    if test "$adonthell_binary" = "no" ; then
        echo "*** Waste's Edge requires the Adonthell game engine. Exiting ..."
