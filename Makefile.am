@@ -25,8 +25,9 @@ install-exec-local:
 	rm -Rf $(DESTDIR)$(gamedatadir)
 
 adonthell-wastesedge: Makefile
-	echo "#!/bin/sh\n\$(adonthell_binary) wastesedge" > adonthell-wastesedge
-
+	echo "#!/bin/sh" > adonthell-wastesedge
+	echo "$(adonthell_binary) wastesedge" | sed 's/.*\///' >> adonthell-wastesedge
+	
 # -- make sure the data directory gets deleted
 uninstall-local:
 	rm -rf $(DESTDIR)$(gamedatadir)
