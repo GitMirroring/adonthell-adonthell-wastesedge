@@ -61,4 +61,4 @@ mypath=\`dirname "\$0"\`
 EOF
 
 # -- update executable
-sed -i '' 's/$adonthell_exe/$appname/' $prefix/Info.plist
+sed -i '' "s/$adonthell_exe/$appname/" $prefix/Info.plist
