@@ -13,6 +13,10 @@
 #
 
 import adonthell
+import codecs
+
+# -- properly encode unicode strings across python versions
+def u(x): return codecs.unicode_escape_decode(x)[0]
 
 # -- pygettext support
 def _(message): return adonthell.nls_translate (message)
@@ -28,14 +32,17 @@ class option_screen (adonthell.win_container):
         #    Default will try to use the system language
         #    English is the builtin language, so uses the C locale
         #    Others are the actual translations that are included
+        
+        #    note that for the language we always try to display
+        #    the native form, which requires escaping any unicode
+        #    characters and also fooling xgettext by splitting the
+        #    actual unicode literals in 2 halves
         self.languages = [ \
             ("", _("Default")), \
             ("C", "English"), \
             ("da_DA", "Dansk"), \
-        #    ("es_ES", "Espa\xf1ol"), \
-        #    ("fr_FR", "Fran\xe7ais"), \
-            ("es_ES", "Espanol"), \
-            ("fr_FR", "Francais"), \
+            ("es_ES", u("Espa\\"+"xf1ol")), \
+            ("fr_FR", u("Fran\\"+"xe7ais")), \
             ("it_IT", "Italiano"), \
             ("nl_NL", "Nederlands")]
         
@@ -231,4 +238,5 @@ class option_screen (adonthell.win_container):
 
         if label != None:
             label.move (100 + (80 - label.length())//2, 0)
-        
+            label.pack()
+            
