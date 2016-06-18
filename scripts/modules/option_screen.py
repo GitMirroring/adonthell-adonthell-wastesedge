@@ -16,10 +16,17 @@ import adonthell
 import codecs
 
 # -- properly encode unicode strings across python versions
-def u(x): return codecs.unicode_escape_decode(x)[0]
+def u(x): return codecs.utf_8_encode(codecs.unicode_escape_decode(x)[0])[0]
 
 # -- pygettext support
 def _(message): return adonthell.nls_translate (message)
+
+if not "reversed" in dir(__builtins__):
+    def reversed(list):
+        result = []
+        for x in list:
+            result.insert(0, x)
+        return result
 
 # -- GUI for changing the most important game settings
 class option_screen (adonthell.win_container):
