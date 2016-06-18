@@ -85,6 +85,7 @@ cont.set_trans_background (True)
 lab = win_label ()
 lab.move (5, 5)
 lab.resize (cont.length () - 10, cont.height () - 10)
+lab.fillrect(0, 0, cont.length () - 10, cont.height () - 10, 0)
 lab.set_font (font)
 lab.pack ()
 
@@ -159,7 +160,7 @@ status = -1
 letsexit = 0
 
 screen_clear ()
-
+    
 gametime_start_action ()
 audio_play_background (0)
 
