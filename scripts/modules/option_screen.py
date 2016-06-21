@@ -16,7 +16,11 @@ import adonthell
 import codecs
 
 # -- properly encode unicode strings across python versions
-def u(x): return codecs.utf_8_encode(codecs.unicode_escape_decode(x)[0])[0]
+def u(x): 
+    result = codecs.unicode_escape_decode(x)[0]
+    if not isinstance(result, str):
+    	result = codecs.utf_8_encode(result)[0]
+    return result
 
 # -- pygettext support
 def _(message): return adonthell.nls_translate (message)
