@@ -14,7 +14,7 @@ EXTRA_DIST = config.rpath mkinstalldirs  config.rpath  $(pkgdata_DATA) PLAYING a
 	win32/COPYING win32/PLAYING.txt win32/prepare.bat win32/README.txt \
 	win32/wastesedge.ico win32/wastesedge.nsi \
 	osx/Copying.html osx/Install.html osx/Playing.html osx/ReadMe.html \
-	osx/adonthell.icns make_bundle.sh
+	osx/adonthell.icns make_bundle.sh make_windows_pkg.sh
 
 bin_SCRIPTS = adonthell-wastesedge
 
