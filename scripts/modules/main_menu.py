@@ -202,6 +202,13 @@ class main_menu (win_container):
                 
         # -- pressing ESC will close the menu if it's open
         if input_has_been_pushed (SDLK_ESCAPE):
+            # -- if the options are still sliding in, skip
+            if self.startup > 0:
+                # -- center labels again
+                for label in self.labels:
+                    label.move ((self.length()-label.length())//2, label.y ())
+                return
+            
             # -- If we're on the title screen, then exit the game
             if self.enable_save == 0: self.retval = 5
             else: self.retval = 0
