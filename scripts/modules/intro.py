@@ -105,7 +105,7 @@ the harshness of the road."),
            _("As you approach the trading post, there\nseems to be little sign of life.      \
            \n       \nEventually you find the Redwyne Inn,\nwhich seems to be the main building\nhere."),
            _("The heavy wooden doors are closed,\nand no one is there \
-to let you in. As you\napproach the gate, you suddenly hear a voice from within."),
+to let you in. As you\napproach the gate, you suddenly hear\na voice from within."),
            _("                      \nSuddenly, it looked like the day would\nbe harder than I thought ..."))
 
 cont.set_visible_background (False);
@@ -195,7 +195,12 @@ while not input_has_been_pushed (SDLK_ESCAPE) and not input_has_been_pushed (SDL
                 if wincpt < len (wintext[wintextocc]):
                     windelay = windelay + 1
                     if windelay >= 10:
-                        if wincpt == 0: lab.set_text ("")
+                        if wincpt == 0: 
+                            lab.set_text ("")
+                            if wintextocc == 6: 
+                                cont.move((screen_length () - cont.length ())//2, 
+                                          (screen_height () - cont.height ()))
+
                         lab.add_text (wintext[wintextocc][wincpt])
                         if wintext[wintextocc][wincpt] == '.': windelay = -50
                         else: windelay = 0
