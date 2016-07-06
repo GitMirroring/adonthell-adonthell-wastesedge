@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='windows-1252'?>
+<Wix xmlns='http://schemas.microsoft.com/wix/2006/wi'>
+    <Product Name="Adonthell - Waste's Edge" 
+    	Manufacturer='The Adonthell Team'
+        Id='*' 
+        UpgradeCode='9EC3DA40-20DB-4892-8EE9-0B04207B0EE5'
+        Language='1033' 
+        Codepage='1252' 
+        Version='$(var.Version)'>
+        <Package 
+        	Id='*' 
+        	Keywords='Installer' 
+        	Platform="x64"
+        	Description="Adonthell Waste's Edge $(var.Version) Installer"
+            Comments='© 2016 The Adonthell Team' 
+            Manufacturer='The Adonthell Team'
+            InstallerVersion='200' 
+            Languages='1033' 
+            Compressed='yes' 
+            SummaryCodepage='1252' />
+        <MajorUpgrade 
+        	AllowSameVersionUpgrades="yes" 
+            DowngradeErrorMessage="A newer version of [ProductName] is already installed. If you are sure you want to downgrade, remove the existing installation via Programs and Features." />
+        <Media Id='1' Cabinet='Wastesedge.cab' EmbedCab='yes' />
+    	<Icon Id="wastesedge.ico" SourceFile="SourceDir\bin\wastesedge.ico"/>
+    	<Property Id="ARPPRODUCTICON" Value="wastesedge.ico" />    
+        <Directory Id='TARGETDIR' Name='SourceDir'>
+    	    <Directory Id='ProgramFiles64Folder' Name='PFiles'>
+        		<Directory Id='Adonthell' Name='Adonthell'>
+            		<Directory Id='INSTALLDIR' Name='Wastesedge' />
+                </Directory>
+            </Directory>
+            <Directory Id="ProgramMenuFolder" Name="Programs">
+                <Directory Id="ProgramMenuDir" Name="Adonthell">
+                    <Component Id="ProgramMenuIcon" Guid="*">
+    	      			<Shortcut Id="startmenuShortcut" 
+    	       				Directory="ProgramMenuDir" 
+    	       				Name="Waste's Edge"
+   	       					Target="[INSTALLDIR]bin\adonthell-0.3.exe"
+   	       					Arguments="wastesedge"
+               				WorkingDirectory='INSTALLDIR' 
+               				Icon="wastesedge.ico" 
+               				IconIndex="0" 
+               				Advertise="no" />
+                        <RemoveFolder Id='ProgramMenuDir' On='uninstall' />
+                        <RegistryValue Root='HKCU' Key='Software\[Manufacturer]\[ProductName]' Name='startmenuShortcut' Type='string' Value='' KeyPath='yes' />
+                    </Component>
+                </Directory>
+            </Directory>    
+            <Directory Id="DesktopFolder" Name="Desktop">
+    			<Component Id='DesktopIcon' Guid='*'>
+    				<Shortcut Id="desktopShortcut" 
+    					Directory="DesktopFolder" 
+    					Name="Adonthell - Waste's Edge"
+ 	       				Target="[INSTALLDIR]bin\adonthell-0.3.exe"
+   	       				Arguments="wastesedge"
+        				WorkingDirectory='INSTALLDIR' 
+        				Icon="wastesedge.ico" 
+        				IconIndex="0" 
+        				Advertise="no" />
+                    <RegistryValue Root='HKCU' Key='Software\[Manufacturer]\[ProductName]' Name='desktopShortcut' Type='string' Value='' KeyPath='yes' />
+                </Component>
+            </Directory>
+        </Directory>
+        <Feature Id='Complete' Level='1'>
+  			<ComponentRef Id='ProgramMenuIcon' />
+  			<ComponentRef Id='DesktopIcon' />
+		    <ComponentGroupRef Id='WastesedgePackage' />
+		</Feature>        
+	</Product>    
+</Wix>

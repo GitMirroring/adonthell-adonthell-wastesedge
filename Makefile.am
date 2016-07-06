@@ -11,8 +11,8 @@ EXTRA_DIST = config.rpath mkinstalldirs  config.rpath  $(pkgdata_DATA) PLAYING a
 	debian/README.debian debian/adonthell-wastesedge.6 debian/changelog \
 	debian/control debian/copyright debian/dirs debian/rules debian/menu \
 	debian/compat debian/docs wastesedge.spec.in wastesedge.spec wastesedge.desktop.in \
-	win32/COPYING win32/PLAYING.txt win32/prepare.bat win32/README.txt \
-	win32/wastesedge.ico win32/wastesedge.nsi \
+	win32/COPYING win32/PLAYING.txt win32/make_msi.sh win32/README.txt \
+	win32/wastesedge.ico win32/wastesedge-x64.wxs \
 	osx/Copying.html osx/Install.html osx/Playing.html osx/ReadMe.html \
 	osx/adonthell.icns make_bundle.sh make_windows_pkg.sh
 
