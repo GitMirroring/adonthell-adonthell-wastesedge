@@ -23,6 +23,7 @@
             DowngradeErrorMessage="A newer version of [ProductName] is already installed. If you are sure you want to downgrade, remove the existing installation via Programs and Features." />
         <Media Id='1' Cabinet='Wastesedge.cab' EmbedCab='yes' />
     	<Icon Id="wastesedge.ico" SourceFile="SourceDir\bin\wastesedge.ico"/>
+    	<Property Id="WIXUI_EXITDIALOGOPTIONALCHECKBOXTEXT" Value="Launch Adonthell - Waste's Edge." />
     	<Property Id="ARPPRODUCTICON" Value="wastesedge.ico" />    
         <Directory Id='TARGETDIR' Name='SourceDir'>
     	    <Directory Id='ProgramFiles64Folder' Name='PFiles'>
@@ -62,10 +63,42 @@
                 </Component>
             </Directory>
         </Directory>
-        <Feature Id='Complete' Level='1'>
-  			<ComponentRef Id='ProgramMenuIcon' />
-  			<ComponentRef Id='DesktopIcon' />
+        <Feature Id='Program' 
+        	Level='1'
+	        Title="Adonthell - Waste's Edge" 
+        	Description='Install program and data files'
+        	Absent='disallow'
+        	AllowAdvertise='no'
+        	ConfigurableDirectory='INSTALLDIR'>
 		    <ComponentGroupRef Id='WastesedgePackage' />
-		</Feature>        
+				<ComponentRef Id='ProgramMenuIcon' />
+		</Feature>
+        <Feature Id='DesktopIcon' 
+	       	Level='2'
+	        Title='Desktop Shortcut' 
+        	Description='Create desktop shortcut'
+        	Absent='allow'
+        	AllowAdvertise='no'>
+  			<ComponentRef Id='DesktopIcon' />
+		</Feature>
+		<UI>
+			<UIRef Id="WixUI_FeatureTree" />
+			<Publish Dialog="WelcomeDlg"
+			    Control="Next"
+			    Event="NewDialog"
+			    Value="CustomizeDlg"
+			    Order="2">1</Publish>
+			<Publish Dialog="CustomizeDlg"
+			    Control="Back"
+			    Event="NewDialog"
+			    Value="WelcomeDlg"
+			    Order="3">NOT Installed</Publish>
+			<Publish Dialog="ExitDialog" 
+				Control="Finish" 
+				Order="1" 
+				Event="DoAction" 
+				Value="StartAppOnExit">WIXUI_EXITDIALOGOPTIONALCHECKBOXTEXT</Publish>
+		</UI>
+		<CustomAction Id="StartAppOnExit" Directory="INSTALLDIR" ExeCommand="[INSTALLDIR]bin\adonthell-0.3.exe wastesedge" Execute="immediate" Impersonate="yes" Return="asyncNoWait" />
 	</Product>    
 </Wix>
