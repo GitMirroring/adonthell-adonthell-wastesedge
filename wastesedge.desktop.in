@@ -1,10 +1,11 @@
 [Desktop Entry]
 Type=Application
 Version=1.0
-Encoding=UTF-8
 Name=Waste's Edge
 Comment=A 2D graphical RPG
+Comment[de]=Ein grafisches Rollenspiel in 2D
 Exec=@adonthell_binary@ wastesedge
 Icon=wastesedge
 Terminal=false
 Categories=Game;RolePlaying;
+Keywords=fantasy;rpg;

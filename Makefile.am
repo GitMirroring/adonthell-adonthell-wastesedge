@@ -2,15 +2,15 @@ SUBDIRS = . audio gfx m4 maps pixmaps po scripts
 
 pkgdatadir = $(gamedatadir)
 
-pkgdata_DATA = gamename.txt achievements.data character.data mapengine.data quest.data audio.data
+dist_pkgdata_DATA = gamename.txt achievements.data character.data mapengine.data quest.data audio.data
 
 desktopdir = $(datadir)/applications
 dist_desktop_DATA = wastesedge.desktop
 
-EXTRA_DIST = config.rpath mkinstalldirs  config.rpath  $(pkgdata_DATA) PLAYING autogen.sh ABOUT-NLS \
-	debian/README.debian debian/adonthell-wastesedge.6 debian/changelog \
-	debian/control debian/copyright debian/dirs debian/rules debian/menu \
-	debian/compat debian/docs wastesedge.spec.in wastesedge.spec wastesedge.desktop.in \
+dist_man_MANS = adonthell-wastesedge.6
+
+EXTRA_DIST = config.rpath mkinstalldirs PLAYING autogen.sh ABOUT-NLS \
+	wastesedge.spec.in wastesedge.spec wastesedge.desktop.in \
 	win32/COPYING win32/PLAYING.txt win32/make_msi.sh win32/README.txt \
 	win32/wastesedge.ico win32/icon32.bmp win32/wastesedge-x64.wxs \
 	osx/Copying.html osx/Install.html osx/Playing.html osx/ReadMe.html \

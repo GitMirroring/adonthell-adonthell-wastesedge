@@ -5,3 +5,9 @@ config.cache
 config.log
 config.status
 configure
+adonthell-wastesedge
+config.guess
+wastesedge.desktop
+config.sub
+compile
+autom4te.cache
