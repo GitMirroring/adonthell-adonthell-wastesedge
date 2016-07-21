@@ -97,7 +97,7 @@
 				Control="Finish" 
 				Order="1" 
 				Event="DoAction" 
-				Value="StartAppOnExit">WIXUI_EXITDIALOGOPTIONALCHECKBOXTEXT</Publish>
+				Value="StartAppOnExit">WIXUI_EXITDIALOGOPTIONALCHECKBOXTEXT AND NOT Installed</Publish>
 		</UI>
 		<CustomAction Id="StartAppOnExit" Directory="INSTALLDIR" ExeCommand="[INSTALLDIR]bin\adonthell-0.3.exe wastesedge" Execute="immediate" Impersonate="yes" Return="asyncNoWait" />
 	</Product>    

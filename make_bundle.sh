@@ -33,7 +33,7 @@ fi
 
 # -- build wastesedge
 echo "Configuring $appname. This may take a while ..."
-./configure --with-adonthell-binary=$APP --disable-pyc --bindir=$prefix/MacOS --datadir=/tmp > /dev/null
+./configure --with-adonthell-binary=$APP --disable-pyc --bindir=$prefix/MacOS --mandir=/tmp --datadir=/tmp > /dev/null
 if [ $? -ne 0 ]; then
    exit 1
 fi

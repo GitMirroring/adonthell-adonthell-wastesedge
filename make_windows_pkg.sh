@@ -33,7 +33,7 @@ fi
 
 # -- build wastesedge
 echo "Configuring $appname. This may take a while ..."
-./configure --with-adonthell-binary=$APP --disable-pyc --bindir=$prefix/ --datadir=/tmp > /dev/null
+./configure --with-adonthell-binary=$APP --disable-pyc --bindir=$prefix/ --mandir=/tmp --datadir=/tmp > /dev/null
 if [ $? -ne 0 ]; then
    exit 1
 fi
@@ -53,6 +53,10 @@ fi
 # -- copy icon
 cp win32/wastesedge.ico $prefix/bin/
 cp win32/icon32.bmp $prefix/games/wastesedge/gfx/
+
+# -- copy licence information
+cp win32/COPYING $prefix/COPYING.txt
+cp gfx/window/font/LICENSE.txt $prefix/games/wastesedge/gfx/window/font/LICENSE.txt
 
 # -- optionally add icon to adonthell.exe
 #    requires rcedit to be in PATH: https://github.com/atom/rcedit/releases/
