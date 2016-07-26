@@ -1,4 +1,4 @@
-Currently, our ChangeLog is our CVS! ;>
+Currently, our ChangeLog is our GIT repository! ;>
 
 You can find it at:
-   http://savannah.nongnu.org/cgi-bin/viewcvs/adonthell/wastesedge/
+    http://git.savannah.gnu.org/cgit/adonthell/adonthell-wastesedge.git/log/
