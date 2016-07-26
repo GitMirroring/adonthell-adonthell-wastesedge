@@ -1,6 +1,7 @@
 .DS_Store
 Makefile.in
 Makefile
+POTFILES
 aclocal.m4
 config.cache
 config.log
@@ -8,10 +9,15 @@ config.status
 configure
 adonthell-wastesedge
 config.guess
+remove-potcdate.sed
+stamp-po
 wastesedge.desktop
+wastesedge.pot
+wastesedge.spec
 config.sub
 compile
 autom4te.cache
 __pycache__
 *~
+*.gmo
 *.pyc
