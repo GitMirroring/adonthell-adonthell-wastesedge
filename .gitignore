@@ -1,4 +1,6 @@
 .DS_Store
+.cproject
+.project
 Makefile.in
 Makefile
 POTFILES
