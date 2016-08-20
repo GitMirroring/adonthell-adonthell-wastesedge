@@ -1,5 +1,10 @@
 <?xml version='1.0' encoding='windows-1252'?>
 <Wix xmlns='http://schemas.microsoft.com/wix/2006/wi'>
+	<?if $(var.Arch) = x64 ?>
+    	<?define ProgramFiles = "ProgramFiles64Folder" ?>
+	<?else ?>
+    	<?define ProgramFiles = "ProgramFilesFolder" ?>
+  	<?endif ?>
     <Product Name="Adonthell - Waste's Edge" 
     	Manufacturer='The Adonthell Team'
         Id='*' 
@@ -10,7 +15,7 @@
         <Package 
         	Id='*' 
         	Keywords='Installer' 
-        	Platform="x64"
+        	Platform="$(var.Arch)"
         	Description="Adonthell Waste's Edge $(var.Version) Installer"
             Comments='© 2016 The Adonthell Team' 
             Manufacturer='The Adonthell Team'
@@ -26,7 +31,7 @@
     	<Property Id="WIXUI_EXITDIALOGOPTIONALCHECKBOXTEXT" Value="Launch Adonthell - Waste's Edge." />
     	<Property Id="ARPPRODUCTICON" Value="wastesedge.ico" />    
         <Directory Id='TARGETDIR' Name='SourceDir'>
-    	    <Directory Id='ProgramFiles64Folder' Name='PFiles'>
+    	    <Directory Id='$(var.ProgramFiles)' Name='PFiles'>
         		<Directory Id='Adonthell' Name='Adonthell'>
             		<Directory Id='INSTALLDIR' Name='Wastesedge' />
                 </Directory>

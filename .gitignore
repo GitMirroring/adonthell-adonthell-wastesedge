@@ -19,6 +19,7 @@ wastesedge.spec
 config.sub
 compile
 autom4te.cache
+wastesedge-*.tar.gz
 __pycache__
 *~
 *.gmo
