@@ -25,3 +25,4 @@ __pycache__
 *.gmo
 *.pyc
 *.AppImage
+win32/wastesedge-*.msi

@@ -11,8 +11,8 @@ dist_man_MANS = adonthell-wastesedge.6
 
 EXTRA_DIST = config.rpath mkinstalldirs PLAYING autogen.sh ABOUT-NLS \
 	wastesedge.spec.in wastesedge.spec wastesedge.desktop.in \
-	win32/COPYING win32/PLAYING.txt win32/make_msi.sh win32/README.txt \
-	win32/wastesedge.ico win32/icon32.bmp win32/wastesedge-x64.wxs \
+	win32/COPYING win32/make_msi.sh \
+	win32/wastesedge.ico win32/icon32.bmp win32/wastesedge.wxs \
 	osx/Copying.html osx/Install.html osx/Playing.html osx/ReadMe.html \
 	osx/adonthell.icns make_linux_appimg.sh make_osx_bundle.sh \
 	make_windows_pkg.sh

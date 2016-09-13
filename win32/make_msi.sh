@@ -45,6 +45,12 @@ fi
 # -- get adonthell version
 adonthell_ver=`$1/bin/$adonthell_exe -v`
 
+# -- codesign Adonthell exe
+if [ -x "$(command -v signtool)" ]; then
+  echo "Codesigning $adonthell_exe"
+  MSYS2_ARG_CONV_EXCL=/t signtool.exe sign /t http://timestamp.comodoca.com/authenticode $1/bin/$adonthell_exe
+fi
+
 echo "Creating wastesedge-$adonthell_ver-$arch.msi"
 
 # -- clean up any __pycache__ directories before collecting package contents
@@ -66,6 +72,12 @@ fi
 light -b $1 -sw1076 -ext WixUIExtension wastesedge.wixobj package.wixobj -o wastesedge-$adonthell_ver-$arch.msi
 if [ $? -ne 0 ]; then
    exit 1
+fi
+
+# -- codesign installer
+if [ -x "$(command -v signtool)" ]; then
+  echo "Codesigning wastesedge-$adonthell_ver-$arch.msi"
+  MSYS2_ARG_CONV_EXCL=/t signtool.exe sign /t http://timestamp.comodoca.com/authenticode wastesedge-$adonthell_ver-$arch.msi
 fi
 
 # -- cleanup
