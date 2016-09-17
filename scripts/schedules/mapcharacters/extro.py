@@ -454,8 +454,12 @@ class extro(object):
             self.o_bag.set_alpha (self.step - 307)
             self.step = self.step + 1
         
+        elif self.step == 562:
+	        adonthell.audio_fade_out_background (500)
+            self.step = self.step + 1
+        
         # -- wait a little
-        elif self.step > 561 and self.step <= 650:
+        elif self.step > 562 and self.step <= 650:
             self.step = self.step + 1
 
         # -- zoom to bjarn's face        

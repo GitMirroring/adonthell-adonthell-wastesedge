@@ -208,7 +208,9 @@ while not input_has_been_pushed (SDLK_ESCAPE) and not input_has_been_pushed (SDL
                     else:
                         windelay = windelay + 1
                         # Shall we fade to the Inn view?
-                        if status == 0 and wintextocc == 5 and windelay == - 250: status = 1
+                        if status == 0 and wintextocc == 5 and windelay == - 250: 
+                            audio_fade_out_background (1500)
+                            status = 1
                 else:
                     wintextocc = wintextocc + 1
                     wincpt = 0
@@ -232,12 +234,14 @@ while not input_has_been_pushed (SDLK_ESCAPE) and not input_has_been_pushed (SDL
 
             # Fade to the Inn view.
             if status == 1:
-                if (bg.alpha ()) < 255:
-                    bg.set_alpha (bg.alpha () + 1)
+                bga = bg.alpha ()
+                if bga < 255:
+                    if bga == 128:
+                        audio_play_background (1)
+                    bg.set_alpha (bga + 1)
                     if bg.alpha () == 255:
                         # Start scrolling
                         status = 2
-                        audio_play_background (1)
 
             if status == 2:
                 if inny > - (inn_close.height () - screen_height ()):
