@@ -455,7 +455,7 @@ class extro(object):
             self.step = self.step + 1
         
         elif self.step == 562:
-	        adonthell.audio_fade_out_background (500)
+            adonthell.audio_fade_out_background (500)
             self.step = self.step + 1
         
         # -- wait a little
