@@ -26,3 +26,4 @@ __pycache__
 *.pyc
 *.AppImage
 win32/wastesedge-*.msi
+osx/wastesedge-*.dmg
