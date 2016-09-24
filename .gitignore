@@ -4,6 +4,7 @@
 Makefile.in
 Makefile
 POTFILES
+User\ Manual.pdf
 aclocal.m4
 config.cache
 config.log

@@ -1,6 +1,5 @@
 #!/bin/sh
 
-# -- determine installer architecture (x64 or x86)
 adonthell_exe="adonthell-0.3.exe"
 
 # -- check arg
@@ -14,7 +13,7 @@ if test ! -f $1"/bin/$adonthell_exe" ; then
   exit 1
 fi
 
-# -- get platform
+# -- determine installer architecture (x64 or x86)
 arch=`file $1"/bin/$adonthell_exe" | grep -o -e x86-64 -e 80386`
 case $arch in
 	x86-64)
@@ -53,9 +52,17 @@ fi
 
 echo "Creating wastesedge-$adonthell_ver-$arch.msi"
 
+# -- check if the User Manual.pdf is present
+if [ ! -f "../User\ Manual.pdf" ]; then
+	manual=1
+else
+	echo "PDF Manual not present. Will not be included in installer."
+	manual=0
+fi
+
 # -- clean up any __pycache__ directories before collecting package contents
 find $1 -name __pycache__ -execdir rm -rf __pycache__ \;
- 
+
 # -- collect package contents
 heat dir "$1" -cg WastesedgePackage -dr INSTALLDIR -gg -sfrag -srd -sw5150 -template fragment -out package.wxs
 if [ $? -ne 0 ]; then
@@ -63,7 +70,7 @@ if [ $? -ne 0 ]; then
 fi
 
 # -- compile
-candle -arch $arch -dVersion="$adonthell_ver" -dArch="$arch" wastesedge.wxs package.wxs
+candle -arch $arch -dVersion="$adonthell_ver" -dArch="$arch" -dHaveManual="$manual" wastesedge.wxs package.wxs
 if [ $? -ne 0 ]; then
    exit 1
 fi
@@ -77,7 +84,7 @@ fi
 # -- codesign installer
 if [ -x "$(command -v signtool)" ]; then
   echo "Codesigning wastesedge-$adonthell_ver-$arch.msi"
-  MSYS2_ARG_CONV_EXCL=/t signtool.exe sign /t http://timestamp.comodoca.com/authenticode wastesedge-$adonthell_ver-$arch.msi
+  MSYS2_ARG_CONV_EXCL="/d;/t" signtool.exe sign /t http://timestamp.comodoca.com/authenticode /d "Adonthell - Waste's Edge v$adonthell_ver ($arch)" wastesedge-$adonthell_ver-$arch.msi
 fi
 
 # -- cleanup
