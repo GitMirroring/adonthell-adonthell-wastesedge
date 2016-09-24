@@ -8,8 +8,11 @@ if test "x$1" = "x" ; then
   exit 1
 fi
 
-if test ! -f $1"/Contents/MacOS/$adonthell_exe" ; then
-  echo "Error: $1 is not the expected App bundle"
+# -- remove traiing slash, if present
+bundle=${1%/}
+
+if test ! -f $bundle"/Contents/MacOS/$adonthell_exe" ; then
+  echo "Error: $bundle is not the expected App bundle"
   exit 1
 fi
 
@@ -27,23 +30,22 @@ if [ ! -x "$(command -v dmgbuild)" ]; then
 fi
 
 # -- get adonthell version
-adonthell_ver=`$1/Contents/MacOS/$adonthell_exe -v`
+adonthell_ver=`$bundle/Contents/MacOS/$adonthell_exe -v`
 
 # -- codesign Adonthell.App
 if [ ! -z "$CODESIGN_IDENTITY" ]; then
-  echo "Signing $1 as $CODESIGN_IDENTITY"
-  codesign -s "$CODESIGN_IDENTITY" --force --deep $1
+  echo "Signing $bundle as $CODESIGN_IDENTITY"
+  codesign -s "$CODESIGN_IDENTITY" --force --deep $bundle
 else
   echo "CODESIGN_IDENTITY not defined. Will not sign Adonthell.app"
 fi
 
-echo "Creating wastesedge-osx-x86_64-$adonthell_ver.dmg (as root)"
+echo "Creating wastesedge-osx-x86_64-$adonthell_ver.dmg"
 
 # -- clean up any __pycache__ directories before collecting package contents
-find $1 -name __pycache__ -execdir rm -rf __pycache__ \;
+find $bundle -name __pycache__ -execdir rm -rf __pycache__ \;
 
-sudo dmgbuild -s settings.py -Dapp=$1 "Adonthell - Waste's Edge" wastesedge-osx-x86_64-$adonthell_ver.dmg
-sudo chown $USER wastesedge-osx-x86_64-$adonthell_ver.dmg
+dmgbuild -s settings.py -Dapp=$bundle "Adonthell - Waste's Edge" wastesedge-osx-x86_64-$adonthell_ver.dmg
 
 # -- codesign diskimage (requires OSX 10.11.4 or later)
 if [ ! -z "$CODESIGN_IDENTITY" ]; then
