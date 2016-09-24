@@ -41,7 +41,7 @@ fi
 
 # -- build wastesedge
 echo "Configuring $appname. This may take a while ..."
-./configure --with-adonthell-binary=$APP --disable-pyc --bindir=/tmp --mandir=/tmp --datadir=/tmp > /dev/null
+./configure --with-adonthell-binary=$APP --disable-pyc --bindir=/tmp --mandir=/tmp --datadir=$prefix/share > /dev/null
 if [ $? -ne 0 ]; then
    exit 1
 fi
@@ -62,7 +62,7 @@ fi
 cp pixmaps/48x48/apps/wastesedge.png $appdir/wastesedge.png
 
 # -- copy and update .desktop file
-sed "s/$adonthell_exe wastesedge/$appname/" wastesedge.desktop > $appdir/adonthell.desktop
+sed "s%$APP wastesedge%$appname%" wastesedge.desktop > $appdir/wastesedge.desktop
 
 # -- create a launch script that works inside the app image
 cat > $prefix/bin/$appname <<EOF
