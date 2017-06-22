@@ -42,7 +42,7 @@ def icon_from_app(app_path):
 format = defines.get('format', 'UDBZ') 
 
 # Volume size (must be large enough for your files)
-size = defines.get('size', '25M')
+size = defines.get('size', '32M')
 
 # Files to include
 files = [ application, '../User Manual.pdf' ]
@@ -57,7 +57,7 @@ symlinks = { 'Applications': '/Applications' }
 # will be used to badge the system's Removable Disk icon
 #
 #icon = '/path/to/icon.icns'
-badge_icon = icon_from_app(application)
+#badge_icon = icon_from_app(application)
 
 # Where to put the icons
 icon_locations = {
