@@ -55,7 +55,8 @@ class option_screen (adonthell.win_container):
             ("es_ES", u("Espa\\"+"xf1ol")), \
             ("fr_FR", u("Fran\\"+"xe7ais")), \
             ("it_IT", "Italiano"), \
-            ("nl_NL", "Nederlands")]
+            ("nl_NL", "Nederlands"), \
+            ("sv_SE", "Svenska")]
         
         self.current_values = []
         self.config = adonthell.config()
