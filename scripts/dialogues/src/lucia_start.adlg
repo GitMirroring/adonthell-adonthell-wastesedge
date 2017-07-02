@@ -588,7 +588,7 @@ Circle
   Type 1
   Id 77
   Pos -140 600
-  Text §I can't promise anything before I don't know what you are talking about.§
+  Text §I can't promise anything before I know what you are talking about.§
 End
 
 Circle
@@ -683,7 +683,7 @@ Circle
   Type 2
   Id 90
   Pos -60 200
-  Text §As I said, we're sleeping under the roof, whereas poor Master Fingolson has his room down below ground. So if he hasn't heard anything, how should i?§
+  Text §As I said, we're sleeping under the roof, whereas poor Master Fingolson has his room down below ground. So if he hasn't heard anything, how should I?§
   Vars §self.talked_about_fingolson = 1
 self.asked_about_noise = 1§
 End

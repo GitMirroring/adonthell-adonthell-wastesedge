@@ -75,7 +75,7 @@ class talan_start (dialogue.base):
 		_("The noise of someone singing, Talan."),\
 		_("According to Oliver, somebody must have been in the stables that night."),\
 		_("Well, I did not notice anything, $name. That's the truth!"),\
-		_("It had better be, my friend.."),\
+		_("It had better be, my friend."),\
 		_("If I want to prove Lady Silverhair's innocence, I have little other choice, I fear."),\
 		_("I, I understand. I am very sorry, $name ..."),\
 		_("Sure, but there is not much to tell. I was out here, making my rounds, walking around the yard like every other night."),\

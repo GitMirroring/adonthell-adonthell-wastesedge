@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: wastesedge 0.3.4\n"
 "Report-Msgid-Bugs-To: kai.sterker@gmail.com\n"
-"POT-Creation-Date: 2016-06-04 23:13+0200\n"
+"POT-Creation-Date: 2017-07-02 16:40+0200\n"
 "PO-Revision-Date: 2004-12-08 16:01+0100\n"
 "Last-Translator: Paolo Gatti <paolo dot gatti at vodafone dot it>\n"
 "Language-Team: Italian\n"
@@ -3943,8 +3943,7 @@ msgid "I ... I cannot tell. I have said more than I should have already."
 msgstr "Non... non lo posso dire. Ho già detto troppo."
 
 #: scripts/dialogues/lucia_start.py:86
-msgid ""
-"I can't promise anything before I don't know what you are talking about."
+msgid "I can't promise anything before I know what you are talking about."
 msgstr "Non posso promettere nulla se non so di cosa sta parlando."
 
 #: scripts/dialogues/lucia_start.py:87
@@ -4033,7 +4032,7 @@ msgstr "Ti ho già detto tutto quello che so, ma se insisti..."
 #: scripts/dialogues/lucia_start.py:99
 msgid ""
 "As I said, we're sleeping under the roof, whereas poor Master Fingolson has "
-"his room down below ground. So if he hasn't heard anything, how should i?"
+"his room down below ground. So if he hasn't heard anything, how should I?"
 msgstr ""
 "Come dicevo, dormiamo nel sottotetto, mentre il povero Mastro Fingolson ha "
 "una stanza sotto terra. Così, se lui non ha sentito nulla, come faccio ad "
@@ -4739,7 +4738,7 @@ msgstr ""
 #: scripts/dialogues/orloth_start.py:48
 msgid ""
 "But I am forgetting myself. Lucia's right when she says I'd talk too much. "
-"Not that she is much better in that respect. Excuse my rambling, $name.. "
+"Not that she is much better in that respect. Excuse my rambling, $name. "
 "There must be other things you want to know."
 msgstr ""
 "Ma continuo a parlare troppo, Lucia ha ragione a farmelo notare. Non che lei "
@@ -6334,7 +6333,7 @@ msgid "Well, I did not notice anything, $name. That's the truth!"
 msgstr "Beh, io non ho notato niente, $name. È la verità!"
 
 #: scripts/dialogues/talan_start.py:78
-msgid "It had better be, my friend.."
+msgid "It had better be, my friend."
 msgstr "Meglio che lo sia, amico..."
 
 #: scripts/dialogues/talan_start.py:79
@@ -7422,7 +7421,7 @@ msgid "Your hex editing skillz are unparalleled ... or your disk broken"
 msgstr ""
 
 #: scripts/modules/achievement_screen.py:95 scripts/modules/main_menu.py:98
-#: scripts/modules/main_menu.py:315
+#: scripts/modules/main_menu.py:322
 msgid "Achievements"
 msgstr ""
 
@@ -7430,41 +7429,41 @@ msgstr ""
 msgid "Enter your character's name"
 msgstr "Come si chiama il tuo personaggio?"
 
-#: scripts/modules/option_screen.py:32 scripts/modules/option_screen.py:82
+#: scripts/modules/option_screen.py:52 scripts/modules/option_screen.py:101
 msgid "Default"
 msgstr ""
 
-#: scripts/modules/option_screen.py:76 scripts/modules/option_screen.py:186
+#: scripts/modules/option_screen.py:95 scripts/modules/option_screen.py:205
 msgid "Windowed"
 msgstr ""
 
-#: scripts/modules/option_screen.py:78 scripts/modules/option_screen.py:187
+#: scripts/modules/option_screen.py:97 scripts/modules/option_screen.py:206
 msgid "Letterbox"
 msgstr ""
 
-#: scripts/modules/option_screen.py:80 scripts/modules/option_screen.py:188
+#: scripts/modules/option_screen.py:99 scripts/modules/option_screen.py:207
 msgid "Fullscreen"
 msgstr ""
 
-#: scripts/modules/option_screen.py:89
+#: scripts/modules/option_screen.py:108
 msgid "Screen Mode"
 msgstr ""
 
-#: scripts/modules/option_screen.py:90
+#: scripts/modules/option_screen.py:109
 msgid "Music Volume"
 msgstr ""
 
-#: scripts/modules/option_screen.py:91
+#: scripts/modules/option_screen.py:110
 msgid "Language"
 msgstr ""
 
-#: scripts/modules/option_screen.py:92
+#: scripts/modules/option_screen.py:111
 #, fuzzy
 #| msgid "Save Game"
 msgid "Save"
 msgstr "Salva Partita"
 
-#: scripts/modules/intro.py:93
+#: scripts/modules/intro.py:94
 msgid ""
 "One week out of Cirdanth, the trail had\n"
 "become hard. I had begun to wonder\n"
@@ -7478,7 +7477,7 @@ msgstr ""
 "chiamare una pista, ma era la sola via\n"
 "che le carovane potessero seguire."
 
-#: scripts/modules/intro.py:95
+#: scripts/modules/intro.py:96
 msgid ""
 "There were no caravans now, only me,\n"
 "and I had seen few others on the road.\n"
@@ -7489,11 +7488,11 @@ msgstr ""
 "e per strada vedevo pochi altri viaggiatori.\n"
 "Sempre di meno, ogni ora che proseguivo."
 
-#: scripts/modules/intro.py:97
+#: scripts/modules/intro.py:98
 msgid "It was easy to see why."
 msgstr "Era facile capire perchè."
 
-#: scripts/modules/intro.py:98
+#: scripts/modules/intro.py:99
 msgid ""
 "The Lady Silverhair, intent on her\n"
 "mission, had gone on ahead while I was\n"
@@ -7504,7 +7503,7 @@ msgstr ""
 "a completare alcuni affari a suo nome.\n"
 "Poi avrei dovuto raggiungerla in fretta."
 
-#: scripts/modules/intro.py:100
+#: scripts/modules/intro.py:101
 msgid ""
 "A lone Half-Elf may travel with much\n"
 "more speed than an Elven lady and her\n"
@@ -7520,13 +7519,13 @@ msgstr ""
 "Questo pensiero mi faceva quasi\n"
 "dimenticare la fatica."
 
-#: scripts/modules/intro.py:103
+#: scripts/modules/intro.py:104
 msgid "Still, Waste's Edge was a welcome sight."
 msgstr ""
 "Comunque, arrivare finalmente in vista di\n"
 "Waste's Edge era stato un sollievo."
 
-#: scripts/modules/intro.py:104
+#: scripts/modules/intro.py:105
 msgid ""
 "As you approach the trading post, there\n"
 "seems to be little sign of life.                 \n"
@@ -7541,17 +7540,23 @@ msgstr ""
 "Alla fine arrivi al Redwyne Inn,\n"
 "che sembra essere l'edificio principale."
 
-#: scripts/modules/intro.py:106
+#: scripts/modules/intro.py:107
+#, fuzzy
+#| msgid ""
+#| "The heavy wooden doors are closed,\n"
+#| "and no one is there to let you in. As you\n"
+#| "approach the gate, you suddenly hear a voice from within."
 msgid ""
 "The heavy wooden doors are closed,\n"
 "and no one is there to let you in. As you\n"
-"approach the gate, you suddenly hear a voice from within."
+"approach the gate, you suddenly hear\n"
+"a voice from within."
 msgstr ""
 "I pesanti cancelli di legno sono chiusi\n"
 "e non si vede nessuno che possa farti entrare.\n"
 "All'improvviso senti una voce dall'interno."
 
-#: scripts/modules/intro.py:108
+#: scripts/modules/intro.py:109
 msgid ""
 "                      \n"
 "Suddenly, it looked like the day would\n"
@@ -7561,15 +7566,15 @@ msgstr ""
 "Sembra che la giornata sarà più difficile\n"
 "del previsto..."
 
-#: scripts/modules/intro.py:124
+#: scripts/modules/intro.py:125
 msgid "Halt! Stand and declare yourself, stranger!"
 msgstr "Alt! Chi sei e cosa fai qui, straniero?"
 
-#: scripts/modules/intro.py:125
+#: scripts/modules/intro.py:126
 msgid "I am "
 msgstr "Sono "
 
-#: scripts/modules/intro.py:125
+#: scripts/modules/intro.py:126
 msgid ""
 ", come as an agent for my employer. Tell me, is this the trading post of "
 "Waste's Edge?"
@@ -7577,11 +7582,11 @@ msgstr ""
 ", e sono qui per conto della mia signora. Dimmi, è questo l'avamposto di "
 "Waste's Edge?"
 
-#: scripts/modules/intro.py:127
+#: scripts/modules/intro.py:128
 msgid "That it is, but this is all you'll see of it."
 msgstr "Sì, è questo, ma non puoi entrare."
 
-#: scripts/modules/intro.py:128
+#: scripts/modules/intro.py:129
 msgid ""
 "If you turn now and make haste, you should be able to make safe camping "
 "before dark."
@@ -7589,7 +7594,7 @@ msgstr ""
 "Se torni indietro e ti sbrighi, dovresti riuscire a trovare un accampamento "
 "sicuro prima che faccia buio."
 
-#: scripts/modules/intro.py:130
+#: scripts/modules/intro.py:131
 msgid ""
 "Turn back?  Whatever for?  And why is the gate of a free Inn locked against "
 "a footsore traveller?"
@@ -7597,11 +7602,11 @@ msgstr ""
 "Tornare indietro? Perchè mai? E perchè sbarrare il cancello di una locanda a "
 "un viaggiatore che ha male ai piedi?"
 
-#: scripts/modules/intro.py:132
+#: scripts/modules/intro.py:133
 msgid "I am sorry, traveller, but the Inn is barred and you must be off."
 msgstr "Mi spiace, viaggiatore, ma la locanda è chiusa e tu devi andartene."
 
-#: scripts/modules/intro.py:133
+#: scripts/modules/intro.py:134
 msgid ""
 "There has been trouble inside and I have instructions to turn away all who "
 "need not be here."
@@ -7609,33 +7614,33 @@ msgstr ""
 "Ci sono stati dei guai all'interno, ed ho ordine di mandare via chiunque la "
 "cui presenza non sia necessaria."
 
-#: scripts/modules/intro.py:135
+#: scripts/modules/intro.py:136
 msgid ""
 "Trouble?  Why then, I must get inside.  My employer will need me close at "
 "hand!"
 msgstr "Guai? Ma allora devo entrare. La mia signora avrà bisogno di me!"
 
-#: scripts/modules/main_menu.py:70 scripts/modules/main_menu.py:309
+#: scripts/modules/main_menu.py:70 scripts/modules/main_menu.py:316
 msgid "New Game"
 msgstr "Nuova Partita"
 
-#: scripts/modules/main_menu.py:71 scripts/modules/main_menu.py:311
+#: scripts/modules/main_menu.py:71 scripts/modules/main_menu.py:318
 msgid "Continue"
 msgstr "Continua"
 
-#: scripts/modules/main_menu.py:80 scripts/modules/main_menu.py:314
+#: scripts/modules/main_menu.py:80 scripts/modules/main_menu.py:321
 msgid "Load Game"
 msgstr "Carica Partita"
 
-#: scripts/modules/main_menu.py:89 scripts/modules/main_menu.py:312
+#: scripts/modules/main_menu.py:89 scripts/modules/main_menu.py:319
 msgid "Save Game"
 msgstr "Salva Partita"
 
-#: scripts/modules/main_menu.py:107 scripts/modules/main_menu.py:316
+#: scripts/modules/main_menu.py:107 scripts/modules/main_menu.py:323
 msgid "Options"
 msgstr "Opzioni"
 
-#: scripts/modules/main_menu.py:116 scripts/modules/main_menu.py:317
+#: scripts/modules/main_menu.py:116 scripts/modules/main_menu.py:324
 msgid "Quit"
 msgstr "Esci"
 
