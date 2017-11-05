@@ -35,7 +35,22 @@ adonthell_ver=`$bundle/Contents/MacOS/$adonthell_exe -v`
 # -- codesign Adonthell.App
 if [ ! -z "$CODESIGN_IDENTITY" ]; then
   echo "Signing $bundle as $CODESIGN_IDENTITY"
-  codesign -s "$CODESIGN_IDENTITY" --force --deep $bundle
+  codesign -s "$CODESIGN_IDENTITY" --entitlements sandbox.plist --force --deep $bundle
+  cat > $bundle/Contents/Resources/container-migration.plist <<EOF
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+        <key>Move</key>
+        <array>
+                <array>
+                        <string>\${ApplicationSupport}/Adonthell</string>
+                        <string>\${ApplicationSupport}/Adonthell</string>
+                </array>
+        </array>
+</dict>
+</plist>
+EOF
 else
   echo "CODESIGN_IDENTITY not defined. Will not sign Adonthell.app"
 fi
