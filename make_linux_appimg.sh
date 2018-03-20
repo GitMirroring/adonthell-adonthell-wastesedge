@@ -1,10 +1,15 @@
 #!/bin/sh
 
 # -- check for AppImageKit
-appimagekit=`locate -l 1 -r AppImageKit$`
-if test "x$appimagekit" = "x" ; then
+if [ -z $APPIMGTOOL ]; then
+  appimagetool=`locate -l 1 -r appimagetool-x86_64.AppImage$`
+else
+  appimagetool=$APPIMGTOOL
+fi
+
+if test "x$appimagetool" = "x" ; then
   echo "This script requires AppImageKit"
-  echo "See https://github.com/probonopd/AppImageKit/wiki/Creating-AppImages"
+  echo "See https://github.com/AppImage/AppImageKit"
   exit 1
 fi
 
@@ -73,11 +78,12 @@ EOF
 chmod 755 $prefix/bin/$appname
 
 # -- copy AppRun
-cp $appimagekit/AppRun $appdir
+wget "https://github.com/AppImage/AppImageKit/releases/download/continuous/AppRun-x86_64" -O $appdir/AppRun
+chmod a+x $appdir/AppRun
 
 # -- create app image
 version=`$APP -v`
 arch=`uname -i`
 rm Adonthell-$version-$arch.AppImage
-$appimagekit/AppImageAssistant $1 Adonthell-$version-$arch.AppImage
+$appimagetool $1 Adonthell-$version-$arch.AppImage
 
