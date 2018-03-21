@@ -339,7 +339,7 @@ Circle
   Type 2
   Id 41
   Pos 440 640
-  Text §That ... I ... - Master Rasgar, you are not going to believe in this ..., this infamy, are you? Since my arrival at this depraved place I am being continously insulted!§
+  Text §That ... I ... - Master Rasgar, you are not going to believe in this ..., this infamy, are you? Since my arrival at this depraved place I am being continuously insulted!§
   NPC §Bjarn Fingolson§
   Vars §self.guess_deceit = 1§
 End

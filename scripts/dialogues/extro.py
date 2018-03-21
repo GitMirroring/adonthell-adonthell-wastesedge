@@ -47,7 +47,7 @@ class extro (dialogue.base):
 		_("That's a grave accusation, $name! Who would do such a thing, and why, I wonder?"),\
 		_("This is ridiculous! My business with the Elf was only known to the both of us. Besides, who amongst the attendees holds any grudge against her?"),\
 		_("You do! And you knew of her business."),\
-		_("That ... I ... - Master Rasgar, you are not going to believe in this ..., this infamy, are you? Since my arrival at this depraved place I am being continously insulted!"),\
+		_("That ... I ... - Master Rasgar, you are not going to believe in this ..., this infamy, are you? Since my arrival at this depraved place I am being continuously insulted!"),\
 		_("First Silverhair disparages the quality of my stones, only to steal them later on. And as if that wouldn't be enough, that servant of her now tries to pin the crime on me!"),\
 		_("Master Fingolson, were it not you who set my Mistress at edge right after her arrival?"),\
 		_("But your stones are of poor quality indeed!"),\

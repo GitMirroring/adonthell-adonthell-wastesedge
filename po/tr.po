@@ -1288,7 +1288,7 @@ msgid "You do! And you knew of her business."
 msgstr "Sen! Ve sen onun işini biliyorsun."
 
 #: scripts/dialogues/extro.py:50
-msgid "That ... I ... - Master Rasgar, you are not going to believe in this ..., this infamy, are you? Since my arrival at this depraved place I am being continously insulted!"
+msgid "That ... I ... - Master Rasgar, you are not going to believe in this ..., this infamy, are you? Since my arrival at this depraved place I am being continuously insulted!"
 msgstr "Bu ... Ben ... - Usta Rasgar, buna inanmayacaksın ..., bu rezilliğe değil mi? Bu ahlaksız yere geldiğimden beri sürekli aşağılanıyorum!"
 
 #: scripts/dialogues/extro.py:51
