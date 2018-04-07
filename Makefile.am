@@ -5,12 +5,15 @@ pkgdatadir = $(gamedatadir)
 dist_pkgdata_DATA = gamename.txt achievements.data character.data mapengine.data quest.data audio.data
 
 desktopdir = $(datadir)/applications
-dist_desktop_DATA = wastesedge.desktop
+dist_desktop_DATA = org.nongnu.wastesedge.desktop 
 
 dist_man_MANS = adonthell-wastesedge.6
 
+appstreamdir = $(datadir)/metainfo
+dist_appstream_DATA = org.nongnu.wastesedge.appdata.xml
+
 EXTRA_DIST = config.rpath mkinstalldirs PLAYING autogen.sh ABOUT-NLS          \
-	wastesedge.spec.in wastesedge.spec wastesedge.desktop.in              \
+	wastesedge.spec.in wastesedge.spec org.nongnu.wastesedge.desktop.in   \
 	win32/COPYING win32/make_msi.sh win32/wastesedge.ico win32/icon32.bmp \
 	win32/wastesedge.wxs osx/background.png osx/make_dmg.sh               \
 	osx/sandbox.plist osx/settings.py osx/adonthell.icns                  \
@@ -19,7 +22,7 @@ EXTRA_DIST = config.rpath mkinstalldirs PLAYING autogen.sh ABOUT-NLS          \
 
 bin_SCRIPTS = adonthell-wastesedge
 
-CLEANFILES = $(bin_SCRIPTS)
+CLEANFILES = $(bin_SCRIPTS) $(appstream_DATA)
 
 # -- clean game directory before installing
 install-exec-local:

@@ -91,7 +91,7 @@ AC_SUBST(gamedatadir)
 AC_SUBST(adonthell_binary)
 
 AC_CONFIG_FILES([ 
-wastesedge.desktop
+org.nongnu.wastesedge.desktop
 wastesedge.spec
 Makefile
 audio/Makefile

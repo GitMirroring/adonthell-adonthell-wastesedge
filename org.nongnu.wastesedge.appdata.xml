@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<component type="desktop-application">
+  <id>org.nongnu.wastesedge</id>
+  <metadata_license>GFDL-1.3</metadata_license>
+  <project_license>GPL-2.0+</project_license>
+  <name>Adonthell -- Waste's Edge</name>
+  <summary>A 2d role playing game</summary>
+
+  <description>
+    <p>
+      As a loyal servant of the elven Lady Silverhair, you arrive at the remote 
+      trading post of Waste's Edge, where she is engaged in negotiations with 
+      the dwarven merchant Bjarn Fingolson. But not all is well at Waste's Edge,
+      and soon you are confronted with circumstances that are about to destroy 
+      your mistress' high reputation. And none but you can avert this ...
+    </p>
+  </description>
+
+  <launchable type="desktop-id">org.nongnu.wastesedge.desktop</launchable>
+
+  <screenshots>
+    <screenshot type="default">
+      <caption>The innkeeper's son</caption>
+      <image>http://adonthell.nongnu.org/screenshot/appdata.png</image>
+    </screenshot>
+  </screenshots>
+
+  <url type="homepage">http://adonthell.nongnu.org</url>
+
+  <provides>
+    <binary>adonthell-wastesedge</binary>
+  </provides>
+
+  <releases>
+    <release version="0.3.7" date="2018-03-28">
+      <description>
+        <p>Translated into several new languages and some typos fixed</p>
+      </description>
+    </release>
+  </releases>
+</component>
