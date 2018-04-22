@@ -1,4 +1,4 @@
-# Portuguese translations for wastesedge package
+# Brazilian Portuguese translations for wastesedge package
 # Traduções em português brasileiro para o pacote wastesedge.
 # Copyright (C) 2018 Kai Sterker (msgids)
 # This file is distributed under the same license as the wastesedge package.
@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: wastesedge 0.3.7\n"
 "Report-Msgid-Bugs-To: kai.sterker@gmail.com\n"
 "POT-Creation-Date: 2018-03-28 19:07+0200\n"
-"PO-Revision-Date: 2018-03-22 07:42-0200\n"
+"PO-Revision-Date: 2018-04-22 07:01-0300\n"
 "Last-Translator: Rafael Fontenelle <rafaelff@gnome.org>\n"
 "Language-Team: Brazilian Portuguese <ldpbr-translation@lists.sourceforge."
 "net>\n"
