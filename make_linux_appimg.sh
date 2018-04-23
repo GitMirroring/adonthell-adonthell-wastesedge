@@ -67,7 +67,7 @@ fi
 cp pixmaps/48x48/apps/wastesedge.png $appdir/wastesedge.png
 
 # -- copy and update .desktop file
-sed "s%$APP wastesedge%$appname%" wastesedge.desktop > $appdir/wastesedge.desktop
+sed "s%$APP wastesedge%$appname%" org.nongnu.wastesedge.desktop > $appdir/org.nongnu.wastesedge.desktop
 
 # -- create a launch script that works inside the app image
 cat > $prefix/bin/$appname <<EOF
