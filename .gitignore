@@ -14,7 +14,7 @@ adonthell-wastesedge
 config.guess
 remove-potcdate.sed
 stamp-po
-wastesedge.desktop
+org.nongnu.wastesedge.desktop
 wastesedge.pot
 wastesedge.spec
 config.sub

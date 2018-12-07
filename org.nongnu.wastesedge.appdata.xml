@@ -33,6 +33,11 @@
   </provides>
 
   <releases>
+    <release version="0.3.8" date="2018-12-08">
+      <description>
+        <p>French translation updated</p>
+      </description>
+    </release>
     <release version="0.3.7" date="2018-03-28">
       <description>
         <p>Translated into several new languages and some typos fixed</p>

@@ -12,7 +12,7 @@ Installing:
 From source:
 ------------
 
-In the toplevel wastesedge-0.3.7 directory type
+In the toplevel wastesedge-0.3.8 directory type
 
 $> ./configure
 $> make
