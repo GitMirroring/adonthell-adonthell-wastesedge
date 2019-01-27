@@ -90,7 +90,7 @@ class extro(object):
             ("Kai Sterker", 3), \
             (_("written by:"), 1), \
             ("Kai Sterker", 1), \
-            ("Mike Nieforth", 1), \
+            ("Kelseigh N.", 1), \
             ("Josh Glover", 3), \
             (_("based on an original idea by:"), 1), \
             ("Kai Sterker", 3), \
