@@ -195,8 +195,6 @@ class title_screen(object):
         # -- quit the game
         else:
             adonthell.gamedata_engine ().main_quit ()
-            
-        adonthell.win_container.__del__ (menu)
 
     # -- cleanup
     def cleanup (self):
