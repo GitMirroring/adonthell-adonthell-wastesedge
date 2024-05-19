@@ -7591,7 +7591,7 @@ msgstr "\"Apprenez à parler l'elfe en 21 jours\" ?"
 
 #: scripts/modules/player_text.py:23
 msgid "\"There and back again\", how unimaginative!"
-msgstr "\"\\\"Aller et retour\\\", quel manque d'imagination !"
+msgstr "\"Aller et retour\", quel manque d'imagination !"
 
 #: scripts/modules/player_text.py:24
 msgid "Oh dear, \"The Art of making Yetis\", by R. Frostbloom"
